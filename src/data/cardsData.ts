@@ -19,8 +19,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
       "separablePrefix": "an",
       "verbStem": "kommen"
     },
-    "exampleDe": "Wir sind gestern spät am Abend in Magdeburg angekommen.",
-    "exampleEn": "We arrived in Magdeburg late yesterday evening.",
+    "exampleDe": "Wir sind gestern Abend spät in Berlin angekommen.",
+    "exampleEn": "We arrived in Berlin late yesterday evening.",
     "anatomy": {
       "ipa": "[ˈanˌkɔmən]",
       "conjugationTable": {
@@ -104,8 +104,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
       "auxiliary": "haben",
       "rektion": "mit + Dat. · über + Akk."
     },
-    "exampleDe": "Wir haben gestern lange über unsere gemeinsamen Pläne gesprochen.",
-    "exampleEn": "We spoke at length about our shared plans yesterday.",
+    "exampleDe": "Ich habe gestern lange mit meinem Freund gesprochen.",
+    "exampleEn": "I spoke with my friend for a long time yesterday.",
     "anatomy": {
       "ipa": "[ˈʃpʁɛçn̩]",
       "conjugationTable": {
@@ -188,8 +188,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
       "auxiliary": "sein",
       "rektion": "bei + Dat. · in + Dat."
     },
-    "exampleDe": "Wegen des Sturms sind wir den ganzen Abend zu Hause geblieben.",
-    "exampleEn": "Because of the storm, we stayed at home the entire evening.",
+    "exampleDe": "Am Sonntag sind wir den ganzen Tag zu Hause geblieben.",
+    "exampleEn": "On Sunday we stayed at home all day.",
     "anatomy": {
       "ipa": "[ˈblaɪ̯bn̩]",
       "conjugationTable": {
@@ -264,7 +264,7 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "verb",
     "grammarLabel": "Verb · trennbar · unregelmäßig",
     "translation": "to move (residence) · to relocate",
-    "highlightTarget": "ziehen",
+    "highlightTarget": "umziehen",
     "verbDetails": {
       "praesens": "er/sie/es zieht um",
       "praeteritum": "zog um",
@@ -274,8 +274,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
       "separablePrefix": "um",
       "verbStem": "ziehen"
     },
-    "exampleDe": "Nächsten Monat ziehen wir in eine hellere Wohnung in Berlin um.",
-    "exampleEn": "Next month we are moving into a brighter apartment in Berlin.",
+    "exampleDe": "Nächsten Monat möchten wir in eine neue Wohnung umziehen.",
+    "exampleEn": "Next month we would like to move into a new apartment.",
     "anatomy": {
       "ipa": "[ˈʊmˌt͡siːən]",
       "conjugationTable": {
@@ -358,8 +358,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
       "separablePrefix": "teil",
       "verbStem": "nehmen"
     },
-    "exampleDe": "Über dreißig Studierende haben aktiv an dem Sprachseminar teilgenommen.",
-    "exampleEn": "More than thirty students actively participated in the language seminar.",
+    "exampleDe": "Alle Freunde haben am Deutschkurs in der Schule teilgenommen.",
+    "exampleEn": "All the friends took part in the German course at school.",
     "anatomy": {
       "ipa": "[ˈtaɪ̯lˌneːmən]",
       "conjugationTable": {
@@ -527,8 +527,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
       "genitive": "der Entscheidung",
       "genusRule": "-ung, -heit, -keit, -schaft → immer feminin (die)"
     },
-    "exampleDe": "Eine kluge Entscheidung erfordert sowohl Geduld als auch verlässliche Informationen.",
-    "exampleEn": "A wise decision requires both patience and reliable information.",
+    "exampleDe": "Das ist eine gute Entscheidung für meine Zukunft.",
+    "exampleEn": "That is a good decision for my future.",
     "anatomy": {
       "ipa": "[ɛntˈʃaɪ̯dʊŋ]",
       "nounDeclension": {
@@ -580,7 +580,7 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "noun",
     "grammarLabel": "Nomen · Maskulin",
     "translation": "train station · railway station",
-    "highlightTarget": "Hauptbahnhof",
+    "highlightTarget": "Bahnhof",
     "nounDetails": {
       "gender": "der",
       "genderLabel": "Maskulin",
@@ -589,8 +589,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
       "genitive": "des Bahnhofs",
       "genusRule": "Kompositum: die Bahn + der Hof → das Grundwort (der Hof) bestimmt das Genus"
     },
-    "exampleDe": "Der Schnellzug nach München fährt pünktlich von Gleis vier am Hauptbahnhof ab.",
-    "exampleEn": "The express train to Munich departs on time from platform four at the main station.",
+    "exampleDe": "Mein Zug fährt um neun Uhr am Bahnhof ab.",
+    "exampleEn": "My train departs from the train station at nine o'clock.",
     "anatomy": {
       "ipa": "[ˈbaːnˌhoːf]",
       "nounDeclension": {
@@ -650,8 +650,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
       "genitive": "des Gesprächs",
       "genusRule": "Präfix Ge- (das Gespräch, das Gebäude, das Gedächtnis) → fast immer neutrum (das)"
     },
-    "exampleDe": "Ein offenes Gespräch hilft oft dabei, Missverständnisse schnell zu klären.",
-    "exampleEn": "An open conversation often helps to clear up misunderstandings quickly.",
+    "exampleDe": "Nach dem Unterricht hatten wir ein kurzes Gespräch.",
+    "exampleEn": "After class we had a short conversation.",
     "anatomy": {
       "ipa": "[ɡəˈʃpʁɛːç]",
       "nounDeclension": {
@@ -1109,8 +1109,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
         }
       }
     },
-    "exampleDe": "Dank der guten Vorbereitung haben alle Kursteilnehmenden die Prüfung erfolgreich bestanden.",
-    "exampleEn": "Thanks to good preparation, all course participants passed the exam successfully.",
+    "exampleDe": "Meine Schwester hat die Prüfung gestern erfolgreich bestanden.",
+    "exampleEn": "My sister passed the exam successfully yesterday.",
     "anatomy": {
       "ipa": "[ɛɐ̯ˈfɔlkˌʁaɪ̯ç]",
       "caseGovernanceNote": "Formed with suffix \"-reich\" (rich in success → der Erfolg + reich). Its direct opposite is formed with \"-los\" (\"erfolglos\"). Used both as an predicative/adverbial (\"erfolgreich abschließen\") and attributive adjective (\"ein erfolgreiches Jahr\").",
@@ -1145,7 +1145,7 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "preposition",
     "grammarLabel": "Präposition · Wechselpräposition",
     "translation": "between · among",
-    "highlightTarget": "zwischen dem",
+    "highlightTarget": "zwischen",
     "prepDetails": {
       "governedCase": "Dativ (Wo? Ort) · Akkusativ (Wohin? Richtung)",
       "caseShort": "Dat / Akk",
@@ -1154,12 +1154,12 @@ export const RAW_CARDS_DATA: VocabCard[] = [
       "wechselDetails": {
         "woQuestion": "Wo? (Ruhe / Position)",
         "woRule": "zwischen + Dativ (dem, der, dem, den + -n)",
-        "woExampleDe": "Die kleine Buchhandlung liegt direkt zwischen dem Café und der alten Bibliothek.",
-        "woExampleEn": "The small bookstore is located right between the café and the old library.",
+        "woExampleDe": "Das kleine Café liegt zwischen dem Bahnhof und der Schule.",
+        "woExampleEn": "The small café is between the train station and the school.",
         "wohinQuestion": "Wohin? (Bewegung / Richtung)",
         "wohinRule": "zwischen + Akkusativ (den, die, das, die)",
-        "wohinExampleDe": "Wir stellen den runden Lesetisch zwischen das Sofa und das große Fenster.",
-        "wohinExampleEn": "We are placing the round reading table between the sofa and the large window."
+        "wohinExampleDe": "Wir stellen den Tisch zwischen das Sofa und das Fenster.",
+        "wohinExampleEn": "We put the table between the sofa and the window."
       },
       "collocations": [
         "zwischen den Zeilen lesen (+ Dat.)",
@@ -1167,8 +1167,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
         "der Unterschied zwischen (+ Dat.)"
       ]
     },
-    "exampleDe": "Die kleine Buchhandlung liegt direkt zwischen dem Café und der alten Bibliothek.",
-    "exampleEn": "The small bookstore is located right between the café and the old library.",
+    "exampleDe": "Das kleine Café liegt zwischen dem Bahnhof und der Schule.",
+    "exampleEn": "The small café is between the train station and the school.",
     "anatomy": {
       "ipa": "[ˈt͡svɪʃn̩]",
       "caseGovernanceNote": "Two-way preposition (Wechselpräposition): Use DATIV for static location or time (\"Wo? zwischen dem Café und der Bank\") and AKKUSATIV for directed movement (\"Wohin? Ich stelle den Tisch zwischen das Sofa und den Sessel\").",
@@ -1201,7 +1201,7 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "preposition",
     "grammarLabel": "Präposition · Dativ",
     "translation": "across from · opposite · towards",
-    "highlightTarget": "Gegenüber dem",
+    "highlightTarget": "Gegenüber",
     "prepDetails": {
       "governedCase": "+ Dativ (vor- oder nachgestellt)",
       "caseShort": "Dat",
@@ -1212,8 +1212,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
         "mir gegenüber (Pronomen steht davor)"
       ]
     },
-    "exampleDe": "Gegenüber dem historischen Rathaus befindet sich ein beliebter Wochenmarkt.",
-    "exampleEn": "Across from the historic town hall there is a popular weekly market.",
+    "exampleDe": "Gegenüber dem Bahnhof gibt es eine gute Bäckerei.",
+    "exampleEn": "Across from the train station there is a good bakery.",
     "anatomy": {
       "ipa": "[ɡeːɡn̩ˈʔyːbɐ]",
       "caseGovernanceNote": "Always governs the DATIV case. With personal pronouns it is placed AFTER the pronoun (\"mir gegenüber\", \"ihm gegenüber\"); with nouns it can stand before or after (\"gegenüber dem Bahnhof\" or \"dem Bahnhof gegenüber\").",
@@ -1392,18 +1392,18 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "connDetails": {
       "connectorClass": "Konjunktionaladverb (Inversion)",
       "verbPositionRule": "Position 1 + Inversion (deshalb + Verb + Subjekt)",
-      "hauptsatzFirstDe": "Der Zug hatte zwanzig Minuten Verspätung, deshalb habe ich den Anschluss verpasst.",
-      "hauptsatzFirstEn": "The train was twenty minutes late, therefore I missed the connection.",
-      "nebensatzFirstDe": "Ich habe den Anschluss verpasst, weil der Zug zwanzig Minuten Verspätung hatte.",
-      "nebensatzFirstEn": "I missed the connection because the train was twenty minutes late.",
+      "hauptsatzFirstDe": "Es regnet heute stark, deshalb bleibe ich zu Hause.",
+      "hauptsatzFirstEn": "It is raining heavily today, therefore I am staying at home.",
+      "nebensatzFirstDe": "Ich bleibe heute zu Hause, weil es stark regnet.",
+      "nebensatzFirstEn": "I am staying at home today because it is raining heavily.",
       "contrastPair": {
-        "partnerWord": "weil / da (Subordinierend · Nebensatz)",
+        "partnerWord": "weil (Subordinierend · Nebensatz)",
         "partnerRule": "weil nennt den Grund im Nebensatz (Verb am Ende); deshalb nennt die Folge mit Inversion",
-        "partnerExample": "Weil der Zug Verspätung hatte, kam ich zu spät."
+        "partnerExample": "Weil es regnet, bleibe ich zu Hause."
       }
     },
-    "exampleDe": "Der Zug hatte zwanzig Minuten Verspätung, deshalb habe ich den Anschluss verpasst.",
-    "exampleEn": "The train was twenty minutes late, therefore I missed the connection.",
+    "exampleDe": "Es regnet heute stark, deshalb bleibe ich zu Hause.",
+    "exampleEn": "It is raining heavily today, therefore I am staying at home.",
     "anatomy": {
       "ipa": "[ˈdɛshalp]",
       "caseGovernanceNote": "Conjunctive adverb occupying Position 1 of the second clause, forcing Subject-Verb INVERSION: \"deshalb + VERB + SUBJEKT\" (\"…, deshalb HABE ich …\"). Can also stand in the Mittelfeld after the verb (\"Ich habe deshalb den Anschluss verpasst\").",
@@ -1442,18 +1442,18 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "connDetails": {
       "connectorClass": "Koordinierend (Position 0)",
       "verbPositionRule": "Position 0 (ADUSO) · Hauptsatz-Wortstellung (Subjekt + Verb)",
-      "hauptsatzFirstDe": "Nimm auf jeden Fall eine Regenjacke mit, denn das Wetter im Gebirge wechselt rasch.",
-      "hauptsatzFirstEn": "Definitely bring a rain jacket with you, for the weather in the mountains changes quickly.",
-      "nebensatzFirstDe": "Nimm auf jeden Fall eine Regenjacke mit, weil das Wetter im Gebirge rasch wechselt.",
-      "nebensatzFirstEn": "Definitely bring a rain jacket with you, because the weather in the mountains changes quickly.",
+      "hauptsatzFirstDe": "Ich nehme eine Jacke mit, denn es ist kalt.",
+      "hauptsatzFirstEn": "I am taking a jacket with me, for it is cold.",
+      "nebensatzFirstDe": "Ich nehme eine Jacke mit, weil es kalt ist.",
+      "nebensatzFirstEn": "I am taking a jacket with me because it is cold.",
       "contrastPair": {
         "partnerWord": "weil (Subordinierend · Verb am Ende)",
         "partnerRule": "denn (Pos. 0) lässt das Verb an Position 2; weil schickt das Verb ans Satzende",
-        "partnerExample": "…, denn das Wetter WECHSELT rasch. ↔ …, weil das Wetter rasch WECHSELT."
+        "partnerExample": "…, denn es IST kalt. ↔ …, weil es kalt IST."
       }
     },
-    "exampleDe": "Nimm auf jeden Fall eine Regenjacke mit, denn das Wetter im Gebirge wechselt rasch.",
-    "exampleEn": "Definitely bring a rain jacket with you, because the weather in the mountains changes quickly.",
+    "exampleDe": "Ich nehme eine Jacke mit, denn es ist kalt.",
+    "exampleEn": "I am taking a jacket with me, because it is cold.",
     "anatomy": {
       "ipa": "[dɛn]",
       "caseGovernanceNote": "Part of the 5 coordinating ADUSO conjunctions (Aber, Denn, Und, Sondern, Oder). Takes Position 0, meaning it does NOT change word order: \", denn + Subjekt + Verb (Pos. 2)\". Note: A \"denn\"-clause can NEVER stand first in a sentence!",
@@ -1595,26 +1595,26 @@ export const RAW_CARDS_DATA: VocabCard[] = [
       "casePattern": "nach + Dativ (nachgestellt) · Position 1 mit Inversion",
       "registerLabel": "Formell & B1 Prüfung",
       "formalVariant": {
-        "textDe": "Meiner Ansicht nach sollte der öffentliche Nahverkehr stärker gefördert werden.",
-        "textEn": "In my view, public transport should be promoted more strongly.",
-        "contextNote": "Formell / B1 Forumsbeitrag & Präsentation"
+        "textDe": "Meiner Meinung nach fahren zu viele Autos in der Stadt.",
+        "textEn": "In my opinion, too many cars drive in the city.",
+        "contextNote": "Kurs & Prüfung"
       },
       "informalVariant": {
-        "textDe": "Ich finde, dass man am Wochenende einfach mal abschalten sollte.",
-        "textEn": "I think that one should simply unwind on the weekend.",
-        "contextNote": "Alltagssprachlich / Persönliches Gespräch"
+        "textDe": "Ich finde, dass wir am Wochenende zusammen kochen sollten.",
+        "textEn": "I think that we should cook together on the weekend.",
+        "contextNote": "Alltagssprachlich / Gespräch"
       },
       "miniDialog": {
         "speakerA": "Gesprächspartner",
-        "promptDe": "Was hältst du von Online-Sprachkursen im Vergleich zum Präsenzunterricht?",
-        "promptEn": "What do you think of online language courses compared to in-person classes?",
+        "promptDe": "Wie findest du den neuen Deutschkurs?",
+        "promptEn": "What do you think of the new German course?",
         "speakerB": "Du",
-        "replyDe": "Meiner Meinung nach bieten Online-Kurse eine hervorragende zeitliche Flexibilität.",
-        "replyEn": "In my opinion, online courses offer excellent time flexibility."
+        "replyDe": "Meiner Meinung nach ist der Kurs sehr gut und hilft mir viel.",
+        "replyEn": "In my opinion, the course is very good and helps me a lot."
       }
     },
-    "exampleDe": "Meiner Meinung nach lernt man eine Fremdsprache am besten durch tägliche Anwendung.",
-    "exampleEn": "In my opinion, one learns a foreign language best through daily application.",
+    "exampleDe": "Meiner Meinung nach ist Deutsch lernen sehr interessant.",
+    "exampleEn": "In my opinion, learning German is very interesting.",
     "anatomy": {
       "ipa": "[ˈmaɪ̯nɐ ˈmaɪ̯nʊŋ nax]",
       "caseGovernanceNote": "Postpositional Dativ phrase (\"die Meinung\" → Dativ Feminin \"meiner Meinung\" + \"nach\"). Because the whole 3-word block occupies Position 1 of the main clause, the conjugated VERB must follow immediately in Position 2 (\"Meiner Meinung nach LERNT man …\")—never put a comma or \"dass\" after it!",
@@ -1648,32 +1648,32 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "phrase",
     "grammarLabel": "Wendung · Gemeinsam etwas planen",
     "translation": "I suggest / propose that we …",
-    "highlightTarget": "schlage vor, dass",
+    "highlightTarget": "Ich schlage vor, dass",
     "phraseDetails": {
       "framePattern": "Ich schlage vor, dass wir … [Verb am Ende]  |  Wie wäre es, wenn …?",
       "casePattern": "vorschlagen (trennbar: schlägt … vor) + dass-Satz / Infinitiv mit zu",
       "registerLabel": "Formell & B1 Prüfung",
       "formalVariant": {
-        "textDe": "Ich möchte vorschlagen, den Besprechungstermin auf kommenden Dienstag zu verlegen.",
-        "textEn": "I would like to propose postponing the meeting to next Tuesday.",
-        "contextNote": "Formell / Berufliche E-Mail & Besprechung"
+        "textDe": "Ich schlage vor, dass wir den Termin auf Dienstag legen.",
+        "textEn": "I suggest that we move the appointment to Tuesday.",
+        "contextNote": "E-Mail & Besprechung"
       },
       "informalVariant": {
-        "textDe": "Lass uns doch einfach am Samstag zusammen auf den Wochenmarkt gehen!",
-        "textEn": "Why don’t we just go to the weekly market together on Saturday!",
+        "textDe": "Lass uns am Samstag zusammen auf den Markt gehen!",
+        "textEn": "Let's go to the market together on Saturday!",
         "contextNote": "Informell / Unter Freunden"
       },
       "miniDialog": {
-        "speakerA": "Partner (B1 Teil 3 Planen)",
-        "promptDe": "Wann und wo wollen wir uns für die Vorbereitung unserer Präsentation treffen?",
-        "promptEn": "When and where do we want to meet to prepare our presentation?",
+        "speakerA": "Partner",
+        "promptDe": "Wann und wo wollen wir für die Prüfung lernen?",
+        "promptEn": "When and where do we want to study for the exam?",
         "speakerB": "Du",
-        "replyDe": "Ich schlage vor, dass wir uns am Freitagnachmittag in der Stadtbibliothek treffen.",
-        "replyEn": "I suggest that we meet at the city library on Friday afternoon."
+        "replyDe": "Ich schlage vor, dass wir am Freitag in die Bibliothek gehen.",
+        "replyEn": "I suggest that we go to the library on Friday."
       }
     },
-    "exampleDe": "Ich schlage vor, dass wir uns schon eine halbe Stunde vor Beginn am Eingang treffen.",
-    "exampleEn": "I suggest that we meet at the entrance half an hour before the start.",
+    "exampleDe": "Ich schlage vor, dass wir uns um zehn Uhr treffen.",
+    "exampleEn": "I suggest that we meet at ten o'clock.",
     "anatomy": {
       "ipa": "[ɪç ˈʃlaːɡə foːɐ̯ das]",
       "caseGovernanceNote": "Separable strong verb \"vorschlagen\" (er schlägt vor, schlug vor, hat vorgeschlagen). Can be followed by a \"dass\"-clause (when subjects differ or include \"wir\") or an infinitive clause with \"zu\" (\"Ich schlage vor, mit der Bahn zu fahren\").",
@@ -1713,26 +1713,26 @@ export const RAW_CARDS_DATA: VocabCard[] = [
       "casePattern": "auf + Akkusativ (der Fall → jeden Fall) · Feste Adverbialwendung",
       "registerLabel": "Alltag & Gespräch",
       "formalVariant": {
-        "textDe": "Wir werden Ihre Anregung bei der weiteren Planung unter allen Umständen berücksichtigen.",
-        "textEn": "We will definitely take your suggestion into account in further planning.",
-        "contextNote": "Formell / Offizielle Korrespondenz"
+        "textDe": "Wir kommen auf jeden Fall pünktlich zum Termin.",
+        "textEn": "We will definitely come to the appointment on time.",
+        "contextNote": "E-Mail & Termin"
       },
       "informalVariant": {
-        "textDe": "Klar, da bin ich am Wochenende auf jeden Fall mit dabei!",
-        "textEn": "Sure, I’m definitely in for that this weekend!",
-        "contextNote": "Alltag / Freundschaftliche Zusage"
+        "textDe": "Klar, da bin ich am Wochenende auf jeden Fall dabei!",
+        "textEn": "Sure, I am definitely in for that this weekend!",
+        "contextNote": "Alltag / Unter Freunden"
       },
       "miniDialog": {
         "speakerA": "Freundin",
-        "promptDe": "Kommst du morgen Abend auch zu unserer kleinen Einweihungsparty?",
-        "promptEn": "Are you coming to our little housewarming party tomorrow evening too?",
+        "promptDe": "Kommst du morgen Abend auch zu meinem Geburtstag?",
+        "promptEn": "Are you coming to my birthday tomorrow evening too?",
         "speakerB": "Du",
-        "replyDe": "Ja, auf jeden Fall! Soll ich noch einen Salat oder Getränke mitbringen?",
-        "replyEn": "Yes, definitely! Should I bring a salad or drinks?"
+        "replyDe": "Ja, auf jeden Fall! Soll ich noch Getränke mitbringen?",
+        "replyEn": "Yes, definitely! Should I bring drinks?"
       }
     },
-    "exampleDe": "Lass uns nach der Prüfung auf jeden Fall noch gemeinsam einen Kaffee trinken gehen!",
-    "exampleEn": "Let’s definitely go grab a coffee together after the exam!",
+    "exampleDe": "Ich komme morgen auf jeden Fall zu deiner Party!",
+    "exampleEn": "I am definitely coming to your party tomorrow!",
     "anatomy": {
       "ipa": "[aʊ̯f ˈjeːdn̩ fal]",
       "caseGovernanceNote": "Fixed prepositional idiom with \"auf + Akkusativ\" (der Fall → jeden Fall). Does not change its case in a sentence; its direct negative counterpart is \"auf keinen Fall\" (by no means / under no circumstances).",
@@ -1767,9 +1767,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "verb",
     "grammarLabel": "Verb · trennbar · unregelmäßig",
     "translation": "to depart · to leave · to pull out (train · bus)",
-    "highlightTarget": "fährt",
-    "exampleDe": "Auf welchem Gleis fährt unser Regionalexpress ab?",
-    "exampleEn": "From which platform does our regional train depart?",
+    "highlightTarget": "abgefahren",
+    "exampleDe": "Der Zug nach Berlin ist um neun Uhr abgefahren.",
+    "exampleEn": "The train to Berlin departed at nine o'clock.",
     "anatomy": {
       "ipa": "[ˈapˌfaːʁən]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'sein' (ist abgefahren). · Rektion: von + Dat abfahren, nach + Dat abfahren",
@@ -1853,8 +1853,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Verb · trennbar · unregelmäßig",
     "translation": "to arrive (at a destination) · to depend on (auf + Akk)",
     "highlightTarget": "kommt",
-    "exampleDe": "Wann kommt dein Flug aus Frankfurt an?",
-    "exampleEn": "When does your flight from Frankfurt arrive?",
+    "exampleDe": "Wann kommt dein Flug aus München an?",
+    "exampleEn": "When does your flight from Munich arrive?",
     "anatomy": {
       "ipa": "[ˈanˌkɔmən]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'sein' (ist angekommen). · Rektion: in / an + Dat ankommen, auf + Akk ankommen",
@@ -1939,8 +1939,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Maskulin",
     "translation": "service counter · ticket counter · light switch",
     "highlightTarget": "Schalter",
-    "exampleDe": "Sie können das Ticket online buchen oder direkt am Schalter im Bahnhof kaufen.",
-    "exampleEn": "You can book the ticket online or buy it directly at the counter in the train station.",
+    "exampleDe": "Ich kaufe meine Fahrkarte heute direkt am Schalter.",
+    "exampleEn": "Today I am buying my ticket directly at the counter.",
     "anatomy": {
       "ipa": "[ˈʃaltɐ]",
       "caseGovernanceNote": "Der Nomen. Geräte und Service-Orte auf -er sind meist maskulin: der Schalter, der Rechner. Genitiv Singular: 'des Schalters', Plural: 'die Schalter'.",
@@ -1999,8 +1999,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Feminin",
     "translation": "round trip · return journey",
     "highlightTarget": "Hin- und Rückfahrt",
-    "exampleDe": "Ein Ticket für die Hin- und Rückfahrt ist oft günstiger als zwei Einzelfahrten.",
-    "exampleEn": "A ticket for a round trip is often cheaper than two single rides.",
+    "exampleDe": "Ein Ticket für die Hin- und Rückfahrt kostet zwanzig Euro.",
+    "exampleEn": "A ticket for the round trip costs twenty euros.",
     "anatomy": {
       "ipa": "[ˈhɪn ʊnt ˈʁʏkfaːɐ̯t]",
       "caseGovernanceNote": "Die Nomen. Komposita mit 'die Fahrt': immer feminin (die Hinfahrt, die Rückfahrt, die Abfahrt). Genitiv Singular: 'der Hin- und Rückfahrt', Plural: 'die Hin- und Rückfahrten'.",
@@ -2060,8 +2060,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Feminin",
     "translation": "train connection · rail connection",
     "highlightTarget": "Zugverbindung",
-    "exampleDe": "Zwischen Magdeburg und Berlin gibt es stündlich eine direkte Zugverbindung.",
-    "exampleEn": "Between Magdeburg and Berlin there is a direct train connection every hour.",
+    "exampleDe": "Nach Hamburg gibt es jeden Tag eine gute Zugverbindung.",
+    "exampleEn": "There is a good train connection to Hamburg every day.",
     "anatomy": {
       "ipa": "[ˈtsuːkfɛɐ̯ˌbɪndʊŋ]",
       "caseGovernanceNote": "Die Nomen. Endung -ung = IMMER feminin: die Verbindung. Genitiv Singular: 'der Zugverbindung', Plural: 'die Zugverbindungen'.",
@@ -2121,8 +2121,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Neutrum",
     "translation": "platform · track · rail (railway)",
     "highlightTarget": "Gleis",
-    "exampleDe": "Vorsicht an Gleis 2: Der Intercity nach Leipzig fährt jetzt ein.",
-    "exampleEn": "Caution on track 2: The Intercity to Leipzig is now arriving.",
+    "exampleDe": "Unser Zug nach Köln fährt heute von Gleis vier ab.",
+    "exampleEn": "Our train to Cologne departs from platform four today.",
     "anatomy": {
       "ipa": "[ɡlaɪ̯s]",
       "caseGovernanceNote": "Das Nomen. Einsilbiges Neutrum: das Gleis, das Rad, das Boot. Genitiv Singular: 'des Gleises', Plural: 'die Gleise'.",
@@ -2181,9 +2181,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "verb",
     "grammarLabel": "Verb · trennbar · unregelmäßig",
     "translation": "to plan · to intend to do · to have plans",
-    "highlightTarget": "vor",
-    "exampleDe": "Hast du heute Abend schon etwas vor oder wollen wir zusammen kochen?",
-    "exampleEn": "Do you already have plans tonight or shall we cook together?",
+    "highlightTarget": "vorhaben",
+    "exampleDe": "Weißt du schon, was wir am Wochenende vorhaben?",
+    "exampleEn": "Do you already know what we are planning to do on the weekend?",
     "anatomy": {
       "ipa": "[ˈfoːɐ̯ˌhaːbn̩]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat vorgehabt). · Rektion: etwas vorhaben, vorhaben, zu + Infinitiv",
@@ -2267,8 +2267,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Maskulin",
     "translation": "meeting place · meeting point",
     "highlightTarget": "Treffpunkt",
-    "exampleDe": "Unser Treffpunkt ist morgen um 10 Uhr vor dem Haupteingang des Bahnhofs.",
-    "exampleEn": "Our meeting point is tomorrow at 10 AM in front of the main entrance of the station.",
+    "exampleDe": "Unser Treffpunkt ist morgen um zehn Uhr vor dem Kino.",
+    "exampleEn": "Our meeting point is tomorrow at ten o'clock in front of the cinema.",
     "anatomy": {
       "ipa": "[ˈtʁɛfˌpʊŋkt]",
       "caseGovernanceNote": "Der Nomen. Kompositum mit 'der Punkt': Maskulinum (der Treffpunkt, der Zeitpunkt, der Standpunkt). Genitiv Singular: 'des Treffpunkts / Treffpunktes', Plural: 'die Treffpunkte'.",
@@ -2327,8 +2327,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Feminin",
     "translation": "delay · lateness",
     "highlightTarget": "Verspätung",
-    "exampleDe": "Der Zug hat heute leider zwanzig Minuten Verspätung wegen einer Weichenstörung.",
-    "exampleEn": "The train unfortunately has a twenty-minute delay today due to a switch malfunction.",
+    "exampleDe": "Mein Zug hat heute leider zehn Minuten Verspätung.",
+    "exampleEn": "Unfortunately, my train is ten minutes late today.",
     "anatomy": {
       "ipa": "[fɛɐ̯ˈʃpɛːtʊŋ]",
       "caseGovernanceNote": "Die Nomen. Endung -ung = IMMER feminin: die Verspätung. Genitiv Singular: 'der Verspätung', Plural: 'die Verspätungen'.",
@@ -2387,9 +2387,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "noun",
     "grammarLabel": "Nomen-Paar · Maskulin",
     "translation": "traffic and traffic jam",
-    "highlightTarget": "des",
-    "exampleDe": "Wegen des dichten Berufsverkehrs standen wir über eine Stunde im Stau.",
-    "exampleEn": "Because of heavy commuter traffic, we were stuck in a traffic jam for over an hour.",
+    "highlightTarget": "Stau",
+    "exampleDe": "Am Morgen gibt es oft viel Verkehr und einen langen Stau.",
+    "exampleEn": "In the morning there is often heavy traffic and a long traffic jam.",
     "anatomy": {
       "ipa": "[fɛɐ̯ˈkeːɐ̯ ʊnt ʃtaʊ̯]",
       "caseGovernanceNote": "Der Nomen. Beide Nomen sind maskulin: der Verkehr, der Stau. Plural von Stau: die Staus. Genitiv Singular: 'des Verkehrs / des Staus', Plural: 'die Staus / Verkehr (kein Plural)'.",
@@ -2450,8 +2450,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Neutrum",
     "translation": "means of transport · public transport vehicle",
     "highlightTarget": "Verkehrsmittel",
-    "exampleDe": "Das Fahrrad ist in deutschen Universitätsstädten das beliebteste Verkehrsmittel.",
-    "exampleEn": "The bicycle is the most popular means of transport in German university cities.",
+    "exampleDe": "Das Fahrrad ist in der Stadt mein liebstes Verkehrsmittel.",
+    "exampleEn": "The bicycle is my favorite means of transport in the city.",
     "anatomy": {
       "ipa": "[fɛɐ̯ˈkeːɐ̯sˌmɪtl̩]",
       "caseGovernanceNote": "Das Nomen. Kompositum mit 'das Mittel': alle Nomen auf Mittel sind Neutrum (das Verkehrsmittel, das Hilfsmittel, das Lebensmittel). Genitiv Singular: 'des Verkehrsmittels', Plural: 'die Verkehrsmittel'.",
@@ -2510,8 +2510,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Feminin",
     "translation": "traffic light",
     "highlightTarget": "Ampel",
-    "exampleDe": "Biegen Sie an der zweiten Ampel nach links in die Hauptstraße ab.",
-    "exampleEn": "Turn left at the second traffic light into the main street.",
+    "exampleDe": "An der nächsten Ampel gehen wir einfach nach links.",
+    "exampleEn": "At the next traffic light we simply go to the left.",
     "anatomy": {
       "ipa": "[ˈampl̩]",
       "caseGovernanceNote": "Die Nomen. Geräte zur Signalisierung auf -el: feminin: die Ampel, die Glocke. Genitiv Singular: 'der Ampel', Plural: 'die Ampeln'.",
@@ -2571,8 +2571,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Maskulin",
     "translation": "connection (train · bus · flight) · internet/phone connection",
     "highlightTarget": "Anschluss",
-    "exampleDe": "Wegen der Verspätung habe ich meinen Anschlusszug in Hannover verpasst.",
-    "exampleEn": "Because of the delay, I missed my connecting train in Hanover.",
+    "exampleDe": "Mein Zug war zu spät, also habe ich den Anschluss verpasst.",
+    "exampleEn": "My train was too late, so I missed my connection.",
     "anatomy": {
       "ipa": "[ˈanˌʃlʊs]",
       "caseGovernanceNote": "Der Nomen. Stamm vom Verb 'anschließen': Maskulin mit Umlaut-Plural: der Anschluss → die Anschlüsse. Genitiv Singular: 'des Anschlusses', Plural: 'die Anschlüsse'.",
@@ -2633,8 +2633,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Verb · untrennbar",
     "translation": "to miss (train · bus · chance · flight)",
     "highlightTarget": "verpasst",
-    "exampleDe": "Keine Sorge, wenn du den Zug verpasst, nimmst du einfach den nächsten.",
-    "exampleEn": "No worries, if you miss the train, you simply take the next one.",
+    "exampleDe": "Ich habe heute Morgen leider meinen Bus verpasst.",
+    "exampleEn": "Unfortunately, I missed my bus this morning.",
     "anatomy": {
       "ipa": "[fɛɐ̯ˈpasn̩]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat verpasst). · Rektion: den Zug / Bus / Flug (Akk) verpassen",
@@ -2715,8 +2715,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Maskulin",
     "translation": "timetable · transit schedule",
     "highlightTarget": "Fahrplan",
-    "exampleDe": "Laut offiziellem Fahrplan fährt die Straßenbahn alle zehn Minuten.",
-    "exampleEn": "According to the official timetable, the tram runs every ten minutes.",
+    "exampleDe": "Ich schaue schnell im Fahrplan, wann der nächste Bus fährt.",
+    "exampleEn": "I am quickly checking the timetable to see when the next bus leaves.",
     "anatomy": {
       "ipa": "[ˈfaːɐ̯ˌplaːn]",
       "caseGovernanceNote": "Der Nomen. Kompositum mit 'der Plan': Maskulin mit Umlaut-Plural: der Fahrplan → die Fahrpläne. Genitiv Singular: 'des Fahrplans', Plural: 'die Fahrpläne'.",
@@ -2777,8 +2777,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Feminin",
     "translation": "gas station · petrol station",
     "highlightTarget": "Tankstelle",
-    "exampleDe": "Wir müssen an der nächsten Tankstelle anhalten, um Benzin nachzufüllen.",
-    "exampleEn": "We have to stop at the next gas station to top up fuel.",
+    "exampleDe": "Wir halten kurz an der Tankstelle und kaufen Wasser.",
+    "exampleEn": "We are stopping briefly at the gas station to buy water.",
     "anatomy": {
       "ipa": "[ˈtaŋkˌʃtɛlə]",
       "caseGovernanceNote": "Die Nomen. Kompositum mit 'die Stelle': immer feminin (die Tankstelle, die Haltestelle, die Baustelle). Genitiv Singular: 'der Tankstelle', Plural: 'die Tankstellen'.",
@@ -2838,8 +2838,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Maskulin",
     "translation": "driver's license · driving permit",
     "highlightTarget": "Führerschein",
-    "exampleDe": "In Deutschland darf man ab 17 Jahren mit Begleitung Auto fahren (begleitetes Fahren). (Führerschein)",
-    "exampleEn": "In Germany, one is allowed to drive from age 17 with an escort (accompanied driving).",
+    "exampleDe": "Mein Bruder hat letzte Woche endlich seinen Führerschein gemacht.",
+    "exampleEn": "My brother finally got his driver's license last week.",
     "anatomy": {
       "ipa": "[ˈfyːʁɐˌʃaɪ̯n]",
       "caseGovernanceNote": "Der Nomen. Nomen auf -schein sind immer maskulin: der Führerschein, der Geldschein, der Gutschein. Genitiv Singular: 'des Führerscheins', Plural: 'die Führerscheine'.",
@@ -2900,8 +2900,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Adjektiv",
     "translation": "useful · helpful · handy",
     "highlightTarget": "nützlich",
-    "exampleDe": "Die DB Navigator App ist für Bahnreisende in Deutschland extrem nützlich.",
-    "exampleEn": "The DB Navigator app is extremely useful for train travellers in Germany.",
+    "exampleDe": "Diese Bus-App ist im Alltag wirklich sehr nützlich.",
+    "exampleEn": "This bus app is really very useful in everyday life.",
     "anatomy": {
       "ipa": "[ˈnʏtslɪç]",
       "caseGovernanceNote": "Adjektiv mit regelmäßigen Endungen nach bestimmtem, unbestimmtem und ohne Artikel.",
@@ -2962,8 +2962,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Adjektiv",
     "translation": "comfortable · cozy · convenient",
     "highlightTarget": "bequem",
-    "exampleDe": "Die Sitze in der ersten Klasse des ICE sind besonders breit und bequem.",
-    "exampleEn": "The seats in the first class of the ICE are especially wide and comfortable.",
+    "exampleDe": "Die Sitze in diesem neuen Zug sind sehr bequem.",
+    "exampleEn": "The seats on this new train are very comfortable.",
     "anatomy": {
       "ipa": "[bəˈkveːm]",
       "caseGovernanceNote": "Adjektiv mit regelmäßigen Endungen nach bestimmtem, unbestimmtem und ohne Artikel.",
@@ -3023,8 +3023,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Lokal- · Situationsadverb",
     "translation": "on the way · en route · travelling",
     "highlightTarget": "unterwegs",
-    "exampleDe": "Ich bin gerade noch unterwegs im Bus, aber in zehn Minuten bei dir.",
-    "exampleEn": "I am still on the way on the bus, but with you in ten minutes.",
+    "exampleDe": "Ich bin schon unterwegs und komme in zehn Minuten.",
+    "exampleEn": "I am already on my way and will arrive in ten minutes.",
     "anatomy": {
       "ipa": "[ʊntɐˈveːks]",
       "caseGovernanceNote": "Adjektiv mit regelmäßigen Endungen nach bestimmtem, unbestimmtem und ohne Artikel.",
@@ -3084,8 +3084,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Feminin",
     "translation": "route · distance · stretch of road/track",
     "highlightTarget": "Strecke",
-    "exampleDe": "Die Strecke von Magdeburg nach Leipzig dauert mit dem IC weniger als eine Stunde.",
-    "exampleEn": "The route from Magdeburg to Leipzig takes less than one hour by IC.",
+    "exampleDe": "Die Strecke zur Arbeit dauert mit dem Bus zwanzig Minuten.",
+    "exampleEn": "The route to work takes twenty minutes by bus.",
     "anatomy": {
       "ipa": "[ˈʃtʁɛkə]",
       "caseGovernanceNote": "Die Nomen. Zweisilbige Nomen auf -e: feminin: die Strecke. Genitiv Singular: 'der Strecke', Plural: 'die Strecken'.",
@@ -3144,8 +3144,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Feminin",
     "translation": "construction site · roadworks",
     "highlightTarget": "Baustelle",
-    "exampleDe": "Wegen einer Baustelle auf den Gleisen müssen die Züge heute umgeleitet werden.",
-    "exampleEn": "Because of construction work on the tracks, the trains must be diverted today.",
+    "exampleDe": "Auf der Hauptstraße gibt es heute eine große Baustelle.",
+    "exampleEn": "There is a big construction site on the main street today.",
     "anatomy": {
       "ipa": "[ˈbaʊ̯ˌʃtɛlə]",
       "caseGovernanceNote": "Die Nomen. Nomen auf -stelle sind immer feminin: die Baustelle, die Haltestelle. Genitiv Singular: 'der Baustelle', Plural: 'die Baustellen'.",
@@ -3204,9 +3204,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "phrase",
     "grammarLabel": "Kollokation · Unterwegs",
     "translation": "to catch the bus · to make it in time for the bus",
-    "highlightTarget": "den",
-    "exampleDe": "Wenn wir schnell gehen, erreichen wir den Bus noch locker!",
-    "exampleEn": "If we walk fast, we will easily catch the bus!",
+    "highlightTarget": "den Bus erreichen",
+    "exampleDe": "Wir müssen schnell laufen, dann können wir den Bus erreichen.",
+    "exampleEn": "We have to walk fast, then we can catch the bus.",
     "anatomy": {
       "ipa": "[deːn bʊs ɛɐ̯ˈʁaɪ̯çn̩]",
       "caseGovernanceNote": "Feste Wendung / Redemittel für Alltag und B1-Prüfung. Struktur: 'den Bus / Zug / Anschluss erreichen'.",
@@ -3234,22 +3234,22 @@ export const RAW_CARDS_DATA: VocabCard[] = [
       "casePattern": "Feste Wendung im Kontext",
       "registerLabel": "Alltag & Gespräch",
       "formalVariant": {
-        "textDe": "In formellem Kontext: den Bus erreichen",
-        "textEn": "In formal context: to catch the bus · to make it in time for the bus",
-        "contextNote": "B1 Prüfung & Gespräch"
+        "textDe": "Wenn wir jetzt gehen, können wir den Bus noch erreichen.",
+        "textEn": "If we leave now, we can still catch the bus.",
+        "contextNote": "Im Gespräch"
       },
       "informalVariant": {
-        "textDe": "Im Alltag: den Bus erreichen",
-        "textEn": "In daily life: to catch the bus · to make it in time for the bus",
-        "contextNote": "Umgangssprachlich"
+        "textDe": "Lauf schnell, wir müssen den Bus noch erreichen!",
+        "textEn": "Run fast, we still have to catch the bus!",
+        "contextNote": "Unter Freunden"
       },
       "miniDialog": {
-        "speakerA": "Person A",
-        "promptDe": "Beeil dich, die Tram fährt in zwei Minuten ab!",
-        "promptEn": "What do you say about to catch the bus · to make it in time for the bus?",
-        "speakerB": "Person B",
-        "replyDe": "Keine Sorge, wir erreichen sie rechtzeitig.",
-        "replyEn": "That is right: to catch the bus · to make it in time for the bus!"
+        "speakerA": "Freund",
+        "promptDe": "Beeil dich, der Bus fährt in zwei Minuten ab!",
+        "promptEn": "Hurry up, the bus leaves in two minutes!",
+        "speakerB": "Du",
+        "replyDe": "Keine Sorge, wir können den Bus noch erreichen.",
+        "replyEn": "Don't worry, we can still catch the bus."
       }
     }
   },
@@ -3262,8 +3262,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Neutrum · Kraftstoff",
     "translation": "gasoline · petrol · fuel",
     "highlightTarget": "Benzin",
-    "exampleDe": "Die Benzinpreise an den Tankstellen ändern sich im Laufe des Tages mehrmals.",
-    "exampleEn": "Fuel prices at petrol stations change several times during the day.",
+    "exampleDe": "Unser Auto braucht bald wieder neues Benzin.",
+    "exampleEn": "Our car will soon need new gasoline again.",
     "anatomy": {
       "ipa": "[bɛnˈtsiːn]",
       "caseGovernanceNote": "Das Nomen. Chemische Stoffe und Treibstoffe sind meistens Neutrum: das Benzin, das Gas, das Öl. Genitiv Singular: 'des Benzins', Plural: '—'.",
@@ -3324,8 +3324,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Präposition · Ortsangabe",
     "translation": "opposite · across from (+ Dativ)",
     "highlightTarget": "gegenüber",
-    "exampleDe": "Die Apotheke befindet sich direkt gegenüber der großen Universitätsklinik.",
-    "exampleEn": "The pharmacy is located directly opposite the large university clinic.",
+    "exampleDe": "Die kleine Apotheke ist direkt gegenüber dem Supermarkt.",
+    "exampleEn": "The small pharmacy is directly across from the supermarket.",
     "anatomy": {
       "ipa": "[ɡeːɡn̩ˈʔyːbɐ]",
       "caseGovernanceNote": "Dativ-Präposition. Verlangt festen Kasus in zeitlichen oder örtlichen Angaben.",
@@ -3366,8 +3366,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Präposition · Wegbeschreibung",
     "translation": "along (following a street · river · wall)",
     "highlightTarget": "entlang",
-    "exampleDe": "Gehen Sie den Fluss etwa fünfhundert Meter entlang bis zur Holzbrücke.",
-    "exampleEn": "Walk along the river for about five hundred meters up to the wooden bridge.",
+    "exampleDe": "Am Sonntag gehen wir oft den Fluss entlang spazieren.",
+    "exampleEn": "On Sunday we often go for a walk along the river.",
     "anatomy": {
       "ipa": "[ɛntˈlaŋ]",
       "caseGovernanceNote": "Postposition mit Akkusativ. Verlangt festen Kasus in zeitlichen oder örtlichen Angaben.",
@@ -3408,8 +3408,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Feminin · Orientierung",
     "translation": "intersection · junction · crossroads",
     "highlightTarget": "Kreuzung",
-    "exampleDe": "Fahren Sie an der nächsten großen Kreuzung bitte geradeaus weiter.",
-    "exampleEn": "At the next large intersection, please continue driving straight ahead.",
+    "exampleDe": "An der großen Kreuzung fahren wir geradeaus weiter.",
+    "exampleEn": "At the big intersection we continue driving straight ahead.",
     "anatomy": {
       "ipa": "[ˈkʁɔɪ̯tsʊŋ]",
       "caseGovernanceNote": "Die Nomen. Endung -ung = IMMER feminin: die Kreuzung. Genitiv Singular: 'der Kreuzung', Plural: 'die Kreuzungen'.",
@@ -3469,9 +3469,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "verb",
     "grammarLabel": "Verb · regelmäßig",
     "translation": "to commute (travel regularly between home and work/study)",
-    "highlightTarget": "Pendeln",
-    "exampleDe": "Das Pendeln mit der Bahn ist oft stressfreier als die tägliche Fahrt mit dem Auto.",
-    "exampleEn": "Commuting by train is often less stressful than the daily drive by car.",
+    "highlightTarget": "pendeln",
+    "exampleDe": "Viele Menschen pendeln jeden Tag mit dem Zug zur Arbeit.",
+    "exampleEn": "Many people commute to work by train every day.",
     "anatomy": {
       "ipa": "[ˈpɛndl̩n]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'sein' (ist gependelt). · Rektion: zwischen + Dat und + Dat pendeln",
@@ -3553,8 +3553,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Feminin",
     "translation": "queue · line of waiting people · snake",
     "highlightTarget": "Schlange",
-    "exampleDe": "Vor dem Fahrkartenschalter am Hauptbahnhof gab es heute eine sehr lange Schlange.",
-    "exampleEn": "In front of the ticket counter at the main station, there was a very long queue today.",
+    "exampleDe": "Vor der Kasse gab es heute eine lange Schlange.",
+    "exampleEn": "There was a long queue in front of the checkout today.",
     "anatomy": {
       "ipa": "[ˈʃlaŋə]",
       "caseGovernanceNote": "Die Nomen. Zweisilbiges Nomen auf -e: feminin: die Schlange. Genitiv Singular: 'der Schlange', Plural: 'die Schlangen'.",
@@ -3613,8 +3613,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Maskulin · Reisedokument",
     "translation": "passport",
     "highlightTarget": "Reisepass",
-    "exampleDe": "Für Reisen außerhalb der Europäischen Union muss der Reisepass noch mindestens sechs Monate gültig sein.",
-    "exampleEn": "For travel outside the European Union, the passport must still be valid for at least six months.",
+    "exampleDe": "Für die Reise ins Ausland brauche ich meinen Reisepass.",
+    "exampleEn": "For the trip abroad I need my passport.",
     "anatomy": {
       "ipa": "[ˈʁaɪ̯zəˌpas]",
       "caseGovernanceNote": "Der Nomen. Kompositum mit 'der Pass': Maskulin mit Umlaut-Plural: der Reisepass → die Reisepässe. Genitiv Singular: 'des Reisepasses', Plural: 'die Reisepässe'.",
@@ -3673,8 +3673,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Maskulin",
     "translation": "ticket inspector · controller (train · tram)",
     "highlightTarget": "Kontrolleur",
-    "exampleDe": "Als der Kontrolleur in die Straßenbahn einstieg, suchten alle Fahrgäste nach ihren Fahrscheinen.",
-    "exampleEn": "When the ticket inspector boarded the tram, all passengers searched for their tickets.",
+    "exampleDe": "Der Kontrolleur im Zug möchte jetzt unsere Fahrkarten sehen.",
+    "exampleEn": "The ticket inspector on the train wants to see our tickets now.",
     "anatomy": {
       "ipa": "[kɔntʁɔˈløːɐ̯]",
       "caseGovernanceNote": "Der Nomen. Personenbezeichnungen französischer Herkunft auf -eur sind maskulin: der Kontrolleur, der Ingenieur, der Friseur. Genitiv Singular: 'des Kontrolleurs', Plural: 'die Kontrolleure'.",
@@ -3731,9 +3731,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "noun",
     "grammarLabel": "Nomen · Feminin",
     "translation": "breakdown (car · train) · puncture · glitch · mishap",
-    "highlightTarget": "der",
-    "exampleDe": "Mitten auf der Autobahn hatten wir eine Reifenpanne und mussten den ADAC rufen.",
-    "exampleEn": "In the middle of the highway, we had a tire puncture and had to call the ADAC.",
+    "highlightTarget": "Panne",
+    "exampleDe": "Unser Auto hatte gestern leider eine kleine Panne.",
+    "exampleEn": "Unfortunately, our car had a small breakdown yesterday.",
     "anatomy": {
       "ipa": "[ˈpanə]",
       "caseGovernanceNote": "Die Nomen. Zweisilbiges Nomen auf -e: feminin: die Panne. Genitiv Singular: 'der Panne', Plural: 'die Pannen'.",
@@ -3792,8 +3792,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Maskulin",
     "translation": "excursion · day trip · outing",
     "highlightTarget": "Ausflug",
-    "exampleDe": "Am kommenden Sonntag machen wir bei schönem Wetter einen Ausflug in den Harz.",
-    "exampleEn": "Next Sunday, in nice weather, we are going on an excursion to the Harz mountains.",
+    "exampleDe": "Am Wochenende machen wir einen Ausflug an den See.",
+    "exampleEn": "On the weekend we are going on a day trip to the lake.",
     "anatomy": {
       "ipa": "[ˈaʊ̯sˌfluːk]",
       "caseGovernanceNote": "Der Nomen. Stamm vom Verb 'fliegen': Maskulin mit Umlaut-Plural: der Ausflug → die Ausflüge. Genitiv Singular: 'des Ausflugs / Ausfluges', Plural: 'die Ausflüge'.",
@@ -3853,8 +3853,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Maskulin · Tourismus",
     "translation": "tour guide · tour leader",
     "highlightTarget": "Reiseleiter",
-    "exampleDe": "Unser Reiseleiter sprach fließend Deutsch und zeigte uns alle historischen Sehenswürdigkeiten.",
-    "exampleEn": "Our tour guide spoke fluent German and showed us all historical sights.",
+    "exampleDe": "Unser Reiseleiter erklärt uns die Stadt sehr gut.",
+    "exampleEn": "Our tour guide explains the city to us very well.",
     "anatomy": {
       "ipa": "[ˈʁaɪ̯zəˌlaɪ̯tɐ]",
       "caseGovernanceNote": "Der Nomen. Personenbezeichnungen auf -er sind immer maskulin: der Reiseleiter. Genitiv Singular: 'des Reiseleiters', Plural: 'die Reiseleiter'.",
@@ -3915,8 +3915,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Partizipiales Adjektiv",
     "translation": "taped shut · sealed with glue · stuck shut",
     "highlightTarget": "zugeklebt",
-    "exampleDe": "Das Paket war mit viel Klebeband fest zugeklebt.",
-    "exampleEn": "The package was firmly taped shut with plenty of tape.",
+    "exampleDe": "Das Paket war mit Klebeband fest zugeklebt.",
+    "exampleEn": "The package was firmly taped shut with tape.",
     "anatomy": {
       "ipa": "[ˈtsuːɡəˌkleːpt]",
       "caseGovernanceNote": "Adjektiv mit regelmäßigen Endungen nach bestimmtem, unbestimmtem und ohne Artikel.",
@@ -3975,9 +3975,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "verb",
     "grammarLabel": "Verb · trennbar · unregelmäßig",
     "translation": "to come back · to return",
-    "highlightTarget": "zurück",
-    "exampleDe": "Ich bin gleich wieder da, ich komme in zehn Minuten zurück.",
-    "exampleEn": "I will be right back, I am returning in ten minutes.",
+    "highlightTarget": "zurückgekommen",
+    "exampleDe": "Wann bist du gestern Abend aus Berlin zurückgekommen?",
+    "exampleEn": "When did you come back from Berlin last night?",
     "anatomy": {
       "ipa": "[tsuˈʁʏkˌkɔmən]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'sein' (ist zurückgekommen). · Rektion: von / aus + Dat zurückkommen",
@@ -4059,8 +4059,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Adjektiv · Häufigkeitsadverb",
     "translation": "frequent · often · common",
     "highlightTarget": "häufig",
-    "exampleDe": "Auf dieser Bahnstrecke kommt es häufig zu Verspätungen.",
-    "exampleEn": "On this railway line, delays occur frequently.",
+    "exampleDe": "Dieser Bus hat am Morgen leider häufig Verspätung.",
+    "exampleEn": "Unfortunately, this bus is frequently late in the morning.",
     "anatomy": {
       "ipa": "[ˈhɔɪ̯fɪç]",
       "caseGovernanceNote": "Adjektiv mit regelmäßigen Endungen nach bestimmtem, unbestimmtem und ohne Artikel.",
@@ -4118,9 +4118,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "verb",
     "grammarLabel": "Verb · reflexiv · regelmäßig",
     "translation": "to relax · unwind · ease tension",
-    "highlightTarget": "entspannst",
-    "exampleDe": "Wie entspannst du dich am liebsten nach einem stressigen Tag?",
-    "exampleEn": "How do you prefer to relax after a stressful day?",
+    "highlightTarget": "entspannen",
+    "exampleDe": "Am Wochenende möchte ich mich zu Hause einfach entspannen.",
+    "exampleEn": "On the weekend I just want to relax at home.",
     "anatomy": {
       "ipa": "[ɛntˈʃpanən]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat sich entspannt). · Rektion: sich entspannen bei + Dat",
@@ -4201,8 +4201,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Adjektiv",
     "translation": "exciting · thrilling · suspenseful",
     "highlightTarget": "spannend",
-    "exampleDe": "Die Zugfahrt durch die Schweizer Alpen war ein spannendes Erlebnis.",
-    "exampleEn": "The train journey through the Swiss Alps was an exciting experience.",
+    "exampleDe": "Der neue Film im Kino war wirklich sehr spannend.",
+    "exampleEn": "The new movie at the cinema was really very exciting.",
     "anatomy": {
       "ipa": "[ˈʃpanənt]",
       "caseGovernanceNote": "Adjektiv mit regelmäßigen Endungen nach bestimmtem, unbestimmtem und ohne Artikel.",
@@ -4262,8 +4262,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Femininum",
     "translation": "roller coaster (literal and figurative emotional ride)",
     "highlightTarget": "Achterbahn",
-    "exampleDe": "Im Vergnügungspark sind wir dreimal mit der großen Achterbahn gefahren.",
-    "exampleEn": "In the amusement park we rode the big roller coaster three times.",
+    "exampleDe": "Die Kinder fahren im Park am liebsten mit der Achterbahn.",
+    "exampleEn": "The children like riding the roller coaster best at the park.",
     "anatomy": {
       "ipa": "[ˈaxtɐˌbaːn]",
       "caseGovernanceNote": "Die Nomen. Zusammensetzung mit Bahn (die Bahn): feminin. Genitiv Singular: 'der Achterbahn', Plural: 'die Achterbahnen'.",
@@ -4321,9 +4321,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "noun",
     "grammarLabel": "Nomen · Maskulinum",
     "translation": "price · cost · fare · award · prize",
-    "highlightTarget": "Preise",
-    "exampleDe": "Die Preise für Bahntickets sind am Wochenende oft höher als unter der Woche.",
-    "exampleEn": "Prices for train tickets are often higher on weekends than during the week.",
+    "highlightTarget": "Preis",
+    "exampleDe": "Der Preis für das Zugticket ist heute ziemlich hoch.",
+    "exampleEn": "The price for the train ticket is quite high today.",
     "anatomy": {
       "ipa": "[pʁaɪ̯s]",
       "caseGovernanceNote": "Der Nomen. Einsilbige Maskulina: der Preis, der Tag, der Tisch. Genitiv Singular: 'des Preises', Plural: 'die Preise'.",
@@ -4382,9 +4382,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "noun",
     "grammarLabel": "Nomen · Maskulinum",
     "translation": "exchange · interchange (cultural · student · or parts)",
-    "highlightTarget": "Schüleraustausch",
-    "exampleDe": "Durch den deutsch-französischen Schüleraustausch hat sie viele neue Freunde gefunden.",
-    "exampleEn": "Through the German-French student exchange she made many new friends.",
+    "highlightTarget": "Austausch",
+    "exampleDe": "Meine Tochter macht im Sommer einen Austausch in Spanien.",
+    "exampleEn": "My daughter is doing an exchange in Spain in the summer.",
     "anatomy": {
       "ipa": "[ˈaʊ̯sˌtaʊ̯ʃ]",
       "caseGovernanceNote": "Der Nomen. Stammform von Verben (austauschen): meist maskulin (der Austausch, der Umtausch). Genitiv Singular: 'des Austauschs / Austausches', Plural: 'die Austausche'.",
@@ -4444,8 +4444,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Redewendung · Umg.",
     "translation": "pretty mobile · very flexible in getting around",
     "highlightTarget": "ganz schön mobil",
-    "exampleDe": "Mit E-Bike und Deutschlandticket ist man in der Stadt ganz schön mobil.",
-    "exampleEn": "With an e-bike and Deutschlandticket, one is pretty mobile in the city.",
+    "exampleDe": "Mit dem Fahrrad ist man in der Stadt ganz schön mobil.",
+    "exampleEn": "With a bicycle, you are pretty mobile in the city.",
     "anatomy": {
       "ipa": "[ɡants ʃøːn moˈbiːl]",
       "caseGovernanceNote": "Feste Wendung / Redemittel für Alltag und B1-Prüfung. Struktur: 'ganz schön mobil sein mit [Dativ]'.",
@@ -4471,22 +4471,22 @@ export const RAW_CARDS_DATA: VocabCard[] = [
       "casePattern": "Feste Wendung im Kontext",
       "registerLabel": "Alltag & Gespräch",
       "formalVariant": {
-        "textDe": "In formellem Kontext: ganz schön mobil sein",
-        "textEn": "In formal context: pretty mobile · very flexible in getting around",
-        "contextNote": "B1 Prüfung & Gespräch"
+        "textDe": "Mit dem Zug sind wir auch ohne Auto sehr mobil.",
+        "textEn": "By train we are also very mobile without a car.",
+        "contextNote": "Neutral / Kurs"
       },
       "informalVariant": {
-        "textDe": "Im Alltag: ganz schön mobil sein",
-        "textEn": "In daily life: pretty mobile · very flexible in getting around",
+        "textDe": "Mit meinem E-Bike bin ich hier ganz schön mobil!",
+        "textEn": "With my e-bike I am pretty mobile here!",
         "contextNote": "Umgangssprachlich"
       },
       "miniDialog": {
-        "speakerA": "Person A",
-        "promptDe": "Brauchst du in München eigentlich ein eigenes Auto?",
-        "promptEn": "What do you say about pretty mobile · very flexible in getting around?",
-        "speakerB": "Person B",
-        "replyDe": "Nein, mit Tram, U-Bahn und Carsharing ist man hier ganz schön mobil!",
-        "replyEn": "That is right: pretty mobile · very flexible in getting around!"
+        "speakerA": "Freund",
+        "promptDe": "Brauchst du in Berlin eigentlich ein eigenes Auto?",
+        "promptEn": "Do you actually need your own car in Berlin?",
+        "speakerB": "Du",
+        "replyDe": "Nein, mit Bus und U-Bahn bin ich ganz schön mobil!",
+        "replyEn": "No, with the bus and subway I am pretty mobile!"
       }
     }
   },
@@ -4499,8 +4499,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Partizipiales Adjektiv",
     "translation": "annoyed · irritated · exasperated",
     "highlightTarget": "genervt",
-    "exampleDe": "Die Fahrgäste waren wegen der vielen Zugausfälle extrem genervt.",
-    "exampleEn": "The passengers were extremely annoyed because of the many train cancellations.",
+    "exampleDe": "Alle Leute im Stau waren heute wirklich genervt.",
+    "exampleEn": "Everyone in the traffic jam was really annoyed today.",
     "anatomy": {
       "ipa": "[ɡəˈnɛʁft]",
       "caseGovernanceNote": "Adjektiv mit regelmäßigen Endungen nach bestimmtem, unbestimmtem und ohne Artikel.",
@@ -4561,8 +4561,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Femininum",
     "translation": "lady · queen (chess · cards)",
     "highlightTarget": "Dame",
-    "exampleDe": "Eine ältere Dame bat mich am Bahnhof um Hilfe mit ihrem schweren Koffer.",
-    "exampleEn": "An elderly lady asked me at the station for help with her heavy suitcase.",
+    "exampleDe": "Eine freundliche Dame hat mir den Weg zum Bahnhof gezeigt.",
+    "exampleEn": "A friendly lady showed me the way to the train station.",
     "anatomy": {
       "ipa": "[ˈdaːmə]",
       "caseGovernanceNote": "Die Nomen. Wörter auf -e mit natürlichem weiblichen Geschlecht: immer feminin. Genitiv Singular: 'der Dame', Plural: 'die Damen'.",
@@ -4618,9 +4618,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "verb",
     "grammarLabel": "Verb · regelmäßig",
     "translation": "to mix · blend · shuffle (cards)",
-    "highlightTarget": "mischt",
-    "exampleDe": "Auf einer Radreise mischt man sportliche Aktivität mit Kultur.",
-    "exampleEn": "On a bicycle tour one mixes athletic activity with culture.",
+    "highlightTarget": "mische",
+    "exampleDe": "Für den Salat mische ich Tomaten, Gurken und Öl.",
+    "exampleEn": "For the salad I mix tomatoes, cucumbers, and oil.",
     "anatomy": {
       "ipa": "[ˈmɪʃn̩]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat gemischt). · Rektion: etwas (Akk) mit + Dat mischen",
@@ -4701,8 +4701,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Verb · trennbar · unregelmäßig",
     "translation": "to take off (hat/luggage) · to lose weight · to decline/decrease",
     "highlightTarget": "abgenommen",
-    "exampleDe": "Am Ziel angekommen, haben wir die Packtaschen vom Fahrrad abgenommen.",
-    "exampleEn": "Arriving at the destination, we took the panniers off the bicycle.",
+    "exampleDe": "Ich habe gestern meine Tasche vom Fahrrad abgenommen.",
+    "exampleEn": "Yesterday I took my bag off the bicycle.",
     "anatomy": {
       "ipa": "[ˈapˌneːmən]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat abgenommen). · Rektion: jemandem (Dat) etwas (Akk) abnehmen",
@@ -4784,8 +4784,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Zusammengesetztes Adjektiv",
     "translation": "brand-new · up to the minute · cutting-edge · breaking",
     "highlightTarget": "topaktuell",
-    "exampleDe": "Die DB-App liefert topaktuelle Verkehrsmeldungen in Echtzeit.",
-    "exampleEn": "The DB app delivers up-to-the-minute traffic reports in real time.",
+    "exampleDe": "Diese Nachrichten auf der Webseite sind immer topaktuell.",
+    "exampleEn": "This news on the website is always completely up to date.",
     "anatomy": {
       "ipa": "[ˈtɔpʔakˌtu̯ɛl]",
       "caseGovernanceNote": "Adjektiv mit regelmäßigen Endungen nach bestimmtem, unbestimmtem und ohne Artikel.",
@@ -4845,7 +4845,7 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "translation": "the day after tomorrow",
     "highlightTarget": "Übermorgen",
     "exampleDe": "Übermorgen fahren wir mit dem Zug nach Hamburg.",
-    "exampleEn": "We say: the day after tomorrow.",
+    "exampleEn": "The day after tomorrow we are going to Hamburg by train.",
     "anatomy": {
       "ipa": "[ˌyːbɐˈmɔʁɡn̩]",
       "caseGovernanceNote": "Adverb der Zeit. Bestimmt die Satzstellung (Verb am Ende bei Nebensatz bzw. Inversion bei Adverbien).",
@@ -4868,13 +4868,13 @@ export const RAW_CARDS_DATA: VocabCard[] = [
       "connectorClass": "Konjunktionaladverb (Inversion)",
       "verbPositionRule": "Position 1 + Verb + Subjekt (Inversion)",
       "hauptsatzFirstDe": "Übermorgen fahren wir mit dem Zug nach Hamburg.",
-      "hauptsatzFirstEn": "We say: the day after tomorrow.",
-      "nebensatzFirstDe": "Übermorgen es so ist, handeln wir.",
-      "nebensatzFirstEn": "The day after tomorrow, we take action.",
+      "hauptsatzFirstEn": "The day after tomorrow we are going to Hamburg by train.",
+      "nebensatzFirstDe": "Wir fahren nach Hamburg, weil wir übermorgen Urlaub haben.",
+      "nebensatzFirstEn": "We are going to Hamburg because we have vacation the day after tomorrow.",
       "contrastPair": {
-        "partnerWord": "trotzdem / deshalb",
-        "partnerRule": "verändert die Satzstellung",
-        "partnerExample": "Es ist so; deshalb handeln wir."
+        "partnerWord": "morgen / gestern",
+        "partnerRule": "Zeitadverb auf Position 1 verlangt das Verb auf Position 2",
+        "partnerExample": "Übermorgen habe ich Zeit. / Wir fahren übermorgen weg."
       }
     }
   },
@@ -4886,9 +4886,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "verb",
     "grammarLabel": "Verb · trennbar · regelmäßig",
     "translation": "to switch on · turn on (lights · engine · navigation)",
-    "highlightTarget": "ein",
-    "exampleDe": "Bitte schalten Sie vor der Abfahrt den Motor ein.",
-    "exampleEn": "Please turn on the engine before departure.",
+    "highlightTarget": "einschalten",
+    "exampleDe": "Im Auto muss man am Abend das Licht einschalten.",
+    "exampleEn": "In the car you have to switch on the lights in the evening.",
     "anatomy": {
       "ipa": "[ˈaɪ̯nˌʃaltn̩]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat eingeschaltet). · Rektion: etwas (Akk) einschalten",
@@ -4968,9 +4968,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "noun",
     "grammarLabel": "Nomen · Femininum",
     "translation": "consideration · thought · deliberation",
-    "highlightTarget": "Überlegungen",
-    "exampleDe": "Nach langen Überlegungen haben wir uns gegen ein eigenes Auto und für Carsharing entschieden.",
-    "exampleEn": "After much consideration we decided against an own car and in favor of carsharing.",
+    "highlightTarget": "Überlegung",
+    "exampleDe": "Nach einer kurzen Überlegung kaufe ich doch das Zugticket.",
+    "exampleEn": "After a brief thought, I am buying the train ticket after all.",
     "anatomy": {
       "ipa": "[ˌyːbɐˈleːɡʊŋ]",
       "caseGovernanceNote": "Die Nomen. Endung -ung: immer zu 100 % feminin (die Überlegung). Genitiv Singular: 'der Überlegung', Plural: 'die Überlegungen'.",
@@ -5029,8 +5029,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Partizipiales Adjektiv",
     "translation": "curious · eager · excited to see / find out",
     "highlightTarget": "gespannt",
-    "exampleDe": "Ich bin schon sehr gespannt auf unsere fünftägige Radtour an der Donau.",
-    "exampleEn": "I am already very excited and curious about our five-day bike tour along the Danube.",
+    "exampleDe": "Ich bin schon sehr gespannt auf unseren Ausflug morgen.",
+    "exampleEn": "I am already very excited about our trip tomorrow.",
     "anatomy": {
       "ipa": "[ɡəˈʃpant]",
       "caseGovernanceNote": "Adjektiv mit regelmäßigen Endungen nach bestimmtem, unbestimmtem und ohne Artikel.",
@@ -5090,8 +5090,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Femininum",
     "translation": "corner · street corner · region · local area",
     "highlightTarget": "Ecke",
-    "exampleDe": "Biegen Sie an der nächsten Ecke nach links ab, dort ist die Mietstation.",
-    "exampleEn": "Turn left at the next corner, the rental station is right there.",
+    "exampleDe": "An der nächsten Ecke ist gleich eine Bäckerei.",
+    "exampleEn": "At the next corner there is a bakery right away.",
     "anatomy": {
       "ipa": "[ˈɛkə]",
       "caseGovernanceNote": "Die Nomen. Zweisilbige Substantive auf -e sind meist feminin (die Ecke, die Straße, die Reise). Genitiv Singular: 'der Ecke', Plural: 'die Ecken'.",
@@ -5151,8 +5151,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Zirkumposition mit Akkusativ",
     "translation": "around (encircling · bypassing · or approximately)",
     "highlightTarget": "herum",
-    "exampleDe": "Wir sind mit dem Fahrrad um den See herum gefahren.",
-    "exampleEn": "We say: around (encircling · bypassing · or approximately).",
+    "exampleDe": "Wir gehen am Sonntag um den See herum spazieren.",
+    "exampleEn": "On Sunday we are going for a walk around the lake.",
     "anatomy": {
       "ipa": "[ʊm ... hɛˈʁʊm]",
       "caseGovernanceNote": "Präpositionalgefüge (Akkusativ). Bestimmt die Satzstellung (Verb am Ende bei Nebensatz bzw. Inversion bei Adverbien).",
@@ -5174,14 +5174,14 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "connDetails": {
       "connectorClass": "Konjunktionaladverb (Inversion)",
       "verbPositionRule": "Position 1 + Verb + Subjekt (Inversion)",
-      "hauptsatzFirstDe": "Wir sind mit dem Fahrrad um den See herum gefahren.",
-      "hauptsatzFirstEn": "We say: around (encircling · bypassing · or approximately).",
-      "nebensatzFirstDe": "Um ... herum (+ akk) es so ist, handeln wir.",
-      "nebensatzFirstEn": "Around (encircling · bypassing · or approximately), we take action.",
+      "hauptsatzFirstDe": "Wir gehen am Sonntag um den See herum spazieren.",
+      "hauptsatzFirstEn": "On Sunday we are going for a walk around the lake.",
+      "nebensatzFirstDe": "Wir machen eine Pause, wenn wir um den See herum gehen.",
+      "nebensatzFirstEn": "We take a break when we walk around the lake.",
       "contrastPair": {
-        "partnerWord": "trotzdem / deshalb",
-        "partnerRule": "verändert die Satzstellung",
-        "partnerExample": "Es ist so; deshalb handeln wir."
+        "partnerWord": "durch / entlang",
+        "partnerRule": "um … herum (+ Akkusativ) beschreibt einen Weg außen herum",
+        "partnerExample": "Wir fahren mit dem Rad um die Stadt herum."
       }
     }
   },
@@ -5194,8 +5194,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Feste Wendung",
     "translation": "agreed · in agreement · okay with something",
     "highlightTarget": "einverstanden",
-    "exampleDe": "Sind Sie mit den Mietbedingungen des Fahrzeugs einverstanden?",
-    "exampleEn": "Do you agree with the rental terms of the vehicle?",
+    "exampleDe": "Bist du mit meinem Plan für morgen einverstanden?",
+    "exampleEn": "Do you agree with my plan for tomorrow?",
     "anatomy": {
       "ipa": "[ˈaɪ̯nfɛɐ̯ˌʃtandn̩]",
       "caseGovernanceNote": "Feste Wendung / Redemittel für Alltag und B1-Prüfung. Struktur: 'einverstanden sein mit [Dativ]'.",
@@ -5222,22 +5222,22 @@ export const RAW_CARDS_DATA: VocabCard[] = [
       "casePattern": "Feste Wendung im Kontext",
       "registerLabel": "Alltag & Gespräch",
       "formalVariant": {
-        "textDe": "In formellem Kontext: einverstanden sein (mit + Dat)",
-        "textEn": "In formal context: agreed · in agreement · okay with something",
-        "contextNote": "B1 Prüfung & Gespräch"
+        "textDe": "Sind Sie mit diesem Termin am Montag einverstanden?",
+        "textEn": "Do you agree with this appointment on Monday?",
+        "contextNote": "Büro & Termin"
       },
       "informalVariant": {
-        "textDe": "Im Alltag: einverstanden sein (mit + Dat)",
-        "textEn": "In daily life: agreed · in agreement · okay with something",
-        "contextNote": "Umgangssprachlich"
+        "textDe": "Super, ich bin mit deiner Idee einverstanden!",
+        "textEn": "Great, I agree with your idea!",
+        "contextNote": "Unter Freunden"
       },
       "miniDialog": {
-        "speakerA": "Person A",
+        "speakerA": "Freund",
         "promptDe": "Wollen wir uns die Kosten für das Benzin teilen?",
-        "promptEn": "What do you say about agreed · in agreement · okay with something?",
-        "speakerB": "Person B",
-        "replyDe": "Ja, absolut einverstanden!",
-        "replyEn": "That is right: agreed · in agreement · okay with something!"
+        "promptEn": "Shall we split the cost of the gas?",
+        "speakerB": "Du",
+        "replyDe": "Ja, damit bin ich einverstanden!",
+        "replyEn": "Yes, I agree to that!"
       }
     }
   },
@@ -5250,8 +5250,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Maskulinum",
     "translation": "word component · constituent element of a compound word",
     "highlightTarget": "Wortbestandteile",
-    "exampleDe": "Deutsche Komposita wie 'Fahrradverleihstation' lassen sich leicht verstehen, wenn man die einzelnen Wortbestandteile kennt.",
-    "exampleEn": "German compounds like 'Fahrradverleihstation' are easy to understand if you know the individual components.",
+    "exampleDe": "Das lange Wort hat zwei einfache Wortbestandteile.",
+    "exampleEn": "The long word has two simple word components.",
     "anatomy": {
       "ipa": "[ˈvɔʁtbəˌʃtantˌtaɪ̯l]",
       "caseGovernanceNote": "Der Nomen. Zusammensetzung mit Teil (der Teil): maskulin. Genitiv Singular: 'des Wortbestandteils', Plural: 'die Wortbestandteile'.",
@@ -5309,9 +5309,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "verb",
     "grammarLabel": "Verb · unregelmäßig",
     "translation": "to lend (to someone) OR to borrow / hire (from someone)",
-    "highlightTarget": "leihe",
-    "exampleDe": "Kannst du mir bis morgen dein Fahrradschloss leihen?",
-    "exampleEn": "Can you lend me your bike lock until tomorrow?",
+    "highlightTarget": "leihen",
+    "exampleDe": "Kannst du mir bitte für morgen dein Fahrrad leihen?",
+    "exampleEn": "Can you please lend me your bicycle for tomorrow?",
     "anatomy": {
       "ipa": "[ˈlaɪ̯ən]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat geliehen). · Rektion: jemandem (Dat) etwas (Akk) leihen, sich (Dat) etwas (Akk) von + Dat leihen",
@@ -5393,8 +5393,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Maskulinum",
     "translation": "provider · supplier (carsharing · telecom · mobility)",
     "highlightTarget": "Anbieter",
-    "exampleDe": "In deutschen Großstädten gibt es mehrere verschiedene Carsharing-Anbieter wie ShareNow oder Miles.",
-    "exampleEn": "In large German cities there are several different carsharing providers like ShareNow or Miles.",
+    "exampleDe": "Für Carsharing gibt es in unserer Stadt viele Anbieter.",
+    "exampleEn": "There are many providers for carsharing in our city.",
     "anatomy": {
       "ipa": "[ˈanˌbiːtɐ]",
       "caseGovernanceNote": "Der Nomen. Agens-Nomen auf -er: immer maskulin (der Anbieter, der Fahrer, der Mieter). Genitiv Singular: 'des Anbieters', Plural: 'die Anbieter'.",
@@ -5454,8 +5454,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Adjektiv mit Dativ",
     "translation": "similar · resembling · alike",
     "highlightTarget": "ähnlich",
-    "exampleDe": "Das System von Carsharing ist dem Fahrradverleih sehr ähnlich.",
-    "exampleEn": "The system of carsharing is very similar to bike rental.",
+    "exampleDe": "Mein neues Handy ist deinem Handy sehr ähnlich.",
+    "exampleEn": "My new phone is very similar to your phone.",
     "anatomy": {
       "ipa": "[ˈeːnmlɪç]",
       "caseGovernanceNote": "Adjektiv mit regelmäßigen Endungen nach bestimmtem, unbestimmtem und ohne Artikel.",
@@ -5515,8 +5515,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Maskulinum",
     "translation": "average · mean",
     "highlightTarget": "Durchschnitt",
-    "exampleDe": "Im Durchschnitt steht ein privates Auto in Deutschland 23 Stunden am Tag ungenutzt herum.",
-    "exampleEn": "On average, a private car in Germany sits unused for 23 hours a day.",
+    "exampleDe": "Im Durchschnitt fahre ich jeden Tag dreißig Minuten Bus.",
+    "exampleEn": "On average I ride the bus for thirty minutes every day.",
     "anatomy": {
       "ipa": "[ˈdʊʁçˌʃnɪt]",
       "caseGovernanceNote": "Der Nomen. Stammform von Verben (durchschneiden): maskulin (der Schnitt, der Durchschnitt). Genitiv Singular: 'des Durchschnitts', Plural: 'die Durchschnitte'.",
@@ -5574,9 +5574,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "verb",
     "grammarLabel": "Verb · untrennbar · unregelmäßig",
     "translation": "to sign (a contract · document · lease)",
-    "highlightTarget": "unterschreibe",
-    "exampleDe": "Bitte unterschreiben Sie hier unten rechts auf der gepunkteten Linie.",
-    "exampleEn": "Please sign down here on the right on the dotted line.",
+    "highlightTarget": "unterschreiben",
+    "exampleDe": "Ich muss den neuen Vertrag heute noch unterschreiben.",
+    "exampleEn": "I still have to sign the new contract today.",
     "anatomy": {
       "ipa": "[ˌʊntɐˈʃʁaɪ̯bn̩]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat unterschrieben). · Rektion: einen Vertrag (Akk) unterschreiben",
@@ -5656,9 +5656,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "noun",
     "grammarLabel": "Nomen · Femininum",
     "translation": "fee · charge · toll · fare",
-    "highlightTarget": "Grundgebühr",
-    "exampleDe": "Beim Carsharing zahlt man oft keine monatliche Grundgebühr, sondern nur pro Minute.",
-    "exampleEn": "With carsharing, you often pay no monthly base fee, but only per minute.",
+    "highlightTarget": "Gebühr",
+    "exampleDe": "Für das neue Konto zahlt man eine kleine Gebühr.",
+    "exampleEn": "For the new account you pay a small fee.",
     "anatomy": {
       "ipa": "[ɡəˈbyːɐ̯]",
       "caseGovernanceNote": "Die Nomen. Nomen auf -ühr / -ur sind meist feminin: die Gebühr, die Natur, die Kultur. Genitiv Singular: 'der Gebühr', Plural: 'die Gebühren'.",
@@ -5718,8 +5718,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Konnektoradverb",
     "translation": "otherwise · apart from that · besides",
     "highlightTarget": "ansonsten",
-    "exampleDe": "Wir müssen uns beeilen, ansonsten verpassen wir den Anschlusszug.",
-    "exampleEn": "We say: otherwise · apart from that · besides.",
+    "exampleDe": "Wir müssen jetzt gehen, ansonsten verpassen wir den Bus.",
+    "exampleEn": "We have to leave now, otherwise we will miss the bus.",
     "anatomy": {
       "ipa": "[anˈzɔnstn̩]",
       "caseGovernanceNote": "Adverb. Bestimmt die Satzstellung (Verb am Ende bei Nebensatz bzw. Inversion bei Adverbien).",
@@ -5741,14 +5741,14 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "connDetails": {
       "connectorClass": "Konjunktionaladverb (Inversion)",
       "verbPositionRule": "Position 1 + Verb + Subjekt (Inversion)",
-      "hauptsatzFirstDe": "Wir müssen uns beeilen, ansonsten verpassen wir den Anschlusszug.",
-      "hauptsatzFirstEn": "We say: otherwise · apart from that · besides.",
-      "nebensatzFirstDe": "Ansonsten es so ist, handeln wir.",
-      "nebensatzFirstEn": "Otherwise · apart from that · besides, we take action.",
+      "hauptsatzFirstDe": "Wir müssen jetzt gehen, ansonsten verpassen wir den Bus.",
+      "hauptsatzFirstEn": "We have to leave now, otherwise we will miss the bus.",
+      "nebensatzFirstDe": "Wir müssen jetzt gehen, weil wir den Bus sonst verpassen.",
+      "nebensatzFirstEn": "We have to leave now because otherwise we will miss the bus.",
       "contrastPair": {
-        "partnerWord": "trotzdem / deshalb",
-        "partnerRule": "verändert die Satzstellung",
-        "partnerExample": "Es ist so; deshalb handeln wir."
+        "partnerWord": "sonst / oder",
+        "partnerRule": "ansonsten steht auf Position 1 mit Inversion (Verb + Subjekt)",
+        "partnerExample": "Beeil dich, ansonsten kommst du zu spät."
       }
     }
   },
@@ -5760,9 +5760,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "noun",
     "grammarLabel": "Nomen · Femininum",
     "translation": "repair · servicing · mending",
-    "highlightTarget": "Reparaturen",
-    "exampleDe": "Beim Carsharing übernimmt der Anbieter alle Kosten für Wartung und Reparaturen.",
-    "exampleEn": "With carsharing, the provider covers all costs for maintenance and repairs.",
+    "highlightTarget": "Reparatur",
+    "exampleDe": "Die Reparatur von meinem Fahrrad hat dreißig Euro gekostet.",
+    "exampleEn": "The repair of my bicycle cost thirty euros.",
     "anatomy": {
       "ipa": "[ʁepataˈtuːɐ̯]",
       "caseGovernanceNote": "Die Nomen. Endung -ur: immer feminin (die Reparatur, die Kultur, die Natur). Genitiv Singular: 'der Reparatur', Plural: 'die Reparaturen'.",
@@ -5822,8 +5822,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Femininum",
     "translation": "insurance · assurance",
     "highlightTarget": "Versicherung",
-    "exampleDe": "Im Mietpreis für den Leihwagen ist die Vollkasko-Versicherung bereits enthalten.",
-    "exampleEn": "Comprehensive insurance is already included in the rental price for the hire car.",
+    "exampleDe": "Für das Auto braucht man in Deutschland eine Versicherung.",
+    "exampleEn": "In Germany you need insurance for the car.",
     "anatomy": {
       "ipa": "[fɛɐ̯ˈzɪçəʁʊŋ]",
       "caseGovernanceNote": "Die Nomen. Endung -ung: immer zu 100 % feminin (die Versicherung). Genitiv Singular: 'der Versicherung', Plural: 'die Versicherungen'.",
@@ -5884,8 +5884,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Neutrum",
     "translation": "idiomatic phrases · conversational formulas · communication tools",
     "highlightTarget": "Redemittel",
-    "exampleDe": "In Lektion 6 üben wir Redemittel zum Thema 'Ein Auto mieten und den Weg beschreiben'.",
-    "exampleEn": "In lesson 6 we practice speech formulas on the topic 'Renting a car and describing the way'.",
+    "exampleDe": "Im Deutschkurs lernen wir viele nützliche Redemittel für Gespräche.",
+    "exampleEn": "In the German course we learn many useful phrases for conversations.",
     "anatomy": {
       "ipa": "[ˈʁeːdəˌmɪtl̩]",
       "caseGovernanceNote": "Das Nomen. Zusammensetzung mit Mittel (das Mittel): immer Neutrum. Genitiv Singular: 'des Redemittels', Plural: 'die Redemittel'.",
@@ -5943,9 +5943,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "noun",
     "grammarLabel": "Nomen · Femininum",
     "translation": "doctor's surgery / clinic · practice (vs. theory)",
-    "highlightTarget": "Arztpraxis",
-    "exampleDe": "Die Arztpraxis von Dr. Weber befindet sich direkt gegenüber vom Hauptbahnhof.",
-    "exampleEn": "The doctor's practice of Dr. Weber is located directly opposite the central station.",
+    "highlightTarget": "Praxis",
+    "exampleDe": "Die Praxis von meinem Arzt ist gleich neben dem Bahnhof.",
+    "exampleEn": "My doctor's office is right next to the train station.",
     "anatomy": {
       "ipa": "[ˈpʁaksɪs]",
       "caseGovernanceNote": "Die Nomen. Fremdwörter auf -is sind meist feminin: die Praxis, die Dosis, die Basis. Genitiv Singular: 'der Praxis', Plural: 'die Praxen'.",
@@ -6005,9 +6005,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "noun",
     "grammarLabel": "Nomen · Maskulinum",
     "translation": "impression · sensation · impact",
-    "highlightTarget": "Eindrücke",
-    "exampleDe": "Von unserer Reise durch Russland haben wir unvergessliche Eindrücke mitgebracht.",
-    "exampleEn": "We brought back unforgettable impressions from our journey through Russia.",
+    "highlightTarget": "Eindruck",
+    "exampleDe": "Das kleine Hotel macht einen sehr guten Eindruck.",
+    "exampleEn": "The small hotel makes a very good impression.",
     "anatomy": {
       "ipa": "[ˈaɪ̯nˌdʁʊk]",
       "caseGovernanceNote": "Der Nomen. Stamm von Verben (eindrücken): maskulin (der Eindruck, der Ausdruck). Genitiv Singular: 'des Eindrucks / Eindruckes', Plural: 'die Eindrücke'.",
@@ -6068,9 +6068,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "noun",
     "grammarLabel": "Nomen · Femininum",
     "translation": "encounter · meeting (often chance or memorable)",
-    "highlightTarget": "Begegnungen",
-    "exampleDe": "Auf der Radreise waren die herzlichen Begegnungen mit Einheimischen der schönste Teil.",
-    "exampleEn": "On the bicycle journey, the warm encounters with locals were the most beautiful part.",
+    "highlightTarget": "Begegnung",
+    "exampleDe": "Auf der Reise hatten wir eine schöne Begegnung mit Freunden.",
+    "exampleEn": "On the trip we had a nice encounter with friends.",
     "anatomy": {
       "ipa": "[bəˈɡeːɡnʊŋ]",
       "caseGovernanceNote": "Die Nomen. Endung -ung: immer zu 100 % feminin (die Begegnung). Genitiv Singular: 'der Begegnung', Plural: 'die Begegnungen'.",
@@ -6129,8 +6129,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Adjektiv · Modaladverb",
     "translation": "probably · likely · probable",
     "highlightTarget": "wahrscheinlich",
-    "exampleDe": "Wegen des Unwetters hat unser Zug wahrscheinlich eine halbe Stunde Verspätung.",
-    "exampleEn": "Due to the storm, our train probably has a half-hour delay.",
+    "exampleDe": "Morgen regnet es wahrscheinlich den ganzen Nachmittag.",
+    "exampleEn": "Tomorrow it will probably rain all afternoon.",
     "anatomy": {
       "ipa": "[vaːɐ̯ˈʃaɪ̯nlɪç]",
       "caseGovernanceNote": "Adjektiv mit regelmäßigen Endungen nach bestimmtem, unbestimmtem und ohne Artikel.",
@@ -6190,8 +6190,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Maskulinum",
     "translation": "section · stretch · segment (of a route or text)",
     "highlightTarget": "Abschnitt",
-    "exampleDe": "Der steilste Abschnitt der Radtour führte über einen schmalen Bergpass.",
-    "exampleEn": "The steepest section of the bike tour led over a narrow mountain pass.",
+    "exampleDe": "Dieser Abschnitt vom Weg ist sehr schön und ruhig.",
+    "exampleEn": "This section of the path is very pretty and quiet.",
     "anatomy": {
       "ipa": "[ˈapˌʃnɪt]",
       "caseGovernanceNote": "Der Nomen. Stammform von abschneiden: maskulin (der Schnitt, der Abschnitt). Genitiv Singular: 'des Abschnitts', Plural: 'die Abschnitte'.",
@@ -6249,9 +6249,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "noun",
     "grammarLabel": "Eigenname · Geografie",
     "translation": "the Volga (longest river in Europe)",
-    "highlightTarget": "der Wolga",
-    "exampleDe": "Im Lesetext von Lektion 6 unternimmt eine Gruppe eine abenteuerliche Radtour entlang der Wolga.",
-    "exampleEn": "In the reading text of lesson 6, a group undertakes an adventurous bike tour along the Volga.",
+    "highlightTarget": "Wolga",
+    "exampleDe": "Die Wolga ist der längste Fluss in Europa.",
+    "exampleEn": "The Volga is the longest river in Europe.",
     "anatomy": {
       "ipa": "[ˈvɔlɡa]",
       "caseGovernanceNote": "Die Nomen. Flüsse in Europa auf -a / -e sind fast immer feminin: die Wolga, die Donau, die Elbe, die Spree (Ausnahmen: der Rhein, der Main). Genitiv Singular: 'der Wolga', Plural: '-'.",
@@ -6309,8 +6309,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Verb · untrennbar · regelmäßig",
     "translation": "to fear · dread · anticipate with worry",
     "highlightTarget": "befürchte",
-    "exampleDe": "Ich befürchte, dass wir ohne Reservierung keinen Sitzplatz mehr bekommen.",
-    "exampleEn": "I fear that we won't get a seat without a reservation.",
+    "exampleDe": "Ich befürchte, dass der Zug heute wieder Verspätung hat.",
+    "exampleEn": "I fear that the train is delayed again today.",
     "anatomy": {
       "ipa": "[bəˈfʏʁçtn̩]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat befürchtet). · Rektion: etwas (Akk) befürchten",
@@ -6390,9 +6390,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "noun",
     "grammarLabel": "Nomen · Neutrum",
     "translation": "spare part · replacement part",
-    "highlightTarget": "Ersatzteile",
-    "exampleDe": "Auf einer langen Radtour sollte man immer wichtige Ersatzteile wie Schläuche und Schrauben mitnehmen.",
-    "exampleEn": "On a long bike tour, one should always take along important spare parts such as tubes and screws.",
+    "highlightTarget": "Ersatzteil",
+    "exampleDe": "Für das alte Fahrrad brauche ich ein neues Ersatzteil.",
+    "exampleEn": "For the old bicycle I need a new spare part.",
     "anatomy": {
       "ipa": "[ɛɐ̯ˈzatstaɪ̯l]",
       "caseGovernanceNote": "Das Nomen. Zusammensetzung mit Teil (das Teil als Stück/Objekt): Neutrum (das Ersatzteil, das Einzelteil). Genitiv Singular: 'des Ersatzteils', Plural: 'die Ersatzteile'.",
@@ -6453,8 +6453,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Neutrum",
     "translation": "tent (camping)",
     "highlightTarget": "Zelt",
-    "exampleDe": "Nach der langen Etappe bauten wir unser Zelt direkt am Seeufer auf.",
-    "exampleEn": "After the long stage, we pitched our tent directly on the lake shore.",
+    "exampleDe": "Im Sommer schlafen wir gern draußen im Zelt.",
+    "exampleEn": "In the summer we like sleeping outside in a tent.",
     "anatomy": {
       "ipa": "[tsɛlt]",
       "caseGovernanceNote": "Das Nomen. Einsilbige Neutra: das Zelt, das Boot, das Bett. Genitiv Singular: 'des Zelts / Zeltes', Plural: 'die Zelte'.",
@@ -6515,8 +6515,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Femininum",
     "translation": "sleeping pad · camping mat · insulated roll mat",
     "highlightTarget": "Isomatte",
-    "exampleDe": "Eine gute Isomatte schützt beim Schlafen im Zelt vor der Kälte des Bodens.",
-    "exampleEn": "A good sleeping pad protects against the cold of the ground when sleeping in a tent.",
+    "exampleDe": "Beim Camping schlafe ich auf einer weichen Isomatte.",
+    "exampleEn": "When camping I sleep on a soft sleeping pad.",
     "anatomy": {
       "ipa": "[ˈiːzoˌmatə]",
       "caseGovernanceNote": "Die Nomen. Zusammensetzung mit Matte (die Matte): feminin. Genitiv Singular: 'der Isomatte', Plural: 'die Isomatten'.",
@@ -6575,9 +6575,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "noun",
     "grammarLabel": "Nomen · Femininum",
     "translation": "bag (plastic · paper · shopping)",
-    "highlightTarget": "der",
-    "exampleDe": "Auf der Radtour haben wir unsere Kleidung in wasserdichte Plastiktüten gepackt, damit nichts nass wird.",
-    "exampleEn": "On the bike tour we packed our clothes in waterproof plastic bags so that nothing gets wet.",
+    "highlightTarget": "Tüte",
+    "exampleDe": "Im Supermarkt kaufe ich eine Tüte für mein Obst.",
+    "exampleEn": "At the supermarket I buy a bag for my fruit.",
     "anatomy": {
       "ipa": "[ˈtyːtə]",
       "caseGovernanceNote": "Die Nomen. Zweisilbige Substantive auf -e sind meist feminin (die Tüte, die Tasche). Genitiv Singular: 'der Tüte', Plural: 'die Tüten'.",
@@ -6635,9 +6635,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "verb",
     "grammarLabel": "Verb · untrennbar · regelmäßig",
     "translation": "to stow away · pack neatly · store securely",
-    "highlightTarget": "verstaue",
-    "exampleDe": "Bitte verstauen Sie Ihr Handgepäck unter dem Vordersitz.",
-    "exampleEn": "Please stow your hand luggage under the seat in front of you.",
+    "highlightTarget": "verstauen",
+    "exampleDe": "Wir müssen unsere Koffer sicher im Auto verstauen.",
+    "exampleEn": "We have to stow our suitcases safely in the car.",
     "anatomy": {
       "ipa": "[fɛɐ̯ˈʃtaʊ̯ən]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat verstaut). · Rektion: Gepäck (Akk) in + Dat verstauen",
@@ -6716,9 +6716,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "noun",
     "grammarLabel": "Nomen · Femininum",
     "translation": "handlebar bag (on a bicycle)",
-    "highlightTarget": "der Lenkertasche",
-    "exampleDe": "In der Lenkertasche bewahrte er Wertsachen, Handy und Landkarten griffbereit auf.",
-    "exampleEn": "In the handlebar bag he kept valuables, cellphone, and maps readily accessible.",
+    "highlightTarget": "Lenkertasche",
+    "exampleDe": "Mein Handy liegt vorne in der kleinen Lenkertasche.",
+    "exampleEn": "My phone is in the front in the small handlebar bag.",
     "anatomy": {
       "ipa": "[ˈlɛŋkɐˌtaʃə]",
       "caseGovernanceNote": "Die Nomen. Zusammensetzung mit Tasche (die Tasche): feminin. Genitiv Singular: 'der Lenkertasche', Plural: 'die Lenkertaschen'.",
@@ -6777,9 +6777,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "phrase",
     "grammarLabel": "Feste Wendung · Idiom",
     "translation": "utmost emergency · dire distress · critical need",
-    "highlightTarget": "Not",
-    "exampleDe": "Nur in allerhöchster Not sollte man den Notruf oder die Notbremse ziehen.",
-    "exampleEn": "Only in the absolute direst emergency should one call emergency services or pull the emergency brake.",
+    "highlightTarget": "in höchster Not",
+    "exampleDe": "Die Leute waren nach dem Sturm in höchster Not.",
+    "exampleEn": "The people were in dire need after the storm.",
     "anatomy": {
       "ipa": "[ˈhøːçstə noːt]",
       "caseGovernanceNote": "Feste Wendung / Redemittel für Alltag und B1-Prüfung. Struktur: 'in höchster Not [handeln / sein]'.",
@@ -6805,22 +6805,22 @@ export const RAW_CARDS_DATA: VocabCard[] = [
       "casePattern": "Feste Wendung im Kontext",
       "registerLabel": "Alltag & Gespräch",
       "formalVariant": {
-        "textDe": "In formellem Kontext: in höchster Not sein",
-        "textEn": "In formal context: utmost emergency · dire distress · critical need",
-        "contextNote": "B1 Prüfung & Gespräch"
+        "textDe": "Die Menschen waren nach dem Hochwasser in höchster Not.",
+        "textEn": "The people were in dire need after the flood.",
+        "contextNote": "Nachrichten & Text"
       },
       "informalVariant": {
-        "textDe": "Im Alltag: in höchster Not sein",
-        "textEn": "In daily life: utmost emergency · dire distress · critical need",
-        "contextNote": "Umgangssprachlich"
+        "textDe": "Ruf mich bitte sofort an, wenn du in höchster Not bist!",
+        "textEn": "Please call me right away if you are in urgent need!",
+        "contextNote": "Im Gespräch"
       },
       "miniDialog": {
-        "speakerA": "Person A",
-        "promptDe": "Wann darf man die Notbremse im Zug ziehen?",
-        "promptEn": "What do you say about utmost emergency · dire distress · critical need?",
-        "speakerB": "Person B",
-        "replyDe": "Nur bei akuter Gefahr und in allerhöchster Not!",
-        "replyEn": "That is right: utmost emergency · dire distress · critical need!"
+        "speakerA": "Nachbar",
+        "promptDe": "Wann darf man im Zug die Notbremse ziehen?",
+        "promptEn": "When are you allowed to pull the emergency brake on the train?",
+        "speakerB": "Du",
+        "replyDe": "Nur bei Gefahr und wenn man in höchster Not ist!",
+        "replyEn": "Only in danger and when you are in an utmost emergency!"
       }
     }
   },
@@ -6833,8 +6833,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Femininum",
     "translation": "map · geographic chart · road map",
     "highlightTarget": "Landkarte",
-    "exampleDe": "Auf einer Radtour in abgelegenen Gebieten sollte man neben dem Smartphone immer eine klassische Landkarte dabeihaben.",
-    "exampleEn": "On a bike tour in remote areas, one should always have a classic map with them in addition to the smartphone.",
+    "exampleDe": "Auf unserer Reise nehmen wir auch eine Landkarte mit.",
+    "exampleEn": "On our trip we are also taking a map with us.",
     "anatomy": {
       "ipa": "[ˈlantˌkaʁtə]",
       "caseGovernanceNote": "Die Nomen. Zusammensetzung mit Karte (die Karte): immer feminin. Genitiv Singular: 'der Landkarte', Plural: 'die Landkarten'.",
@@ -6894,9 +6894,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "noun",
     "grammarLabel": "Nomen · Maskulinum",
     "translation": "spot · stain · patch · place/location (ein schöner Fleck Erde)",
-    "highlightTarget": "Ölflecken",
-    "exampleDe": "Nach der Fahrradreparatur hatte er schwarze Ölflecken auf seiner Hose.",
-    "exampleEn": "After the bicycle repair he had black oil stains on his trousers.",
+    "highlightTarget": "Fleck",
+    "exampleDe": "Auf meinem weißen Hemd ist ein kleiner Fleck.",
+    "exampleEn": "There is a small stain on my white shirt.",
     "anatomy": {
       "ipa": "[flɛk]",
       "caseGovernanceNote": "Der Nomen. Einsilbige Maskulina: der Fleck, der Platz, der Punkt. Genitiv Singular: 'des Flecks / Fleckes', Plural: 'die Flecken'.",
@@ -6956,8 +6956,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Verb · unregelmäßig",
     "translation": "to offer · provide · present (opportunities · views)",
     "highlightTarget": "bietet",
-    "exampleDe": "Diese Reiseroute bietet spektakuläre Landschaften und historische Städte.",
-    "exampleEn": "This travel itinerary offers spectacular landscapes and historic cities.",
+    "exampleDe": "Unsere Stadt bietet viele Parks und gute Cafés.",
+    "exampleEn": "Our city offers many parks and good cafés.",
     "anatomy": {
       "ipa": "[ˈbiːtn̩]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat geboten). · Rektion: jemandem (Dat) etwas (Akk) bieten",
@@ -7037,9 +7037,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "noun",
     "grammarLabel": "Nomen · Femininum",
     "translation": "departure (trip · hotel checkout)",
-    "highlightTarget": "der Abreise",
-    "exampleDe": "Bitte geben Sie den Zimmerschlüssel am Tag der Abreise bis 11 Uhr an der Rezeption ab.",
-    "exampleEn": "Please return the room key at the reception desk by 11 a.m. on the day of departure.",
+    "highlightTarget": "Abreise",
+    "exampleDe": "Vor unserer Abreise packen wir am Abend die Koffer.",
+    "exampleEn": "Before our departure we pack the suitcases in the evening.",
     "anatomy": {
       "ipa": "[ˈapˌʁaɪ̯zə]",
       "caseGovernanceNote": "Die Nomen. Zusammensetzung mit Reise (die Reise): feminin. Genitiv Singular: 'der Abreise', Plural: 'die Abreisen'.",
@@ -7099,8 +7099,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Maskulinum",
     "translation": "relocation · move (to a new home) · street parade / pageant",
     "highlightTarget": "Umzug",
-    "exampleDe": "Für unseren Umzug in eine andere Stadt haben wir einen großen Transporter gemietet.",
-    "exampleEn": "For our move to another city we rented a large van.",
+    "exampleDe": "Bei meinem Umzug haben mir drei Freunde geholfen.",
+    "exampleEn": "Three friends helped me with my move.",
     "anatomy": {
       "ipa": "[ˈʊmˌtsuːk]",
       "caseGovernanceNote": "Der Nomen. Stammform von umziehen: maskulin (der Zug, der Umzug). Genitiv Singular: 'des Umzugs', Plural: 'die Umzüge'.",
@@ -7161,9 +7161,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "verb",
     "grammarLabel": "Verb · trennbar · unregelmäßig",
     "translation": "to move (to a new house/city) · to change clothes (reflexiv)",
-    "highlightTarget": "zieht",
-    "exampleDe": "Wann zieht ihr in die neue Wohnung um?",
-    "exampleEn": "When are you moving into the new apartment?",
+    "highlightTarget": "umziehen",
+    "exampleDe": "Wir möchten nächste Woche in eine neue Wohnung umziehen.",
+    "exampleEn": "We would like to move into a new apartment next week.",
     "anatomy": {
       "ipa": "[ˈʊmˌtsiːən]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'sein' (ist umgezogen). · Rektion: in + Akk umziehen, von + Dat nach + Dat umziehen",
@@ -7247,8 +7247,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Femininum",
     "translation": "flatshare · shared apartment (short: WG)",
     "highlightTarget": "Wohngemeinschaft",
-    "exampleDe": "In deutschen Universitätsstädten wohnen die meisten Studenten in einer Wohngemeinschaft.",
-    "exampleEn": "In German university towns, most students live in a flatshare.",
+    "exampleDe": "Ich wohne mit zwei Freunden in einer Wohngemeinschaft.",
+    "exampleEn": "I live with two friends in a shared apartment.",
     "anatomy": {
       "ipa": "[ˈvoːnɡəˌmaɪ̯nʃaft]",
       "caseGovernanceNote": "Die Nomen. Endung -schaft: immer zu 100 % feminin (die Gemeinschaft, die Freundschaft, die Mannschaft). Genitiv Singular: 'der Wohngemeinschaft', Plural: 'die Wohngemeinschaften'.",
@@ -7309,8 +7309,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Adjektiv",
     "translation": "practical · convenient · handy · virtually · practically",
     "highlightTarget": "praktisch",
-    "exampleDe": "Ein Einbauschrank im Flur ist extrem praktisch und spart viel Platz.",
-    "exampleEn": "A built-in cupboard in the hallway is extremely practical and saves a lot of space.",
+    "exampleDe": "Der große Schrank im Flur ist sehr praktisch.",
+    "exampleEn": "The big wardrobe in the hallway is very practical.",
     "anatomy": {
       "ipa": "[ˈpʁaktɪʃ]",
       "caseGovernanceNote": "Adjektiv mit regelmäßigen Endungen nach bestimmtem, unbestimmtem und ohne Artikel.",
@@ -7369,8 +7369,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Maskulinum",
     "translation": "actor · performer",
     "highlightTarget": "Schauspieler",
-    "exampleDe": "Der berühmte Schauspieler wohnt in einem wunderschön renovierten Altbau in Berlin-Mitte.",
-    "exampleEn": "The famous actor lives in a beautifully renovated old building in Berlin-Mitte.",
+    "exampleDe": "Der Schauspieler arbeitet im Theater und wohnt in Berlin.",
+    "exampleEn": "The actor works in the theater and lives in Berlin.",
     "anatomy": {
       "ipa": "[ˈʃaʊ̯ˌʃpiːlɐ]",
       "caseGovernanceNote": "Der Nomen. Agens-Nomen auf -er: immer maskulin (der Schauspieler, der Maler, der Bäcker). Weiblich: die Schauspielerin. Genitiv Singular: 'des Schauspielers', Plural: 'die Schauspieler'.",
@@ -7430,9 +7430,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "noun",
     "grammarLabel": "Nomen · Neutrum",
     "translation": "dormitory · hostel · student hall of residence",
-    "highlightTarget": "Studentenwohnheim",
-    "exampleDe": "Das Zimmer im Studentenwohnheim kostet inklusive Strom und Internet nur 320 Euro im Monat.",
-    "exampleEn": "The room in the student dormitory costs only 320 euros per month including electricity and internet.",
+    "highlightTarget": "Wohnheim",
+    "exampleDe": "Mein Zimmer im Wohnheim kostet 320 Euro im Monat.",
+    "exampleEn": "My room in the dormitory costs 320 euros a month.",
     "anatomy": {
       "ipa": "[ˈvoːnˌhaɪ̯m]",
       "caseGovernanceNote": "Das Nomen. Zusammensetzung mit Heim (das Heim): immer Neutrum (das Wohnheim, das Studentenheim, das Altersheim). Genitiv Singular: 'des Wohnheims', Plural: 'die Wohnheime'.",
@@ -7493,8 +7493,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Adjektiv",
     "translation": "bad · severe · terrible · serious",
     "highlightTarget": "schlimm",
-    "exampleDe": "Der Wasserschaden in der Küche war zum Glück nicht so schlimm wie befürchtet.",
-    "exampleEn": "Fortunately, the water damage in the kitchen was not as bad as feared.",
+    "exampleDe": "Das Problem in der Wohnung war nicht so schlimm.",
+    "exampleEn": "The problem in the apartment wasn't that bad.",
     "anatomy": {
       "ipa": "[ʃlɪm]",
       "caseGovernanceNote": "Adjektiv mit regelmäßigen Endungen nach bestimmtem, unbestimmtem und ohne Artikel.",
@@ -7554,8 +7554,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Maskulinum",
     "translation": "landlord · lessor",
     "highlightTarget": "Vermieter",
-    "exampleDe": "Der Vermieter hat versprochen, die defekte Heizung bis morgen reparieren zu lassen.",
-    "exampleEn": "The landlord promised to have the defective heating repaired by tomorrow.",
+    "exampleDe": "Unser Vermieter ist sehr nett und hilft uns immer.",
+    "exampleEn": "Our landlord is very nice and always helps us.",
     "anatomy": {
       "ipa": "[fɛɐ̯ˈmiːtɐ]",
       "caseGovernanceNote": "Der Nomen. Agens-Nomen auf -er: immer maskulin (der Vermieter). Weibliche Form: die Vermieterin. Genitiv Singular: 'des Vermieters', Plural: 'die Vermieter'.",
@@ -7615,9 +7615,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "verb",
     "grammarLabel": "Verb · regelmäßig",
     "translation": "to blow-dry (hair)",
-    "highlightTarget": "föhne",
-    "exampleDe": "Ich muss mir noch schnell die Haare föhnen, dann können wir losgehen.",
-    "exampleEn": "I just need to blow-dry my hair quickly, then we can head out.",
+    "highlightTarget": "föhnen",
+    "exampleDe": "Ich muss mir noch schnell die Haare föhnen.",
+    "exampleEn": "I still have to blow-dry my hair quickly.",
     "anatomy": {
       "ipa": "[ˈføːnən]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat geföhnt). · Rektion: sich (Dat) die Haare (Akk) föhnen",
@@ -7697,8 +7697,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Femininum",
     "translation": "hair tint · semi-permanent coloring · shade/tint",
     "highlightTarget": "Tönung",
-    "exampleDe": "Beim Friseur wählte sie eine warme braune Tönung für ihre Haare.",
-    "exampleEn": "At the hairdresser she chose a warm brown tint for her hair.",
+    "exampleDe": "Ich möchte eine braune Tönung für meine Haare.",
+    "exampleEn": "I would like a brown tint for my hair.",
     "anatomy": {
       "ipa": "[ˈtøːnʊŋ]",
       "caseGovernanceNote": "Die Nomen. Endung -ung: immer zu 100 % feminin (die Tönung). Genitiv Singular: 'der Tönung', Plural: 'die Tönungen'.",
@@ -7757,8 +7757,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Femininum",
     "translation": "activity · task · occupation · function",
     "highlightTarget": "Tätigkeiten",
-    "exampleDe": "Zu den alltäglichen Tätigkeiten im Haushalt gehören Kochen, Putzen und Einkaufen.",
-    "exampleEn": "Everyday household activities include cooking, cleaning, and grocery shopping.",
+    "exampleDe": "Kochen und Putzen sind normale Tätigkeiten im Haushalt.",
+    "exampleEn": "Cooking and cleaning are normal activities in the household.",
     "anatomy": {
       "ipa": "[ˈtɛːtɪçkaɪ̯t]",
       "caseGovernanceNote": "Die Nomen. Endung -keit: immer zu 100 % feminin (die Tätigkeit, die Möglichkeit, die Pünktlichkeit). Genitiv Singular: 'der Tätigkeit', Plural: 'die Tätigkeiten'.",
@@ -7819,8 +7819,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Maskulinum",
     "translation": "hairdresser · barber · hair stylist",
     "highlightTarget": "Friseur",
-    "exampleDe": "Ich muss dringend zum Friseur gehen, meine Haare sind schon viel zu lang.",
-    "exampleEn": "I urgently need to go to the hairdresser, my hair is already much too long.",
+    "exampleDe": "Ich habe morgen um zehn Uhr einen Termin beim Friseur.",
+    "exampleEn": "I have an appointment at the hairdresser tomorrow at ten o'clock.",
     "anatomy": {
       "ipa": "[fʁiˈzøːɐ̯]",
       "caseGovernanceNote": "Der Nomen. Berufsbezeichnungen auf -eur aus dem Französischen sind maskulin: der Friseur, der Ingenieur. Genitiv Singular: 'des Friseurs', Plural: 'die Friseure'.",
@@ -7880,8 +7880,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Neutrum",
     "translation": "towel · hand towel",
     "highlightTarget": "Handtücher",
-    "exampleDe": "Im Badezimmer hängen saubere Handtücher für die Gäste bereit.",
-    "exampleEn": "Clean towels are hanging ready for guests in the bathroom.",
+    "exampleDe": "Im Bad liegen zwei saubere Handtücher für dich.",
+    "exampleEn": "There are two clean towels for you in the bathroom.",
     "anatomy": {
       "ipa": "[ˈhantˌtuːx]",
       "caseGovernanceNote": "Das Nomen. Zusammensetzung mit Tuch (das Tuch): immer Neutrum (das Handtuch, das Taschentuch, das Badetuch). Genitiv Singular: 'des Handtuchs / Handtuches', Plural: 'die Handtücher'.",
@@ -7943,8 +7943,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Femininum",
     "translation": "brush (hairbrush · scrubbing brush · toothbrush)",
     "highlightTarget": "Bürste",
-    "exampleDe": "Sie kämmt ihre langen Locken jeden Morgen sorgfältig mit einer weichen Bürste.",
-    "exampleEn": "She combs her long curls carefully every morning with a soft brush.",
+    "exampleDe": "Sie kämmt ihre Haare jeden Morgen mit einer Bürste.",
+    "exampleEn": "She combs her hair every morning with a brush.",
     "anatomy": {
       "ipa": "[ˈbʏʁstə]",
       "caseGovernanceNote": "Die Nomen. Zweisilbige Substantive auf -e sind meist feminin (die Bürste, die Tasse, die Flasche). Genitiv Singular: 'der Bürste', Plural: 'die Bürsten'.",
@@ -8003,9 +8003,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "verb",
     "grammarLabel": "Verb · untrennbar · regelmäßig",
     "translation": "to distribute · spread out · share out · allocate",
-    "highlightTarget": "Verteilen",
-    "exampleDe": "Verteilen Sie die Creme sanft auf der Haut.",
-    "exampleEn": "Spread the cream gently on the skin.",
+    "highlightTarget": "verteilen",
+    "exampleDe": "Bitte verteilen Sie die Creme auf der Haut.",
+    "exampleEn": "Please spread the cream on your skin.",
     "anatomy": {
       "ipa": "[fɛɐ̯ˈtaɪ̯lən]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat verteilt). · Rektion: etwas (Akk) auf / unter + Akk verteilen",
@@ -8086,8 +8086,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Femininum",
     "translation": "hand movement · gesture",
     "highlightTarget": "Handbewegung",
-    "exampleDe": "Mit einer geschickten Handbewegung schnitt der Friseur die Spitzen ab.",
-    "exampleEn": "With a skillful hand movement, the hairdresser trimmed the tips.",
+    "exampleDe": "Er zeigt mir den Weg mit einer Handbewegung.",
+    "exampleEn": "He shows me the way with a hand gesture.",
     "anatomy": {
       "ipa": "[ˈhantbəˌveːɡʊŋ]",
       "caseGovernanceNote": "Die Nomen. Endung -ung: immer zu 100 % feminin (die Bewegung, die Handbewegung). Genitiv Singular: 'der Handbewegung', Plural: 'die Handbewegungen'.",
@@ -8146,8 +8146,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Verb · regelmäßig",
     "translation": "to report · notify · register · (reflexiv) to get in touch · get back to someone",
     "highlightTarget": "melde",
-    "exampleDe": "Ich melde mich morgen bei dir!",
-    "exampleEn": "I will get in touch with you tomorrow!",
+    "exampleDe": "Ich melde mich morgen Abend bei dir.",
+    "exampleEn": "I will get in touch with you tomorrow evening.",
     "anatomy": {
       "ipa": "[ˈmɛldn̩]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat gemeldet). · Rektion: etwas (Akk) bei + Dat melden, sich bei + Dat melden",
@@ -8229,8 +8229,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Femininum",
     "translation": "information desk · inquiry · information provided",
     "highlightTarget": "Auskunft",
-    "exampleDe": "Am Bahnhofsschalter der DB erhalten Reisende kostenlose Auskunft über alle Zugverbindungen.",
-    "exampleEn": "At the DB station counter, travelers receive free information about all train connections.",
+    "exampleDe": "Die Frau an der Auskunft hilft uns gerne weiter.",
+    "exampleEn": "The woman at the information desk is happy to help us.",
     "anatomy": {
       "ipa": "[ˈaʊ̯sˌkʊnft]",
       "caseGovernanceNote": "Die Nomen. Nomen auf -kunft sind immer feminin: die Auskunft, die Ankunft, die Zukunft, die Herkunft. Genitiv Singular: 'der Auskunft', Plural: 'die Auskünfte'.",
@@ -8289,9 +8289,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "noun",
     "grammarLabel": "Nomen · Neutrum",
     "translation": "compartment (in a train or wagon)",
-    "highlightTarget": "Abteile",
-    "exampleDe": "Im ICE gibt es offene Großraumwagen und ruhige Abteile mit Schiebetüren.",
-    "exampleEn": "In the ICE there are open-plan carriages and quiet compartments with sliding doors.",
+    "highlightTarget": "Abteil",
+    "exampleDe": "In unserem Abteil im Zug sitzen nur drei Personen.",
+    "exampleEn": "Only three people are sitting in our train compartment.",
     "anatomy": {
       "ipa": "[ˈapˌtaɪ̯l]",
       "caseGovernanceNote": "Das Nomen. Zusammensetzung mit Teil (das Teil als abgetrennter Raum): Neutrum. Genitiv Singular: 'des Abteils', Plural: 'die Abteile'.",
@@ -8350,9 +8350,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "phrase",
     "grammarLabel": "Kollokation · Redemittel",
     "translation": "aisle seat or window seat (when booking travel)",
-    "highlightTarget": "Gang",
-    "exampleDe": "Möchten Sie einen Gang- oder einen Fenstersitz reservieren?",
-    "exampleEn": "Would you like to reserve an aisle or a window seat?",
+    "highlightTarget": "Gang- oder Fenstersitz",
+    "exampleDe": "Möchten Sie lieber einen Gang- oder Fenstersitz?",
+    "exampleEn": "Would you prefer an aisle or window seat?",
     "anatomy": {
       "ipa": "[ˈɡaŋ oːdɐ ˈfɛnstɐˌzɪts]",
       "caseGovernanceNote": "Feste Wendung / Redemittel für Alltag und B1-Prüfung. Struktur: 'Möchten Sie einen Gang- oder einen Fenstersitz?'.",
@@ -8378,22 +8378,22 @@ export const RAW_CARDS_DATA: VocabCard[] = [
       "casePattern": "Feste Wendung im Kontext",
       "registerLabel": "Alltag & Gespräch",
       "formalVariant": {
-        "textDe": "In formellem Kontext: Gang- oder Fenstersitz",
-        "textEn": "In formal context: aisle seat or window seat (when booking travel)",
-        "contextNote": "B1 Prüfung & Gespräch"
+        "textDe": "Möchten Sie einen Gang- oder Fenstersitz reservieren?",
+        "textEn": "Would you like to reserve an aisle or window seat?",
+        "contextNote": "Am Schalter / bei der Buchung"
       },
       "informalVariant": {
-        "textDe": "Im Alltag: Gang- oder Fenstersitz",
-        "textEn": "In daily life: aisle seat or window seat (when booking travel)",
-        "contextNote": "Umgangssprachlich"
+        "textDe": "Willst du lieber einen Gang- oder Fenstersitz?",
+        "textEn": "Do you prefer an aisle or window seat?",
+        "contextNote": "Mit Freunden"
       },
       "miniDialog": {
         "speakerA": "Person A",
-        "promptDe": "Gang oder Fenstersitz?",
-        "promptEn": "What do you say about aisle seat or window seat (when booking travel)?",
+        "promptDe": "Möchten Sie einen Gang- oder Fenstersitz?",
+        "promptEn": "Would you like an aisle or window seat?",
         "speakerB": "Person B",
-        "replyDe": "Fenstersitz bitte, ich schaue gerne aus dem Fenster!",
-        "replyEn": "That is right: aisle seat or window seat (when booking travel)!"
+        "replyDe": "Einen Fenstersitz bitte, ich schaue gern hinaus.",
+        "replyEn": "A window seat please, I like looking outside."
       }
     }
   },
@@ -8406,8 +8406,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Femininum",
     "translation": "advertisement · classified ad · notice · display (screen) · police report",
     "highlightTarget": "Anzeigen",
-    "exampleDe": "In der Zeitung und auf Immobilienportalen gibt es täglich neue Anzeigen für Mietwohnungen.",
-    "exampleEn": "In the newspaper and on real estate portals there are daily new listings for rental apartments.",
+    "exampleDe": "In der Zeitung gibt es viele Anzeigen für Wohnungen.",
+    "exampleEn": "There are many ads for apartments in the newspaper.",
     "anatomy": {
       "ipa": "[ˈanˌtsaɪ̯ɡə]",
       "caseGovernanceNote": "Die Nomen. Zweisilbige Substantive auf -e sind meist feminin (die Anzeige, die Werbung). Genitiv Singular: 'der Anzeige', Plural: 'die Anzeigen'.",
@@ -8467,8 +8467,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Adjektiv",
     "translation": "great · magnificent · fantastic · superb",
     "highlightTarget": "großartig",
-    "exampleDe": "Vom Balkon der Dachgeschosswohnung hat man einen großartigen Blick über die ganze Stadt.",
-    "exampleEn": "From the balcony of the top-floor apartment one has a magnificent view over the entire city.",
+    "exampleDe": "Der Blick vom Balkon über die Stadt ist großartig.",
+    "exampleEn": "The view from the balcony over the city is great.",
     "anatomy": {
       "ipa": "[ˈɡʁoːsˌʔaːɐ̯tɪç]",
       "caseGovernanceNote": "Adjektiv mit regelmäßigen Endungen nach bestimmtem, unbestimmtem und ohne Artikel.",
@@ -8529,8 +8529,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Adjektiv",
     "translation": "versatile · diverse · multifaceted · all-round",
     "highlightTarget": "vielseitig",
-    "exampleDe": "Dieser Stadtteil ist sehr vielseitig: Es gibt ruhige Parks, moderne Cafés und historische Altbauten.",
-    "exampleEn": "This neighborhood is very diverse: there are quiet parks, modern cafes, and historic old buildings.",
+    "exampleDe": "Unser Stadtteil ist sehr vielseitig und hat viele Cafés.",
+    "exampleEn": "Our neighborhood is very diverse and has many cafés.",
     "anatomy": {
       "ipa": "[ˈfiːlˌzaɪ̯tɪç]",
       "caseGovernanceNote": "Adjektiv mit regelmäßigen Endungen nach bestimmtem, unbestimmtem und ohne Artikel.",
@@ -8589,9 +8589,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "verb",
     "grammarLabel": "Verb · untrennbar · regelmäßig",
     "translation": "to expect · await · anticipate",
-    "highlightTarget": "erwartet",
-    "exampleDe": "Der Vermieter erwartet pünktliche Mietzahlungen zu Monatsbeginn.",
-    "exampleEn": "The landlord expects punctual rent payments at the beginning of the month.",
+    "highlightTarget": "erwarten",
+    "exampleDe": "Wir erwarten heute Abend zwei Gäste zum Essen.",
+    "exampleEn": "We are expecting two guests for dinner this evening.",
     "anatomy": {
       "ipa": "[ɛɐ̯ˈvaʁtn̩]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat erwartet). · Rektion: etwas (Akk) von + Dat erwarten",
@@ -8672,8 +8672,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Adjektiv-Nomen-Verbindung",
     "translation": "the elderly lady · the old woman (polite)",
     "highlightTarget": "alte Dame",
-    "exampleDe": "Die alte Dame aus dem zweiten Stock gießt im Urlaub meine Blumen.",
-    "exampleEn": "The elderly lady from the second floor waters my flowers while I'm on vacation.",
+    "exampleDe": "Die alte Dame im Erdgeschoss gießt oft meine Blumen.",
+    "exampleEn": "The elderly lady on the ground floor often waters my flowers.",
     "anatomy": {
       "ipa": "[diː ˈaltə ˈdaːmə]",
       "caseGovernanceNote": "Feste Wendung / Redemittel für Alltag und B1-Prüfung. Struktur: 'die alte Dame im [Erdgeschoss / Nachbarhaus]'.",
@@ -8699,22 +8699,22 @@ export const RAW_CARDS_DATA: VocabCard[] = [
       "casePattern": "Feste Wendung im Kontext",
       "registerLabel": "Alltag & Gespräch",
       "formalVariant": {
-        "textDe": "In formellem Kontext: die alte Dame",
-        "textEn": "In formal context: the elderly lady · the old woman (polite)",
-        "contextNote": "B1 Prüfung & Gespräch"
+        "textDe": "Die alte Dame wohnt seit zwanzig Jahren hier.",
+        "textEn": "The elderly lady has lived here for twenty years.",
+        "contextNote": "Höflich & neutral"
       },
       "informalVariant": {
-        "textDe": "Im Alltag: die alte Dame",
-        "textEn": "In daily life: the elderly lady · the old woman (polite)",
-        "contextNote": "Umgangssprachlich"
+        "textDe": "Die nette alte Dame hilft uns immer.",
+        "textEn": "The nice elderly lady always helps us.",
+        "contextNote": "Im Gespräch"
       },
       "miniDialog": {
         "speakerA": "Person A",
-        "promptDe": "Wer wohnt eigentlich im Erdgeschoss rechts?",
-        "promptEn": "What do you say about the elderly lady · the old woman (polite)?",
+        "promptDe": "Wer wohnt eigentlich unten links?",
+        "promptEn": "Who actually lives downstairs on the left?",
         "speakerB": "Person B",
         "replyDe": "Eine sehr freundliche alte Dame, Frau Schneider.",
-        "replyEn": "That is right: the elderly lady · the old woman (polite)!"
+        "replyEn": "A very friendly elderly lady, Mrs. Schneider."
       }
     }
   },
@@ -8727,8 +8727,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Femininum",
     "translation": "discount · price reduction · concession",
     "highlightTarget": "Ermäßigung",
-    "exampleDe": "Studenten und Rentner erhalten beim Eintritt ins Museum eine Ermäßigung von 50 Prozent.",
-    "exampleEn": "Students and retirees receive a 50 percent discount on museum admission.",
+    "exampleDe": "Studenten bekommen beim Eintritt ins Museum eine Ermäßigung.",
+    "exampleEn": "Students get a discount on admission to the museum.",
     "anatomy": {
       "ipa": "[ɛɐ̯ˈmɛːsɪɡʊŋ]",
       "caseGovernanceNote": "Die Nomen. Endung -ung: immer zu 100 % feminin (die Ermäßigung). Genitiv Singular: 'der Ermäßigung', Plural: 'die Ermäßigungen'.",
@@ -8788,9 +8788,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "verb",
     "grammarLabel": "Verb · untrennbar · regelmäßig",
     "translation": "to view · inspect · visit (apartment · museum · sights)",
-    "highlightTarget": "besichtige",
-    "exampleDe": "Wann können wir die Mietwohnung besichtigen?",
-    "exampleEn": "When can we view the rental apartment?",
+    "highlightTarget": "besichtigen",
+    "exampleDe": "Wann können wir die neue Wohnung besichtigen?",
+    "exampleEn": "When can we view the new apartment?",
     "anatomy": {
       "ipa": "[bəˈzɪçtɪɡn̩]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat besichtigt). · Rektion: eine Wohnung / Sehenswürdigkeit (Akk) besichtigen",
@@ -8872,8 +8872,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Adjektiv",
     "translation": "pretty · handsome · nice · lovely",
     "highlightTarget": "hübsch",
-    "exampleDe": "Sie haben ihren Balkon mit bunten Blumen und einer hübschen Lichterkette geschmückt.",
-    "exampleEn": "They decorated their balcony with colorful flowers and a pretty string of lights.",
+    "exampleDe": "Euer Balkon mit den vielen Blumen ist sehr hübsch.",
+    "exampleEn": "Your balcony with all the flowers is very pretty.",
     "anatomy": {
       "ipa": "[hʏpʃ]",
       "caseGovernanceNote": "Adjektiv mit regelmäßigen Endungen nach bestimmtem, unbestimmtem und ohne Artikel.",
@@ -8931,8 +8931,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Adjektiv",
     "translation": "crazy · mad · eccentric · wild",
     "highlightTarget": "verrückt",
-    "exampleDe": "Die Mietpreise in München sind mittlerweile völlig verrückt.",
-    "exampleEn": "Rental prices in Munich have become completely crazy by now.",
+    "exampleDe": "Die Preise für Wohnungen in München sind wirklich verrückt.",
+    "exampleEn": "Apartment prices in Munich are really crazy.",
     "anatomy": {
       "ipa": "[fɛɐ̯ˈʁʏkt]",
       "caseGovernanceNote": "Adjektiv mit regelmäßigen Endungen nach bestimmtem, unbestimmtem und ohne Artikel.",
@@ -8992,8 +8992,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Femininum",
     "translation": "pub · bar · neighborhood tavern",
     "highlightTarget": "Kneipe",
-    "exampleDe": "Gleich um die Ecke von unserer neuen Wohnung gibt es eine gemütliche urige Kneipe.",
-    "exampleEn": "Right around the corner from our new flat there is a cozy, rustic neighborhood pub.",
+    "exampleDe": "Um die Ecke gibt es eine gemütliche Kneipe.",
+    "exampleEn": "Around the corner there is a cozy pub.",
     "anatomy": {
       "ipa": "[ˈknaɪ̯pə]",
       "caseGovernanceNote": "Die Nomen. Zweisilbige Substantive auf -e sind meist feminin (die Kneipe). Genitiv Singular: 'der Kneipe', Plural: 'die Kneipen'.",
@@ -9052,8 +9052,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Femininum",
     "translation": "sight · tourist attraction · landmark",
     "highlightTarget": "Sehenswürdigkeiten",
-    "exampleDe": "Das Brandenburger Tor und der Kölner Dom gehören zu den berühmtesten Sehenswürdigkeiten Deutschlands.",
-    "exampleEn": "The Brandenburg Gate and Cologne Cathedral are among Germany's most famous landmarks.",
+    "exampleDe": "In Berlin gibt es viele berühmte Sehenswürdigkeiten.",
+    "exampleEn": "There are many famous sights in Berlin.",
     "anatomy": {
       "ipa": "[ˈzeːənsvʏʁdɪçkaɪ̯t]",
       "caseGovernanceNote": "Die Nomen. Endung -keit: immer zu 100 % feminin (die Sehenswürdigkeit). Genitiv Singular: 'der Sehenswürdigkeit', Plural: 'die Sehenswürdigkeiten'.",
@@ -9112,9 +9112,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "noun",
     "grammarLabel": "Nomen · Femininum",
     "translation": "furniture workshop · carpentry workshop",
-    "highlightTarget": "der Möbelwerkstatt",
-    "exampleDe": "In der Möbelwerkstatt im Hinterhof fertigt der Tischler handgebaute Tische aus Eichenholz an.",
-    "exampleEn": "In the furniture workshop in the courtyard, the carpenter makes handcrafted oak tables.",
+    "highlightTarget": "Möbelwerkstatt",
+    "exampleDe": "In der Möbelwerkstatt baut mein Onkel schöne Holztische.",
+    "exampleEn": "In the furniture workshop, my uncle builds nice wooden tables.",
     "anatomy": {
       "ipa": "[ˈmøːbl̩ˌvɛʁkʃtat]",
       "caseGovernanceNote": "Die Nomen. Zusammensetzung mit Werkstatt (die Werkstatt): immer feminin. Genitiv Singular: 'der Möbelwerkstatt', Plural: 'die Möbelwerkstätten'.",
@@ -9174,8 +9174,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Femininum (Beruf)",
     "translation": "industrial management assistant (female clerk)",
     "highlightTarget": "Industriekauffrau",
-    "exampleDe": "Sie arbeitet als Industriekauffrau und verwaltet die Materialbestellungen für die Produktion.",
-    "exampleEn": "She works as an industrial clerk and manages material orders for production.",
+    "exampleDe": "Meine Schwester arbeitet als Industriekauffrau in einer großen Firma.",
+    "exampleEn": "My sister works as an industrial clerk at a large company.",
     "anatomy": {
       "ipa": "[ɪndʊsˈtʁiːkaʊ̯fˌfʁaʊ̯]",
       "caseGovernanceNote": "Die Nomen. Zusammensetzung mit Frau (die Frau): immer feminin. Männlich: der Industriekaufmann. Genitiv Singular: 'der Industriekauffrau', Plural: 'die Industriekaufleute / Industriekauffrauen'.",
@@ -9234,8 +9234,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Verb · unregelmäßig",
     "translation": "to do · act · perform · to hurt (weh tun)",
     "highlightTarget": "tut",
-    "exampleDe": "Nach der harten Gartenarbeit tut mir der Rücken weh.",
-    "exampleEn": "After the hard gardening work my back hurts.",
+    "exampleDe": "Nach dem Umzug tut mir der Rücken weh.",
+    "exampleEn": "After the move, my back hurts.",
     "anatomy": {
       "ipa": "[tuːn]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat getan). · Rektion: etwas (Akk) tun, jemandem wehtun",
@@ -9318,8 +9318,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Neutrum · Pluralwort",
     "translation": "furniture · piece of furniture",
     "highlightTarget": "Möbel",
-    "exampleDe": "Für die neue Wohnung haben wir gebrauchte Möbel gekauft und selbst aufgebaut.",
-    "exampleEn": "For the new apartment we bought used furniture and assembled it ourselves.",
+    "exampleDe": "Für unsere neue Wohnung kaufen wir morgen neue Möbel.",
+    "exampleEn": "We are buying new furniture tomorrow for our new apartment.",
     "anatomy": {
       "ipa": "[ˈmøːbl̩]",
       "caseGovernanceNote": "Das Nomen. Als Einzelwort: das Möbel (das Möbelstück). Meist im Plural verwendet: die Möbel. Genitiv Singular: 'des Möbels', Plural: 'die Möbel'.",
@@ -9379,8 +9379,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Femininum",
     "translation": "carpentry shop · joinery workshop",
     "highlightTarget": "Tischlerei",
-    "exampleDe": "Die historische Tischlerei stellt seit über 80 Jahren massive Holztüren und Fensterrahmen her.",
-    "exampleEn": "The historic carpentry shop has been manufacturing solid wood doors and window frames for over 80 years.",
+    "exampleDe": "In dieser Tischlerei macht man schöne Tische und Stühle.",
+    "exampleEn": "In this carpentry shop, they make nice tables and chairs.",
     "anatomy": {
       "ipa": "[tɪʃləˈʁaɪ̯]",
       "caseGovernanceNote": "Die Nomen. Endung -ei für Werkstätten/Handwerksbetriebe: immer feminin (die Tischlerei, die Bäckerei, die Metzgerei). Genitiv Singular: 'der Tischlerei', Plural: 'die Tischlereien'.",
@@ -9439,8 +9439,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Partizipiales Adjektiv",
     "translation": "founded · established · set up",
     "highlightTarget": "gegründet",
-    "exampleDe": "Die Wohnungsbaugenossenschaft wurde bereits im Jahr 1924 gegründet.",
-    "exampleEn": "The housing cooperative was founded back in 1924.",
+    "exampleDe": "Meine Eltern haben das Café vor zehn Jahren gegründet.",
+    "exampleEn": "My parents founded the café ten years ago.",
     "anatomy": {
       "ipa": "[ɡəˈɡʁʏndət]",
       "caseGovernanceNote": "Adjektiv mit regelmäßigen Endungen nach bestimmtem, unbestimmtem und ohne Artikel.",
@@ -9500,8 +9500,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Neutrum",
     "translation": "piece of jewelry · gem · jewel (metaphor for a beautiful flat or house)",
     "highlightTarget": "Schmuckstück",
-    "exampleDe": "Nach der Renovierung ist das alte Fachwerkhaus zu einem echten Schmuckstück im Dorf geworden.",
-    "exampleEn": "After the renovation, the old half-timbered house has become a real gem in the village.",
+    "exampleDe": "Dieses alte Haus im Dorf ist ein echtes Schmuckstück.",
+    "exampleEn": "This old house in the village is a real gem.",
     "anatomy": {
       "ipa": "[ˈʃmʊkˌʃtʏk]",
       "caseGovernanceNote": "Das Nomen. Zusammensetzung mit Stück (das Stück): immer Neutrum. Genitiv Singular: 'des Schmuckstücks', Plural: 'die Schmuckstücke'.",
@@ -9561,7 +9561,7 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "translation": "enough · sufficient · sufficiently",
     "highlightTarget": "genug",
     "exampleDe": "Die Wohnung ist groß genug für vier Personen.",
-    "exampleEn": "We say: enough · sufficient · sufficiently.",
+    "exampleEn": "The apartment is big enough for four people.",
     "anatomy": {
       "ipa": "[ɡəˈnuːk]",
       "caseGovernanceNote": "Indefinitpronomen. Bestimmt die Satzstellung (Verb am Ende bei Nebensatz bzw. Inversion bei Adverbien).",
@@ -9584,13 +9584,13 @@ export const RAW_CARDS_DATA: VocabCard[] = [
       "connectorClass": "Konjunktionaladverb (Inversion)",
       "verbPositionRule": "Position 1 + Verb + Subjekt (Inversion)",
       "hauptsatzFirstDe": "Die Wohnung ist groß genug für vier Personen.",
-      "hauptsatzFirstEn": "We say: enough · sufficient · sufficiently.",
-      "nebensatzFirstDe": "Genug es so ist, handeln wir.",
-      "nebensatzFirstEn": "Enough · sufficient · sufficiently, we take action.",
+      "hauptsatzFirstEn": "The apartment is big enough for four people.",
+      "nebensatzFirstDe": "Wir haben genug Platz für einen großen Tisch.",
+      "nebensatzFirstEn": "We have enough space for a big table.",
       "contrastPair": {
-        "partnerWord": "trotzdem / deshalb",
-        "partnerRule": "verändert die Satzstellung",
-        "partnerExample": "Es ist so; deshalb handeln wir."
+        "partnerWord": "zu",
+        "partnerRule": "zu steht vor dem Adjektiv (Gegenteil: nicht genug)",
+        "partnerExample": "Die Wohnung ist zu klein für vier Personen."
       }
     }
   },
@@ -9603,8 +9603,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Maskulinum (Beruf)",
     "translation": "surgeon",
     "highlightTarget": "Chirurg",
-    "exampleDe": "Der erfahrene Chirurg operiert fast jeden Tag im städtischen Klinikum.",
-    "exampleEn": "The experienced surgeon operates almost every day at the municipal clinic.",
+    "exampleDe": "Mein Onkel ist Chirurg und arbeitet im Krankenhaus.",
+    "exampleEn": "My uncle is a surgeon and works in the hospital.",
     "anatomy": {
       "ipa": "[çiˈʁʊʁk]",
       "caseGovernanceNote": "Der Nomen. N-Deklination: Maskuline Berufsbezeichnungen aus dem Griechischen auf -urg (der Chirurg, des Chirurgen, den Chirurgen). Weiblich: die Chirurgin. Genitiv Singular: 'des Chirurgen', Plural: 'die Chirurgen'.",
@@ -9663,8 +9663,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Maskulinum (Beruf)",
     "translation": "cardiac surgeon · heart surgeon",
     "highlightTarget": "Herzchirurg",
-    "exampleDe": "Als Herzchirurg trägt man bei komplizierten Operationen eine enorme Verantwortung.",
-    "exampleEn": "As a cardiac surgeon, one bears enormous responsibility during complicated surgeries.",
+    "exampleDe": "Dr. Weber ist Herzchirurg in einer Klinik in München.",
+    "exampleEn": "Dr. Weber is a heart surgeon at a clinic in Munich.",
     "anatomy": {
       "ipa": "[ˈhɛʁtsçiˌʁʊʁk]",
       "caseGovernanceNote": "Der Nomen. Zusammensetzung mit Chirurg (der Chirurg, N-Deklination): maskulin. Weiblich: die Herzchirurgin. Genitiv Singular: 'des Herzchirurgen', Plural: 'die Herzchirurgen'.",
@@ -9723,8 +9723,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Maskulinum (Beruf)",
     "translation": "senior physician · head doctor · attending doctor",
     "highlightTarget": "Oberarzt",
-    "exampleDe": "Der Oberarzt bespricht die Untersuchungsergebnisse täglich mit seinem Team.",
-    "exampleEn": "The senior physician discusses test results daily with his team.",
+    "exampleDe": "Der Oberarzt spricht jeden Morgen mit den Patienten.",
+    "exampleEn": "The senior doctor speaks with the patients every morning.",
     "anatomy": {
       "ipa": "[ˈoːbɐˌʔaːɐ̯tst]",
       "caseGovernanceNote": "Der Nomen. Zusammensetzung mit Arzt (der Arzt): maskulin. Plural mit Umlaut: die Oberärzte. Weiblich: die Oberärztin. Genitiv Singular: 'des Oberarztes', Plural: 'die Oberärzte'.",
@@ -9784,8 +9784,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Maskulinum",
     "translation": "director · manager · head · leader · (als Femininum: die Leiter = ladder)",
     "highlightTarget": "Leiter",
-    "exampleDe": "Der Leiter der Wohnungsbaugesellschaft stellte das neue Bauprojekt vor.",
-    "exampleEn": "The director of the housing association presented the new construction project.",
+    "exampleDe": "Herr Müller ist der Leiter von unserer Firma.",
+    "exampleEn": "Mr. Müller is the manager of our company.",
     "anatomy": {
       "ipa": "[ˈlaɪ̯tɐ]",
       "caseGovernanceNote": "Der Nomen. DER Leiter (Maskulinum) = Chef/Direktor (die Leiterin). DIE Leiter (Femininum, pl. die Leitern) = Gerät zum Hinaufklettern! Genitiv Singular: 'des Leiters', Plural: 'die Leiter'.",
@@ -9845,8 +9845,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Maskulinum",
     "translation": "doctor's coat · white medical lab coat",
     "highlightTarget": "Arztkittel",
-    "exampleDe": "In den Krankenhäusern tragen Ärzte und Pfleger traditionell weiße Arztkittel.",
-    "exampleEn": "In hospitals, doctors and nurses traditionally wear white medical coats.",
+    "exampleDe": "Im Krankenhaus tragen alle Ärzte einen weißen Arztkittel.",
+    "exampleEn": "In the hospital, all doctors wear a white doctor's coat.",
     "anatomy": {
       "ipa": "[ˈaːɐ̯tstˌkɪtl̩]",
       "caseGovernanceNote": "Der Nomen. Zusammensetzung mit Kittel (der Kittel): immer maskulin. Genitiv Singular: 'des Arztkittels', Plural: 'die Arztkittel'.",
@@ -9903,9 +9903,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "verb",
     "grammarLabel": "Verb · unregelmäßig · Hilfsverb",
     "translation": "to become · turn into · get · (auxiliary) will · shall · passive",
-    "highlightTarget": "werde",
+    "highlightTarget": "werden",
     "exampleDe": "Was möchtest du später einmal werden?",
-    "exampleEn": "What would you like to become later in life?",
+    "exampleEn": "What would you like to become later?",
     "anatomy": {
       "ipa": "[ˈveːɐ̯dn̩]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'sein' (ist geworden). · Rektion: etwas (Nom) werden",
@@ -9986,8 +9986,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Partizipiales Adjektiv",
     "translation": "fulfilled · satisfied · realized (dream · wish)",
     "highlightTarget": "erfüllt",
-    "exampleDe": "Mit dem Kauf des kleinen Häuschens im Grünen hat sich ihr größter Lebenstraum erfüllt.",
-    "exampleEn": "With the purchase of the little house in the countryside, their greatest life dream was fulfilled.",
+    "exampleDe": "Mein Traum von einer schönen Wohnung ist endlich erfüllt.",
+    "exampleEn": "My dream of a nice apartment is finally fulfilled.",
     "anatomy": {
       "ipa": "[ɛɐ̯ˈfʏlt]",
       "caseGovernanceNote": "Adjektiv mit regelmäßigen Endungen nach bestimmtem, unbestimmtem und ohne Artikel.",
@@ -10046,8 +10046,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Verb · untrennbar · regelmäßig",
     "translation": "to regret · rue · repent",
     "highlightTarget": "bereut",
-    "exampleDe": "Ich habe meine Entscheidung keine einzige Sekunde lang bereut.",
-    "exampleEn": "I have not regretted my decision for a single second.",
+    "exampleDe": "Ich habe den Umzug in diese Stadt nie bereut.",
+    "exampleEn": "I have never regretted moving to this city.",
     "anatomy": {
       "ipa": "[bəˈʁɔɪ̯ən]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat bereut). · Rektion: etwas (Akk) bereuen",
@@ -10127,8 +10127,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Maskulinum",
     "translation": "truck · lorry · heavy goods vehicle (short: Lkw)",
     "highlightTarget": "Lastwagen",
-    "exampleDe": "Am Samstagmorgen fuhr der gemietete Lastwagen vor und die Helfer begannen mit dem Tragen.",
-    "exampleEn": "On Saturday morning the rented truck pulled up and the helpers started carrying.",
+    "exampleDe": "Für den Umzug haben wir einen großen Lastwagen gemietet.",
+    "exampleEn": "We rented a big truck for the move.",
     "anatomy": {
       "ipa": "[ˈlastˌvaːɡn̩]",
       "caseGovernanceNote": "Der Nomen. Zusammensetzung mit Wagen (der Wagen): maskulin. Genitiv Singular: 'des Lastwagens', Plural: 'die Lastwagen'.",
@@ -10189,8 +10189,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Maskulinum",
     "translation": "highlight · climax · peak · high point",
     "highlightTarget": "Höhepunkt",
-    "exampleDe": "Der Höhepunkt der Einweihungsparty war das gemeinsame Essen auf der neuen Dachterrasse.",
-    "exampleEn": "The highlight of the housewarming party was the meal together on the new rooftop terrace.",
+    "exampleDe": "Die Party im Garten war der Höhepunkt vom Sommer.",
+    "exampleEn": "The party in the garden was the highlight of the summer.",
     "anatomy": {
       "ipa": "[ˈhøːəˌpʊŋkt]",
       "caseGovernanceNote": "Der Nomen. Zusammensetzung mit Punkt (der Punkt): immer maskulin. Genitiv Singular: 'des Höhepunktes / Höhepunkts', Plural: 'die Höhepunkte'.",
@@ -10249,9 +10249,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "verb",
     "grammarLabel": "Verb · trennbar · regelmäßig",
     "translation": "to stop · quit · cease · end",
-    "highlightTarget": "auf",
-    "exampleDe": "Hör bitte auf, so viel Krach im Flur zu machen!",
-    "exampleEn": "Please stop making so much noise in the hallway!",
+    "highlightTarget": "aufhören",
+    "exampleDe": "Wir müssen jetzt mit der lauten Musik aufhören.",
+    "exampleEn": "We have to stop the loud music now.",
     "anatomy": {
       "ipa": "[ˈaʊ̯fˌhøːʁən]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat aufgehört). · Rektion: mit + Dat aufhören",
@@ -10333,8 +10333,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Maskulinum",
     "translation": "step · pace · move (literal walking step and figurative stage)",
     "highlightTarget": "Schritt",
-    "exampleDe": "Der Kauf der ersten eigenen Eigentumswohnung war ein großer Schritt in ihrem Leben.",
-    "exampleEn": "Buying their first own condominium was a big step in their lives.",
+    "exampleDe": "Eine eigene Wohnung ist ein großer Schritt für mich.",
+    "exampleEn": "Having my own apartment is a big step for me.",
     "anatomy": {
       "ipa": "[ʃʁɪt]",
       "caseGovernanceNote": "Der Nomen. Einsilbige Maskulina: der Schritt, der Schnitt, der Ritt. Genitiv Singular: 'des Schrittes / Schritts', Plural: 'die Schritte'.",
@@ -10395,7 +10395,7 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "translation": "to lead · guide · conduct · manage",
     "highlightTarget": "führt",
     "exampleDe": "Diese Straße führt direkt zum Marktplatz und zum Bahnhof.",
-    "exampleEn": "This street leads directly to the marketplace and the station.",
+    "exampleEn": "This street leads directly to the marketplace and the train station.",
     "anatomy": {
       "ipa": "[ˈfyːʁən]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat geführt). · Rektion: zu + Dat führen, durch + Akk führen",
@@ -10477,8 +10477,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Verb · unregelmäßig · trennbar-untrennbar",
     "translation": "to proceed · go · run (an event/move) · (reflexiv) to get lost on foot",
     "highlightTarget": "verlaufen",
-    "exampleDe": "Wie ist dein Umzug ins Studentenwohnheim verlaufen?",
-    "exampleEn": "How did your move into the student dorm go?",
+    "exampleDe": "Wie ist dein Umzug in die neue Wohnung verlaufen?",
+    "exampleEn": "How did your move into the new apartment go?",
     "anatomy": {
       "ipa": "[fɛɐ̯ˈlaʊ̯fn̩]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'sein' (ist verlaufen / hat sich verlaufen). · Rektion: gut / schlecht verlaufen",
@@ -10557,9 +10557,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "noun",
     "grammarLabel": "Nomen · Femininum",
     "translation": "quiet · peace · calm · rest",
-    "highlightTarget": "Nachtruhe",
-    "exampleDe": "In deutschen Mietshäusern gilt ab 22 Uhr die gesetzliche Nachtruhe.",
-    "exampleEn": "In German apartment buildings, legal night quiet hours apply from 10 p.m.",
+    "highlightTarget": "Ruhe",
+    "exampleDe": "Ich trinke morgens gern meinen Kaffee in Ruhe.",
+    "exampleEn": "In the morning, I like to drink my coffee in peace.",
     "anatomy": {
       "ipa": "[ˈʁuːə]",
       "caseGovernanceNote": "Die Nomen. Abstrakta auf -e sind meist feminin: die Ruhe, die Nähe, die Kälte. Genitiv Singular: 'der Ruhe', Plural: '-'.",
@@ -10620,9 +10620,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "verb",
     "grammarLabel": "Verb · regelmäßig",
     "translation": "to switch · change gears · shift",
-    "highlightTarget": "Schalte",
-    "exampleDe": "Schalte bitte die Waschmaschine an, bevor du gehst.",
-    "exampleEn": "Please turn on the washing machine before you leave.",
+    "highlightTarget": "schalten",
+    "exampleDe": "Wir wollen eine Anzeige für ein Zimmer schalten.",
+    "exampleEn": "We want to place an ad for a room.",
     "anatomy": {
       "ipa": "[ˈʃaltn̩]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat geschaltet). · Rektion: eine Anzeige schalten",
@@ -10705,7 +10705,7 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "translation": "to concentrate · focus (on something)",
     "highlightTarget": "konzentrieren",
     "exampleDe": "Bitte sei leise, ich muss mich jetzt konzentrieren.",
-    "exampleEn": "Please be quiet, I need to concentrate now.",
+    "exampleEn": "Please be quiet, I have to concentrate now.",
     "anatomy": {
       "ipa": "[kɔntsɛnˈtʁiːʁən]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat sich konzentriert). · Rektion: sich auf + Akk konzentrieren",
@@ -10786,7 +10786,7 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "translation": "before · beforehand · previously",
     "highlightTarget": "Vorher",
     "exampleDe": "Vorher müssen wir noch den Mietvertrag unterschreiben.",
-    "exampleEn": "We say: before · beforehand · previously.",
+    "exampleEn": "Beforehand, we still have to sign the rental contract.",
     "anatomy": {
       "ipa": "[ˈfoːɐ̯ˌheːɐ̯]",
       "caseGovernanceNote": "Adverb der Zeit. Bestimmt die Satzstellung (Verb am Ende bei Nebensatz bzw. Inversion bei Adverbien).",
@@ -10809,13 +10809,13 @@ export const RAW_CARDS_DATA: VocabCard[] = [
       "connectorClass": "Konjunktionaladverb (Inversion)",
       "verbPositionRule": "Position 1 + Verb + Subjekt (Inversion)",
       "hauptsatzFirstDe": "Vorher müssen wir noch den Mietvertrag unterschreiben.",
-      "hauptsatzFirstEn": "We say: before · beforehand · previously.",
-      "nebensatzFirstDe": "Vorher es so ist, handeln wir.",
-      "nebensatzFirstEn": "Before · beforehand · previously, we take action.",
+      "hauptsatzFirstEn": "Beforehand, we still have to sign the rental contract.",
+      "nebensatzFirstDe": "Wir ziehen bald um; vorher müssen wir viele Kartons packen.",
+      "nebensatzFirstEn": "We are moving soon; beforehand, we have to pack many boxes.",
       "contrastPair": {
-        "partnerWord": "trotzdem / deshalb",
-        "partnerRule": "verändert die Satzstellung",
-        "partnerExample": "Es ist so; deshalb handeln wir."
+        "partnerWord": "danach",
+        "partnerRule": "ebenfalls Inversion auf Position 1 (Gegenteil von vorher)",
+        "partnerExample": "Wir unterschreiben den Vertrag; danach bekommen wir den Schlüssel."
       }
     }
   },
@@ -10828,8 +10828,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Adjektiv",
     "translation": "hectic · frantic · rushed",
     "highlightTarget": "hektisch",
-    "exampleDe": "Der Umzugstag war extrem hektisch, weil der Möbelwagen im Stau stand.",
-    "exampleEn": "Moving day was extremely hectic because the moving truck got stuck in traffic.",
+    "exampleDe": "Mein Tag im Büro war heute sehr hektisch.",
+    "exampleEn": "My day at the office was very hectic today.",
     "anatomy": {
       "ipa": "[ˈhɛktɪʃ]",
       "caseGovernanceNote": "Adjektiv mit regelmäßigen Endungen nach bestimmtem, unbestimmtem und ohne Artikel.",
@@ -10888,8 +10888,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Adjektiv",
     "translation": "clear · distinct · plain · obvious · clearly",
     "highlightTarget": "deutlich",
-    "exampleDe": "Sprechen Sie bitte etwas lauter und deutlicher am Telefon.",
-    "exampleEn": "Please speak a bit louder and more clearly on the phone.",
+    "exampleDe": "Sprechen Sie bitte langsam und deutlich am Telefon.",
+    "exampleEn": "Please speak slowly and clearly on the phone.",
     "anatomy": {
       "ipa": "[ˈdɔɪ̯tlɪç]",
       "caseGovernanceNote": "Adjektiv mit regelmäßigen Endungen nach bestimmtem, unbestimmtem und ohne Artikel.",
@@ -10949,9 +10949,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "noun",
     "grammarLabel": "Nomen · Femininum",
     "translation": "direct extension · direct dial telephone number",
-    "highlightTarget": "der Durchwahl",
-    "exampleDe": "Sie können die Hausverwaltung unter der Telefonnummer 089 12345 mit der Durchwahl -22 direkt erreichen.",
-    "exampleEn": "You can reach property management directly at 089 12345 with the direct extension -22.",
+    "highlightTarget": "Durchwahl",
+    "exampleDe": "Sie erreichen Frau Klein direkt über die Durchwahl 22.",
+    "exampleEn": "You can reach Ms. Klein directly via extension 22.",
     "anatomy": {
       "ipa": "[ˈdʊʁçˌvaːl]",
       "caseGovernanceNote": "Die Nomen. Zusammensetzung mit Wahl (die Wahl): feminin. Genitiv Singular: 'der Durchwahl', Plural: 'die Durchwahlen'.",
@@ -11010,8 +11010,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Maskulinum",
     "translation": "desk · writing desk",
     "highlightTarget": "Schreibtisch",
-    "exampleDe": "Mein neuer Schreibtisch steht direkt am Fenster, sodass ich viel Tageslicht beim Lernen habe.",
-    "exampleEn": "My new desk stands directly at the window so that I have plenty of daylight while studying.",
+    "exampleDe": "Mein neuer Schreibtisch steht im Zimmer direkt am Fenster.",
+    "exampleEn": "My new desk stands in the room right by the window.",
     "anatomy": {
       "ipa": "[ˈʃʁaɪ̯pˌtɪʃ]",
       "caseGovernanceNote": "Der Nomen. Zusammensetzung mit Tisch (der Tisch): immer maskulin. Genitiv Singular: 'des Schreibtischs / Schreibtisches', Plural: 'die Schreibtische'.",
@@ -11072,7 +11072,7 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "translation": "to pass on (a message/greetings) · to align · organize",
     "highlightTarget": "ausrichten",
     "exampleDe": "Kann ich ihr etwas ausrichten, wenn sie zurückkommt?",
-    "exampleEn": "Can I take a message for her when she gets back?",
+    "exampleEn": "Can I pass a message on to her when she comes back?",
     "anatomy": {
       "ipa": "[ˈaʊ̯sˌʁɪçtn̩]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat ausgerichtet). · Rektion: jemandem (Dat) etwas (Akk) ausrichten",
@@ -11153,9 +11153,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "verb",
     "grammarLabel": "Verb · untrennbar · unregelmäßig",
     "translation": "to leave behind (a message · an impression · an inheritance)",
-    "highlightTarget": "Hinterlassen",
-    "exampleDe": "Hinterlassen Sie bitte Ihren Namen und Ihre Telefonnummer nach dem Signalton.",
-    "exampleEn": "Please leave your name and telephone number after the beep.",
+    "highlightTarget": "hinterlassen",
+    "exampleDe": "Können Sie bitte Ihren Namen und Ihre Nummer hinterlassen?",
+    "exampleEn": "Could you please leave your name and your number?",
     "anatomy": {
       "ipa": "[ˌhɪntɐˈlasn̩]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat hinterlassen). · Rektion: jemandem eine Nachricht hinterlassen",
@@ -11235,8 +11235,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Präteritopräsens · unregelmäßig",
     "translation": "to know (a fact · information)",
     "highlightTarget": "weiß",
-    "exampleDe": "Ich weiß nicht, wo der Schlüssel für den Fahrradkeller ist.",
-    "exampleEn": "I don't know where the key to the bicycle cellar is.",
+    "exampleDe": "Ich weiß leider nicht, wo mein Schlüssel ist.",
+    "exampleEn": "Unfortunately, I don't know where my key is.",
     "anatomy": {
       "ipa": "[ˈvɪsn̩]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat gewusst). · Rektion: etwas (Akk) wissen, von / über + Dat wissen",
@@ -11318,8 +11318,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Femininum",
     "translation": "ability · skill · capability · talent",
     "highlightTarget": "Fähigkeiten",
-    "exampleDe": "Handwerkliche Fähigkeiten sind bei einer Wohnungsrenovierung Gold wert.",
-    "exampleEn": "Handy skills are worth their weight in gold during an apartment renovation.",
+    "exampleDe": "Sie hat viele tolle Fähigkeiten und lernt sehr schnell.",
+    "exampleEn": "She has many great skills and learns very quickly.",
     "anatomy": {
       "ipa": "[ˈfɛːɪçkaɪ̯t]",
       "caseGovernanceNote": "Die Nomen. Endung -keit: immer zu 100 % feminin (die Fähigkeit). Genitiv Singular: 'der Fähigkeit', Plural: 'die Fähigkeiten'.",
@@ -11380,8 +11380,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Adjektiv",
     "translation": "reachable · accessible · available by phone",
     "highlightTarget": "erreichbar",
-    "exampleDe": "Der Hausmeister ist montags bis freitags von 8 bis 12 Uhr telefonisch erreichbar.",
-    "exampleEn": "The caretaker is reachable by telephone Monday to Friday from 8 to 12.",
+    "exampleDe": "Ich bin heute ab 14 Uhr am Handy erreichbar.",
+    "exampleEn": "I am reachable on my mobile phone from 2 p.m. today.",
     "anatomy": {
       "ipa": "[ɛɐ̯ˈʁaɪ̯çbaːɐ̯]",
       "caseGovernanceNote": "Adjektiv mit regelmäßigen Endungen nach bestimmtem, unbestimmtem und ohne Artikel.",
@@ -11440,8 +11440,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Adjektiv (Komparativ) · Adverb",
     "translation": "rarer · less often · seldom",
     "highlightTarget": "selten",
-    "exampleDe": "Günstige Vierzimmerwohnungen im Stadtzentrum werden immer seltener.",
-    "exampleEn": "Affordable four-room apartments in the city center are becoming increasingly rare.",
+    "exampleDe": "Wir gehen leider nur sehr selten ins Kino.",
+    "exampleEn": "Unfortunately, we only go to the cinema very rarely.",
     "anatomy": {
       "ipa": "[ˈzɛltn̩ / ˈzɛltnɐ]",
       "caseGovernanceNote": "Adjektiv mit regelmäßigen Endungen nach bestimmtem, unbestimmtem und ohne Artikel.",
@@ -11500,8 +11500,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Femininum",
     "translation": "networking · interconnectivity · interconnection",
     "highlightTarget": "Vernetzung",
-    "exampleDe": "Durch die digitale Vernetzung im Haus können sich Nachbarn leicht gegenseitig helfen.",
-    "exampleEn": "Through digital networking in the building, neighbors can easily help each other.",
+    "exampleDe": "Durch die Vernetzung im Internet finden wir schnell Hilfe.",
+    "exampleEn": "Through networking on the internet, we find help quickly.",
     "anatomy": {
       "ipa": "[fɛɐ̯ˈnɛtsʊŋ]",
       "caseGovernanceNote": "Die Nomen. Endung -ung: immer zu 100 % feminin (die Vernetzung). Genitiv Singular: 'der Vernetzung', Plural: 'die Vernetzungen'.",
@@ -11558,9 +11558,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "verb",
     "grammarLabel": "Verb · untrennbar · regelmäßig",
     "translation": "to look after · care for · supervise · manage (clients/children/buildings)",
-    "highlightTarget": "betreue",
-    "exampleDe": "Die Erzieherinnen betreuen die Kleinkinder liebevoll in der Kita.",
-    "exampleEn": "The kindergarten teachers lovingly care for the toddlers at daycare.",
+    "highlightTarget": "betreuen",
+    "exampleDe": "Im Kindergarten betreuen zwei Frauen die kleinen Kinder.",
+    "exampleEn": "At the kindergarten, two women look after the young children.",
     "anatomy": {
       "ipa": "[bəˈtʁɔɪ̯ən]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat betreut). · Rektion: jemanden / etwas (Akk) betreuen",
@@ -11640,9 +11640,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "noun",
     "grammarLabel": "Nomen · Maskulinum",
     "translation": "contract · agreement · lease",
-    "highlightTarget": "Mietvertrag",
-    "exampleDe": "Vor dem Einzug müssen beide Parteien den Mietvertrag sorgfältig durchlesen und unterschreiben.",
-    "exampleEn": "Before moving in, both parties must carefully read through and sign the lease.",
+    "highlightTarget": "Vertrag",
+    "exampleDe": "Vor dem Einzug müssen wir den Vertrag unterschreiben.",
+    "exampleEn": "Before moving in, we have to sign the contract.",
     "anatomy": {
       "ipa": "[fɛɐ̯ˈtʁaːk]",
       "caseGovernanceNote": "Der Nomen. Stammform von vertragen: maskulin (der Vertrag, der Betrag, der Antrag). Genitiv Singular: 'des Vertrags / Vertrages', Plural: 'die Verträge'.",
@@ -11702,9 +11702,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "verb",
     "grammarLabel": "Verb · untrennbar · regelmäßig",
     "translation": "to design · shape · decorate · arrange (a room · garden · or life)",
-    "highlightTarget": "gestalte",
-    "exampleDe": "Wie möchten Sie Ihr neues Arbeitszimmer gestalten?",
-    "exampleEn": "How would you like to design your new home office?",
+    "highlightTarget": "gestalten",
+    "exampleDe": "Wie möchtest du dein neues Zimmer gestalten?",
+    "exampleEn": "How would you like to design your new room?",
     "anatomy": {
       "ipa": "[ɡəˈʃtaltn̩]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat gestaltet). · Rektion: etwas (Akk) gestalten",
@@ -11785,8 +11785,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Adjektiv · Adverb",
     "translation": "voluntary · optional · voluntarily",
     "highlightTarget": "freiwillig",
-    "exampleDe": "In unserer Hausgemeinschaft helfen viele Nachbarn freiwillig bei der Pflege des Gartens.",
-    "exampleEn": "In our apartment community, many neighbors volunteer freely to help care for the garden.",
+    "exampleDe": "Am Wochenende helfe ich freiwillig im Garten.",
+    "exampleEn": "On the weekend, I help out voluntarily in the garden.",
     "anatomy": {
       "ipa": "[ˈfʁaɪ̯ˌvɪlɪç]",
       "caseGovernanceNote": "Adjektiv mit regelmäßigen Endungen nach bestimmtem, unbestimmtem und ohne Artikel.",
@@ -11847,8 +11847,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Maskulinum",
     "translation": "man · husband (Plural: men)",
     "highlightTarget": "Männer",
-    "exampleDe": "Zwei kräftige Männer vom Umzugsunternehmen trugen das schwere Klavier in den dritten Stock.",
-    "exampleEn": "Two strong men from the moving company carried the heavy piano to the third floor.",
+    "exampleDe": "Zwei Männer helfen uns heute beim Umzug.",
+    "exampleEn": "Two men are helping us with the move today.",
     "anatomy": {
       "ipa": "[man / ˈmɛnɐ]",
       "caseGovernanceNote": "Der Nomen. Plural mit Umlaut und -er: der Mann → die Männer (wie das Kind → die Kinder). Genitiv Singular: 'des Mannes', Plural: 'die Männer'.",
@@ -11907,8 +11907,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Maskulinum",
     "translation": "childcare spot · daycare slot · nursery place",
     "highlightTarget": "Betreuungsplatz",
-    "exampleDe": "Familien suchen in Großstädten oft monatelang nach einem freien Betreuungsplatz in der Nähe ihrer Wohnung.",
-    "exampleEn": "Families in large cities often search for months for an available daycare slot near their apartment.",
+    "exampleDe": "Wir suchen ab September einen Betreuungsplatz für unsere Tochter.",
+    "exampleEn": "We are looking for a childcare spot for our daughter starting in September.",
     "anatomy": {
       "ipa": "[bəˈtʁɔɪ̯ʊŋsˌplats]",
       "caseGovernanceNote": "Der Nomen. Zusammensetzung mit Platz (der Platz): maskulin. Genitiv Singular: 'des Betreuungsplatzes', Plural: 'die Betreuungsplätze'.",
@@ -11966,9 +11966,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "noun",
     "grammarLabel": "Nomen · Femininum",
     "translation": "car rental agency / company",
-    "highlightTarget": "der Autovermietung",
-    "exampleDe": "Für das Umzugswochenende haben wir einen geräumigen Transporter bei der Autovermietung gebucht.",
-    "exampleEn": "For the moving weekend we booked a spacious van at the car rental agency.",
+    "highlightTarget": "Autovermietung",
+    "exampleDe": "Für den Umzug mieten wir ein Auto bei der Autovermietung.",
+    "exampleEn": "For the move, we are renting a car from the car rental agency.",
     "anatomy": {
       "ipa": "[ˈaʊ̯to fɛɐ̯ˌmiːtʊŋ]",
       "caseGovernanceNote": "Die Nomen. Endung -ung: immer zu 100 % feminin (die Vermietung). Genitiv Singular: 'der Autovermietung', Plural: 'die Autovermietungen'.",
@@ -12026,7 +12026,7 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "verb",
     "grammarLabel": "Verb · regelmäßig",
     "translation": "to rent · hire · lease (as a tenant)",
-    "highlightTarget": "miete",
+    "highlightTarget": "mieten",
     "exampleDe": "Möchten Sie eine Wohnung mieten oder kaufen?",
     "exampleEn": "Would you like to rent or buy an apartment?",
     "anatomy": {
@@ -12110,8 +12110,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Substantivierter Infinitiv · Neutrum",
     "translation": "snowshoe hiking · snowshoeing",
     "highlightTarget": "Schneeschuhwandern",
-    "exampleDe": "Im Winterurlaub in den Alpen ist Schneeschuhwandern eine wunderschöne Sportart abseits der Piste.",
-    "exampleEn": "On winter vacation in the Alps, snowshoe hiking is a wonderful sport away from the ski slopes.",
+    "exampleDe": "Im Winter mache ich gern Schneeschuhwandern in den Bergen.",
+    "exampleEn": "In winter, I like to go snowshoe hiking in the mountains.",
     "anatomy": {
       "ipa": "[ˈʃneːʃuːˌvandɐn]",
       "caseGovernanceNote": "Das Nomen. Substantivierte Infinitive sind immer zu 100 % Neutrum: das Wandern, das Schneeschuhwandern, das Schwimmen. Genitiv Singular: 'des Schneeschuhwanderns', Plural: '-'.",
@@ -12253,8 +12253,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Maskulinum",
     "translation": "high ropes course · aerial adventure park · ropes park",
     "highlightTarget": "Hochseilgarten",
-    "exampleDe": "Beim Ausflug in den Hochseilgarten kletterten die Jugendlichen in zehn Metern Höhe zwischen den Bäumen.",
-    "exampleEn": "On the outing to the high ropes course, the teenagers climbed ten meters high between the trees.",
+    "exampleDe": "Am Samstag gehen die Kinder in den Hochseilgarten.",
+    "exampleEn": "On Saturday, the children are going to the high ropes course.",
     "anatomy": {
       "ipa": "[ˈhoːxzaɪ̯lˌɡaʁtn̩]",
       "caseGovernanceNote": "Der Nomen. Zusammensetzung mit Garten (der Garten): immer maskulin. Genitiv Singular: 'des Hochseilgartens', Plural: 'die Hochseilgärten'.",
@@ -12313,9 +12313,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "noun",
     "grammarLabel": "Nomen · Femininum",
     "translation": "waterproof container · watertight tin / box (essential in geocaching and outdoor storage)",
-    "highlightTarget": "wasserdichten",
-    "exampleDe": "Beim Geocaching sucht man mit dem GPS-Gerät nach einer wasserdichten Dose im Wald.",
-    "exampleEn": "In geocaching, one searches for a waterproof container in the forest using a GPS device.",
+    "highlightTarget": "wasserdichte Dose",
+    "exampleDe": "Für unser Essen im Wald brauchen wir eine wasserdichte Dose.",
+    "exampleEn": "For our food in the forest, we need a waterproof container.",
     "anatomy": {
       "ipa": "[ˈvasɐˌdɪçtə ˈdoːzə]",
       "caseGovernanceNote": "Die Nomen. Zusammensetzung mit Dose (die Dose): feminin. Genitiv Singular: 'der wasserdichten Dose', Plural: 'die wasserdichten Dosen'.",
@@ -12374,9 +12374,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "noun",
     "grammarLabel": "Nomen · Femininum",
     "translation": "nature walk · guided nature hike",
-    "highlightTarget": "Naturwanderungen",
-    "exampleDe": "Der Nationalpark bietet sonntags geführte Naturwanderungen für die ganze Familie an.",
-    "exampleEn": "The national park offers guided nature hikes for the whole family on Sundays.",
+    "highlightTarget": "Naturwanderung",
+    "exampleDe": "Am Sonntag machen wir eine schöne Naturwanderung im Wald.",
+    "exampleEn": "On Sunday, we are going on a nice nature hike in the forest.",
     "anatomy": {
       "ipa": "[naˈtuːɐ̯ˌvandəʁʊŋ]",
       "caseGovernanceNote": "Die Nomen. Endung -ung: immer zu 100 % feminin (die Wanderung). Genitiv Singular: 'der Naturwanderung', Plural: 'die Naturwanderungen'.",
@@ -12435,8 +12435,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Maskulinum",
     "translation": "inhabitant · resident · citizen (of a city/country)",
     "highlightTarget": "Einwohner",
-    "exampleDe": "Berlin ist mit über 3,7 Millionen Einwohnern die bevölkerungsreichste Stadt Deutschlands.",
-    "exampleEn": "With over 3.7 million inhabitants, Berlin is the most populous city in Germany.",
+    "exampleDe": "Meine kleine Stadt hat nur zehntausend Einwohner.",
+    "exampleEn": "My small town has only ten thousand inhabitants.",
     "anatomy": {
       "ipa": "[ˈaɪ̯nˌvoːnɐ]",
       "caseGovernanceNote": "Der Nomen. Agens-Nomen auf -er: immer maskulin (der Einwohner). Weiblich: die Einwohnerin. Genitiv Singular: 'des Einwohners', Plural: 'die Einwohner'.",
@@ -12496,8 +12496,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Neutrum",
     "translation": "houseboat · floating home",
     "highlightTarget": "Hausboot",
-    "exampleDe": "In Amsterdam und Hamburg wohnen viele Menschen dauerhaft auf einem gemütlichen Hausboot auf dem Wasser.",
-    "exampleEn": "In Amsterdam and Hamburg, many people live permanently on a cozy houseboat on the water.",
+    "exampleDe": "Mein Freund wohnt in Hamburg auf einem kleinen Hausboot.",
+    "exampleEn": "My friend lives on a small houseboat in Hamburg.",
     "anatomy": {
       "ipa": "[ˈhaʊ̯sˌboːt]",
       "caseGovernanceNote": "Das Nomen. Zusammensetzung mit Boot (das Boot): immer Neutrum. Genitiv Singular: 'des Hausboots / Hausbootes', Plural: 'die Hausboote'.",
@@ -12556,8 +12556,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Maskulinum",
     "translation": "basement · cellar · underground storage unit",
     "highlightTarget": "Keller",
-    "exampleDe": "Zu jeder Mietwohnung im Haus gehört ein abschließbares Kellerabteil für Koffer und Kartons.",
-    "exampleEn": "Each rental apartment in the building includes a lockable basement compartment for suitcases and boxes.",
+    "exampleDe": "Unsere alten Fahrräder stehen unten im Keller.",
+    "exampleEn": "Our old bicycles are downstairs in the basement.",
     "anatomy": {
       "ipa": "[ˈkɛlɐ]",
       "caseGovernanceNote": "Der Nomen. Nomen auf -er sind meist maskulin: der Keller, der Wecker, der Teller. Genitiv Singular: 'des Kellers', Plural: 'die Keller'.",
@@ -12616,8 +12616,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Neutrum",
     "translation": "roof · rooftop",
     "highlightTarget": "Dach",
-    "exampleDe": "Die schöne Dachterrasse bietet einen Rundumblick über die gesamte Stadt.",
-    "exampleEn": "The beautiful rooftop terrace offers a panoramic view over the whole city.",
+    "exampleDe": "Das alte Haus hat ein schönes rotes Dach.",
+    "exampleEn": "The old house has a nice red roof.",
     "anatomy": {
       "ipa": "[dax]",
       "caseGovernanceNote": "Das Nomen. Einsilbige Neutra: das Dach, das Haus, das Buch. Genitiv Singular: 'des Dachs / Daches', Plural: 'die Dächer'.",
@@ -12677,8 +12677,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Femininum",
     "translation": "type of housing · form of living (WG · single flat · multigenerational house)",
     "highlightTarget": "Wohnformen",
-    "exampleDe": "In Lektion 9 vergleichen die Lernenden verschiedene Wohnformen wie das Mehrgenerationenhaus, das Hausboot und den Bauernhof.",
-    "exampleEn": "In lesson 9, learners compare various housing types such as the multi-generational home, the houseboat, and the farm.",
+    "exampleDe": "In der Stadt gibt es heute viele neue Wohnformen.",
+    "exampleEn": "In the city today, there are many new types of housing.",
     "anatomy": {
       "ipa": "[ˈvoːnˌfɔʁm]",
       "caseGovernanceNote": "Die Nomen. Zusammensetzung mit Form (die Form): immer feminin. Genitiv Singular: 'der Wohnform', Plural: 'die Wohnformen'.",
@@ -12738,8 +12738,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Maskulinum",
     "translation": "farm · farmhouse · farmstead",
     "highlightTarget": "Bauernhof",
-    "exampleDe": "Urlaub auf dem Bauernhof ist bei Familien mit Kindern in Deutschland extrem beliebt.",
-    "exampleEn": "Farm holidays are extremely popular with families with children in Germany.",
+    "exampleDe": "Im Sommer machen wir gern Urlaub auf dem Bauernhof.",
+    "exampleEn": "In summer, we like to spend our vacation on a farm.",
     "anatomy": {
       "ipa": "[ˈbaʊ̯ɐnˌhoːf]",
       "caseGovernanceNote": "Der Nomen. Zusammensetzung mit Hof (der Hof): immer maskulin. Genitiv Singular: 'des Bauernhofs / Bauernhofes', Plural: 'die Bauernhöfe'.",
@@ -12800,8 +12800,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Partizipiales Adjektiv",
     "translation": "inhabited · occupied · lived-in",
     "highlightTarget": "bewohnt",
-    "exampleDe": "Das alte Schloss ist heute noch von einer Adelsfamilie bewohnt.",
-    "exampleEn": "The old castle is still inhabited today by an aristocratic family.",
+    "exampleDe": "Hier in der Straße sind alle Wohnungen schon bewohnt.",
+    "exampleEn": "Here on this street, all the apartments are already occupied.",
     "anatomy": {
       "ipa": "[bəˈvoːnt]",
       "caseGovernanceNote": "Adjektiv mit regelmäßigen Endungen nach bestimmtem, unbestimmtem und ohne Artikel.",
@@ -12862,8 +12862,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Partizipiales Adjektiv",
     "translation": "renovated · refurbished · redecorated",
     "highlightTarget": "renoviert",
-    "exampleDe": "Die frisch renovierte Altbauwohnung hat wunderschönen Parkettboden und hohe Decken.",
-    "exampleEn": "The newly renovated period apartment has beautiful parquet flooring and high ceilings.",
+    "exampleDe": "Unsere Küche ist ganz neu und schön renoviert.",
+    "exampleEn": "Our kitchen is brand new and nicely renovated.",
     "anatomy": {
       "ipa": "[ʁenoˈviːɐ̯t]",
       "caseGovernanceNote": "Adjektiv mit regelmäßigen Endungen nach bestimmtem, unbestimmtem und ohne Artikel.",
@@ -12922,8 +12922,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Neutrum",
     "translation": "building · edifice · structure",
     "highlightTarget": "Gebäude",
-    "exampleDe": "Das historische Gebäude aus der Gründerzeit steht unter Denkmalschutz.",
-    "exampleEn": "The historic building from the Wilhelminian era is a listed protected monument.",
+    "exampleDe": "Das große Gebäude dort drüben ist unsere Schule.",
+    "exampleEn": "The big building over there is our school.",
     "anatomy": {
       "ipa": "[ɡəˈbɔɪ̯də]",
       "caseGovernanceNote": "Das Nomen. Ge-...-e Kollektiva sind immer Neutrum: das Gebäude, das Gemälde, das Gebirge. Genitiv Singular: 'des Gebäudes', Plural: 'die Gebäude'.",
@@ -12984,8 +12984,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Maskulinum",
     "translation": "household · housekeeping · national budget",
     "highlightTarget": "Haushalt",
-    "exampleDe": "In einer WG teilen sich die Mitbewohner die anfallenden Aufgaben im Haushalt.",
-    "exampleEn": "In a flatshare, the roommates share the household chores.",
+    "exampleDe": "Wir helfen uns zu Hause oft im Haushalt.",
+    "exampleEn": "At home, we often help each other with the housework.",
     "anatomy": {
       "ipa": "[ˈhaʊ̯sˌhalt]",
       "caseGovernanceNote": "Der Nomen. Zusammensetzung mit Halt (der Halt): maskulin. Genitiv Singular: 'des Haushalts / Haushaltes', Plural: 'die Haushalte'.",
@@ -13046,8 +13046,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Maskulinum",
     "translation": "electricity · electric current · large river/stream",
     "highlightTarget": "Strom",
-    "exampleDe": "In den Nebenkosten der Warmmiete ist der Strom meistens nicht enthalten und muss extra bezahlt werden.",
-    "exampleEn": "Electricity is usually not included in the warm rent ancillary costs and must be paid separately.",
+    "exampleDe": "Der Strom für die Wohnung kostet 60 Euro im Monat.",
+    "exampleEn": "Electricity for the apartment costs 60 euros a month.",
     "anatomy": {
       "ipa": "[ʃtʁoːm]",
       "caseGovernanceNote": "Der Nomen. Einsilbige Maskulina: der Strom, der Blitz, der Draht. Genitiv Singular: 'des Stroms / Stromes', Plural: 'die Ströme'.",
@@ -13108,8 +13108,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Partizipiales Adjektiv",
     "translation": "exhausting · strenuous · demanding · tiring",
     "highlightTarget": "anstrengend",
-    "exampleDe": "Das Schleppen der vielen schweren Umzugskartons in den vierten Stock war extrem anstrengend.",
-    "exampleEn": "Hauling the many heavy moving boxes up to the fourth floor was extremely exhausting.",
+    "exampleDe": "Der Umzug gestern in den vierten Stock war anstrengend.",
+    "exampleEn": "The move yesterday to the fourth floor was exhausting.",
     "anatomy": {
       "ipa": "[ˈanˌʃtʁɛŋənt]",
       "caseGovernanceNote": "Adjektiv mit regelmäßigen Endungen nach bestimmtem, unbestimmtem und ohne Artikel.",
@@ -13169,8 +13169,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Femininum",
     "translation": "heating · radiator · central heating system",
     "highlightTarget": "Heizung",
-    "exampleDe": "Im Winter sollte man beim Stoßlüften der Wohnung immer zuerst die Heizung abdrehen.",
-    "exampleEn": "In winter, you should always turn off the radiator first when opening windows for ventilation (Stoßlüften).",
+    "exampleDe": "Im Winter machen wir abends immer die Heizung an.",
+    "exampleEn": "In winter, we always turn on the heating in the evening.",
     "anatomy": {
       "ipa": "[ˈhaɪ̯tsʊŋ]",
       "caseGovernanceNote": "Die Nomen. Endung -ung: immer zu 100 % feminin (die Heizung, die Wohnung). Genitiv Singular: 'der Heizung', Plural: 'die Heizungen'.",
@@ -13230,9 +13230,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "verb",
     "grammarLabel": "Verb · regelmäßig",
     "translation": "to peel · to skin (fruit · vegetables)",
-    "highlightTarget": "schäle",
+    "highlightTarget": "schälen",
     "exampleDe": "Vor dem Kochen muss man die Zwiebeln schälen.",
-    "exampleEn": "Before cooking, one has to peel the onions.",
+    "exampleEn": "Before cooking, you have to peel the onions.",
     "anatomy": {
       "ipa": "[ˈʃɛːlən]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat geschält). · Rektion: etwas (Akk) schälen",
@@ -13314,7 +13314,7 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "translation": "piece · slice · item",
     "highlightTarget": "Stück",
     "exampleDe": "Möchtest du noch ein Stück Kuchen zum Kaffee?",
-    "exampleEn": "Would you like another piece of cake with coffee?",
+    "exampleEn": "Would you like another piece of cake with your coffee?",
     "anatomy": {
       "ipa": "[ʃtʏk]",
       "caseGovernanceNote": "Das Nomen. Einsilbige Neutra: das Stück, das Brot, das Fleisch. Genitiv Singular: 'des Stücks / Stückes', Plural: 'die Stücke'.",
@@ -13373,9 +13373,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "phrase",
     "grammarLabel": "Feste Wendung · Existenz",
     "translation": "there is · there are (+ Accusative)",
-    "highlightTarget": "gibt",
-    "exampleDe": "Was gibt es heute zum Mittagessen?",
-    "exampleEn": "What is there for lunch today?",
+    "highlightTarget": "Es gibt",
+    "exampleDe": "Es gibt heute zum Mittagessen eine leckere Suppe.",
+    "exampleEn": "There is a delicious soup for lunch today.",
     "anatomy": {
       "ipa": "[ɛs ɡiːpt]",
       "caseGovernanceNote": "Feste Wendung / Redemittel für Alltag und B1-Prüfung. Struktur: 'Es gibt + Akkusativ-Objekt'.",
@@ -13403,22 +13403,22 @@ export const RAW_CARDS_DATA: VocabCard[] = [
       "casePattern": "Feste Wendung im Kontext",
       "registerLabel": "Alltag & Gespräch",
       "formalVariant": {
-        "textDe": "In formellem Kontext: es gibt (+ Akkusativ)",
-        "textEn": "In formal context: there is · there are (+ Accusative)",
-        "contextNote": "B1 Prüfung & Gespräch"
+        "textDe": "Gibt es heute noch einen freien Tisch für zwei Personen?",
+        "textEn": "Is there still a free table for two people today?",
+        "contextNote": "Im Restaurant"
       },
       "informalVariant": {
-        "textDe": "Im Alltag: es gibt (+ Akkusativ)",
-        "textEn": "In daily life: there is · there are (+ Accusative)",
-        "contextNote": "Umgangssprachlich"
+        "textDe": "Was gibt es heute bei euch zu essen?",
+        "textEn": "What is there to eat at your place today?",
+        "contextNote": "Zu Hause / mit Freunden"
       },
       "miniDialog": {
         "speakerA": "Person A",
-        "promptDe": "Entschuldigung, gibt es hier einen Tisch für zwei Personen?",
-        "promptEn": "What do you say about there is · there are (+ Accusative)?",
+        "promptDe": "Entschuldigung, gibt es hier noch einen Tisch frei?",
+        "promptEn": "Excuse me, is there still a free table here?",
         "speakerB": "Person B",
-        "replyDe": "Ja, natürlich, folgen Sie mir bitte!",
-        "replyEn": "That is right: there is · there are (+ Accusative)!"
+        "replyDe": "Ja, natürlich! Kommen Sie bitte mit.",
+        "replyEn": "Yes, of course! Please come with me."
       }
     }
   },
@@ -13430,9 +13430,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "verb",
     "grammarLabel": "Verb · Positionsverb (Akkusativ)",
     "translation": "to place upright · to put · to set (+ Akkusativ)",
-    "highlightTarget": "stell",
-    "exampleDe": "Bitte stell die Gläser vorsichtig in den Schrank.",
-    "exampleEn": "Please put the glasses carefully into the cupboard.",
+    "highlightTarget": "stellen",
+    "exampleDe": "Bitte stellen Sie die Gläser auf den Tisch.",
+    "exampleEn": "Please put the glasses on the table.",
     "anatomy": {
       "ipa": "[ˈʃtɛlən]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat gestellt). · Rektion: auf / in + Akk",
@@ -13513,9 +13513,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "verb",
     "grammarLabel": "Verb · unregelmäßig",
     "translation": "to cut · to slice",
-    "highlightTarget": "Schneiden",
-    "exampleDe": "Schneiden Sie die Tomaten in kleine Würfel.",
-    "exampleEn": "Cut the tomatoes into small cubes.",
+    "highlightTarget": "schneiden",
+    "exampleDe": "Bitte schneiden Sie die Tomaten in kleine Stücke.",
+    "exampleEn": "Please cut the tomatoes into small pieces.",
     "anatomy": {
       "ipa": "[ˈʃnaɪ̯dn̩]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat geschnitten). · Rektion: in + Akk",
@@ -13596,8 +13596,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Maskulin",
     "translation": "participant · attendee",
     "highlightTarget": "Teilnehmer",
-    "exampleDe": "Alle Teilnehmer des Kochkurses bekamen eine Schürze.",
-    "exampleEn": "All participants of the cooking class received an apron.",
+    "exampleDe": "Im Kochkurs bekommen alle Teilnehmer ein kleines Rezeptbuch.",
+    "exampleEn": "In the cooking class, all participants get a small recipe book.",
     "anatomy": {
       "ipa": "[ˈtaɪ̯lˌneːmɐ]",
       "caseGovernanceNote": "Der Nomen. Personenbezeichnungen auf -er sind immer maskulin (der Teilnehmer, der Lehrer). Genitiv Singular: 'des Teilnehmers', Plural: 'die Teilnehmer'.",
@@ -13656,9 +13656,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "verb",
     "grammarLabel": "Verb · untrennbar",
     "translation": "to greet · to welcome",
-    "highlightTarget": "begrüße",
-    "exampleDe": "Darf ich Sie ganz herzlich in unserem Restaurant begrüßen?",
-    "exampleEn": "May I warmly welcome you to our restaurant?",
+    "highlightTarget": "begrüßen",
+    "exampleDe": "Ich möchte Sie herzlich in unserem Restaurant begrüßen.",
+    "exampleEn": "I would like to warmly welcome you to our restaurant.",
     "anatomy": {
       "ipa": "[bəˈɡʁyːsn̩]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat begrüßt). · Rektion: jemanden (Akk) begrüßen",
@@ -13740,7 +13740,7 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "translation": "dish · meal · course (culinary) · court of law",
     "highlightTarget": "Gerichte",
     "exampleDe": "Auf der Speisekarte gibt es viele vegetarische Gerichte.",
-    "exampleEn": "On the menu, there are many vegetarian dishes.",
+    "exampleEn": "On the menu there are many vegetarian dishes.",
     "anatomy": {
       "ipa": "[ɡəˈʁɪçt]",
       "caseGovernanceNote": "Das Nomen. Nomen mit dem Kollektiv-Präfix Ge- sind überwiegend Neutrum (das Gericht, das Gespräch, das Gebäude). Genitiv Singular: 'des Gerichts', Plural: 'die Gerichte'.",
@@ -13801,8 +13801,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Neutrum",
     "translation": "knife",
     "highlightTarget": "Messer",
-    "exampleDe": "Vorsicht, dieses Messer ist extrem scharf geschliffen!",
-    "exampleEn": "Careful, this knife is sharpened extremely sharply!",
+    "exampleDe": "Vorsicht, dieses neue Messer ist sehr scharf!",
+    "exampleEn": "Be careful, this new knife is very sharp!",
     "anatomy": {
       "ipa": "[ˈmɛsɐ]",
       "caseGovernanceNote": "Das Nomen. Geräte und Schneidwerkzeuge: das Messer (Achtung Neutrum, nicht maskulin!). Genitiv Singular: 'des Messers', Plural: 'die Messer'.",
@@ -13861,9 +13861,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "verb",
     "grammarLabel": "Verb · reflexiv",
     "translation": "to hurry · to rush",
-    "highlightTarget": "dich",
-    "exampleDe": "Beeil dich bitte, der Tisch im Restaurant ist nur bis 20 Uhr reserviert!",
-    "exampleEn": "Please hurry up, the table at the restaurant is only reserved until 8 PM!",
+    "highlightTarget": "beeilen",
+    "exampleDe": "Wir müssen uns beeilen, sonst ist der Tisch weg.",
+    "exampleEn": "We have to hurry, otherwise the table will be gone.",
     "anatomy": {
       "ipa": "[bəˈʔaɪ̯lən]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat sich beeilt). · Rektion: mit + Dat",
@@ -13944,8 +13944,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Adjektiv",
     "translation": "ready · finished · done · exhausted (informal)",
     "highlightTarget": "fertig",
-    "exampleDe": "Das Essen ist in fünf Minuten fertig, ihr könnt schon den Tisch decken.",
-    "exampleEn": "Dinner is ready in five minutes, you can already set the table.",
+    "exampleDe": "Das Essen ist in fünf Minuten endlich fertig.",
+    "exampleEn": "Dinner is finally ready in five minutes.",
     "anatomy": {
       "ipa": "[ˈfɛʁtɪç]",
       "caseGovernanceNote": "Adjektiv mit regelmäßigen Endungen nach bestimmtem, unbestimmtem und ohne Artikel.",
@@ -14086,8 +14086,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Verb · untrennbar",
     "translation": "to suppose · to assume · to suspect",
     "highlightTarget": "vermute",
-    "exampleDe": "Was vermuten Sie, aus welchen Zutaten dieses Gericht besteht?",
-    "exampleEn": "What do you assume, of which ingredients does this dish consist?",
+    "exampleDe": "Ich vermute, dass in der Suppe Karotten sind.",
+    "exampleEn": "I suppose that there are carrots in the soup.",
     "anatomy": {
       "ipa": "[fɛɐ̯ˈmuːtn̩]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat vermutet). · Rektion: dass-Satz",
@@ -14167,8 +14167,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Feminin",
     "translation": "assumption · supposition · conjecture",
     "highlightTarget": "Vermutung",
-    "exampleDe": "Das war nur eine reine Vermutung von mir, ich weiß es nicht sicher.",
-    "exampleEn": "That was just a pure assumption of mine, I do not know it for sure.",
+    "exampleDe": "Das ist nur eine Vermutung, ich weiß es nicht.",
+    "exampleEn": "That is just a guess, I don't know.",
     "anatomy": {
       "ipa": "[fɛɐ̯ˈmuːtʊŋ]",
       "caseGovernanceNote": "Die Nomen. Alle Nomen auf -ung sind zu 100% feminin (die Vermutung, die Rechnung, die Bedienung). Genitiv Singular: 'der Vermutung', Plural: 'die Vermutungen'.",
@@ -14226,8 +14226,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Substantiviertes Adjektiv",
     "translation": "the special thing · the unique aspect",
     "highlightTarget": "Besondere",
-    "exampleDe": "Das Besondere an einem Dunkelrestaurant ist, dass man blind isst.",
-    "exampleEn": "The special thing about a dark restaurant is that one eats blindly.",
+    "exampleDe": "Das Besondere an dem Café ist der schöne Garten.",
+    "exampleEn": "The special thing about the café is the lovely garden.",
     "anatomy": {
       "ipa": "[das bəˈzɔndəʁə]",
       "caseGovernanceNote": "Das Nomen. Substantivierte neutrale Adjektive nach 'etwas/nichts/das' werden großgeschrieben (das Besondere, etwas Gutes). Genitiv Singular: 'des Besonderen', Plural: '—'.",
@@ -14283,9 +14283,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "verb",
     "grammarLabel": "Verb · regelmäßig",
     "translation": "to smoke (cigarettes · etc.)",
-    "highlightTarget": "Rauchen",
-    "exampleDe": "Rauchen ist im gesamten Innenbereich streng verboten.",
-    "exampleEn": "Smoking is strictly forbidden throughout the entire indoor area.",
+    "highlightTarget": "rauchen",
+    "exampleDe": "Hier im Restaurant darf man leider nicht rauchen.",
+    "exampleEn": "Unfortunately, you are not allowed to smoke here in the restaurant.",
     "anatomy": {
       "ipa": "[ˈʁaʊ̯xn̩]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat geraucht). · Rektion: Zigaretten rauchen",
@@ -14367,8 +14367,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Neutrum",
     "translation": "light",
     "highlightTarget": "Licht",
-    "exampleDe": "Im Speisesaal machten sie das Licht aus und zündeten Kerzen an.",
-    "exampleEn": "In the dining hall, they turned off the light and lit candles.",
+    "exampleDe": "In der Küche müssen wir das Licht anmachen.",
+    "exampleEn": "In the kitchen, we have to turn on the light.",
     "anatomy": {
       "ipa": "[lɪçt]",
       "caseGovernanceNote": "Das Nomen. Naturphänomene & physikalische Begriffe sind oft Neutrum: das Licht, das Wasser, das Feuer. Genitiv Singular: 'des Lichts / Lichtes', Plural: 'die Lichter'.",
@@ -14429,8 +14429,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Gradadverb · Adjektiv",
     "translation": "completely · entirely · totally",
     "highlightTarget": "völlig",
-    "exampleDe": "Im Dunkelrestaurant saßen wir in völliger Dunkelheit.",
-    "exampleEn": "In the dark restaurant, we sat in complete darkness.",
+    "exampleDe": "Im Zimmer ist es ohne Licht völlig dunkel.",
+    "exampleEn": "In the room, it is completely dark without light.",
     "anatomy": {
       "ipa": "[ˈfœlɪç]",
       "caseGovernanceNote": "Adjektiv mit regelmäßigen Endungen nach bestimmtem, unbestimmtem und ohne Artikel.",
@@ -14489,8 +14489,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Feminin",
     "translation": "experience (accumulated knowledge/skill over time)",
     "highlightTarget": "Erfahrung",
-    "exampleDe": "Der Küchenchef hat über zwanzig Jahre Erfahrung in der Gastronomie.",
-    "exampleEn": "The head chef has over twenty years of experience in gastronomy.",
+    "exampleDe": "Unser Koch hat viel Erfahrung im Restaurant.",
+    "exampleEn": "Our cook has a lot of experience in the restaurant.",
     "anatomy": {
       "ipa": "[ɛɐ̯ˈfaːʁʊŋ]",
       "caseGovernanceNote": "Die Nomen. Endung auf -ung ist ausnahmslos feminin: die Erfahrung. Genitiv Singular: 'der Erfahrung', Plural: 'die Erfahrungen'.",
@@ -14550,8 +14550,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Neutrum",
     "translation": "experience · event · adventure (an impactful occurrence)",
     "highlightTarget": "Erlebnis",
-    "exampleDe": "Das Essen im Dunkelrestaurant war ein spannendes Erlebnis für alle Sinne.",
-    "exampleEn": "Dining in the dark restaurant was an exciting experience for all senses.",
+    "exampleDe": "Das Essen im neuen Restaurant war ein tolles Erlebnis.",
+    "exampleEn": "Dinner at the new restaurant was a great experience.",
     "anatomy": {
       "ipa": "[ɛɐ̯ˈleːpnɪs]",
       "caseGovernanceNote": "Das Nomen. Nomen auf -nis sind meistens Neutrum (das Erlebnis, das Ergebnis, das Geheimnis). Genitiv mit Doppel-s: des Erlebnisses. Genitiv Singular: 'des Erlebnisses', Plural: 'die Erlebnisse'.",
@@ -14610,8 +14610,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Maskulin",
     "translation": "smell · scent · odor",
     "highlightTarget": "Geruch",
-    "exampleDe": "Der herrliche Geruch von frischem Brot zog durch die ganze Bäckerei.",
-    "exampleEn": "The wonderful smell of fresh bread drifted through the entire bakery.",
+    "exampleDe": "Ich mag den guten Geruch von frischem Brot.",
+    "exampleEn": "I like the good smell of fresh bread.",
     "anatomy": {
       "ipa": "[ɡəˈʁʊx]",
       "caseGovernanceNote": "Der Nomen. Einsilbiger Stamm vom Verb 'riechen': der Geruch (Maskulin). Genitiv Singular: 'des Geruchs', Plural: 'die Gerüche'.",
@@ -14671,8 +14671,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Neutrum",
     "translation": "noise · sound",
     "highlightTarget": "Geräusch",
-    "exampleDe": "Im Dunkeln hört man jedes noch so leise Geräusch viel intensiver.",
-    "exampleEn": "In the dark, one hears every quiet noise much more intensely.",
+    "exampleDe": "In der Küche hört man ein leises Geräusch.",
+    "exampleEn": "In the kitchen, you can hear a quiet noise.",
     "anatomy": {
       "ipa": "[ɡəˈʁɔɪ̯ʃ]",
       "caseGovernanceNote": "Das Nomen. Nomen mit Kollektiv-Ge- sind überwiegend Neutrum: das Geräusch, das Gespräch. Genitiv Singular: 'des Geräusches', Plural: 'die Geräusche'.",
@@ -14731,8 +14731,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Maskulin",
     "translation": "anteroom · foyer · entrance vestibule",
     "highlightTarget": "Vorraum",
-    "exampleDe": "Bevor man den dunklen Saal betritt, zieht man im Vorraum die Jacke aus.",
-    "exampleEn": "Before entering the dark hall, one takes off one's jacket in the anteroom.",
+    "exampleDe": "Im Vorraum ziehen wir zuerst unsere Jacken aus.",
+    "exampleEn": "In the entrance hall, we take off our jackets first.",
     "anatomy": {
       "ipa": "[ˈfoːɐ̯ˌʁaʊ̯m]",
       "caseGovernanceNote": "Der Nomen. Kompositum mit 'der Raum': das Grundwort 'Raum' bestimmt das maskuline Genus (der Vorraum). Genitiv Singular: 'des Vorraums', Plural: 'die Vorräume'.",
@@ -14791,9 +14791,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "adj",
     "grammarLabel": "Adjektiv",
     "translation": "different · various · diverse",
-    "highlightTarget": "verschieden",
-    "exampleDe": "Das Menü bietet drei verschiedene Desserts zur Auswahl an.",
-    "exampleEn": "The menu offers three different desserts to choose from.",
+    "highlightTarget": "verschiedene",
+    "exampleDe": "Auf der Karte stehen viele verschiedene Getränke.",
+    "exampleEn": "There are many different drinks on the menu.",
     "anatomy": {
       "ipa": "[fɛɐ̯ˈʃiːdn̩]",
       "caseGovernanceNote": "Adjektiv mit regelmäßigen Endungen nach bestimmtem, unbestimmtem und ohne Artikel.",
@@ -14852,9 +14852,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "verb",
     "grammarLabel": "Verb · unregelmäßig · gemischt",
     "translation": "to recognize · to identify · to realize",
-    "highlightTarget": "erkenne",
-    "exampleDe": "Man muss versuchen, das Gemüse am Geschmack zu erkennen.",
-    "exampleEn": "One has to try to identify the vegetable by taste.",
+    "highlightTarget": "erkennen",
+    "exampleDe": "Kannst du das Gemüse am Geschmack erkennen?",
+    "exampleEn": "Can you recognize the vegetables by their taste?",
     "anatomy": {
       "ipa": "[ɛɐ̯ˈkɛnən]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat erkannt). · Rektion: an + Dat erkennen",
@@ -14995,8 +14995,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Maskulin",
     "translation": "spoon",
     "highlightTarget": "Löffel",
-    "exampleDe": "Für die heiße Suppe brachte die Kellnerin einen großen Löffel.",
-    "exampleEn": "For the hot soup, the waitress brought a large spoon.",
+    "exampleDe": "Für die Suppe brauche ich noch einen großen Löffel.",
+    "exampleEn": "For the soup, I still need a big spoon.",
     "anatomy": {
       "ipa": "[ˈlœfl̩]",
       "caseGovernanceNote": "Der Nomen. Gerätebezeichnungen auf -el sind häufig maskulin (der Löffel, der Hebel). Genitiv Singular: 'des Löffels', Plural: 'die Löffel'.",
@@ -15055,8 +15055,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Feminin",
     "translation": "fork",
     "highlightTarget": "Gabel",
-    "exampleDe": "In Deutschland isst man feste Speisen mit Messer und Gabel.",
-    "exampleEn": "In Germany, one eats solid food with knife and fork.",
+    "exampleDe": "Hier isst man das Fleisch mit Messer und Gabel.",
+    "exampleEn": "Here, you eat meat with a knife and fork.",
     "anatomy": {
       "ipa": "[ˈɡaːbl̩]",
       "caseGovernanceNote": "Die Nomen. Werkzeuge auf -el: die Gabel (feminin, Plural mit -n: die Gabeln). Genitiv Singular: 'der Gabel', Plural: 'die Gabeln'.",
@@ -15115,8 +15115,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Feminin",
     "translation": "napkin · serviette",
     "highlightTarget": "Serviette",
-    "exampleDe": "Könnten Sie mir bitte noch eine zusätzliche Serviette bringen?",
-    "exampleEn": "Could you please bring me an additional napkin?",
+    "exampleDe": "Kann ich bitte noch eine Serviette haben?",
+    "exampleEn": "Could I please have another napkin?",
     "anatomy": {
       "ipa": "[zɛʁˈvi̯ɛtə]",
       "caseGovernanceNote": "Die Nomen. Entlehnungen aus dem Französischen auf -ette sind immer feminin (die Serviette, die Zigarette). Genitiv Singular: 'der Serviette', Plural: 'die Servietten'.",
@@ -15175,8 +15175,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Maskulin",
     "translation": "plate",
     "highlightTarget": "Teller",
-    "exampleDe": "Der Kellner räumte die leeren Teller zügig vom Tisch ab.",
-    "exampleEn": "The waiter cleared the empty plates swiftly from the table.",
+    "exampleDe": "Der Kellner bringt die heißen Teller an den Tisch.",
+    "exampleEn": "The waiter brings the hot plates to the table.",
     "anatomy": {
       "ipa": "[ˈtɛlɐ]",
       "caseGovernanceNote": "Der Nomen. Geschirr & Gefäße auf -er sind meist maskulin: der Teller, der Becher, der Eimer. Genitiv Singular: 'des Tellers', Plural: 'die Teller'.",
@@ -15235,8 +15235,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Feminin",
     "translation": "bottle",
     "highlightTarget": "Flasche",
-    "exampleDe": "Wir bestellen zum Hauptgang eine Flasche stilles Mineralwasser.",
-    "exampleEn": "We order a bottle of still mineral water with the main course.",
+    "exampleDe": "Wir bestellen zum Essen eine Flasche Wasser.",
+    "exampleEn": "We are ordering a bottle of water with our meal.",
     "anatomy": {
       "ipa": "[ˈflaʃə]",
       "caseGovernanceNote": "Die Nomen. Zweisilbige Nomen auf -e sind zu über 90% feminin: die Flasche, die Tasse, die Suppe. Genitiv Singular: 'der Flasche', Plural: 'die Flaschen'.",
@@ -15295,8 +15295,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Maskulin",
     "translation": "oven · stove · furnace",
     "highlightTarget": "Ofen",
-    "exampleDe": "Der Auflauf muss noch etwa dreißig Minuten im heißen Ofen backen.",
-    "exampleEn": "The casserole still needs to bake for about thirty minutes in the hot oven.",
+    "exampleDe": "Die Pizza muss 15 Minuten im Ofen backen.",
+    "exampleEn": "The pizza has to bake in the oven for 15 minutes.",
     "anatomy": {
       "ipa": "[ˈoːfn̩]",
       "caseGovernanceNote": "Der Nomen. Geräte & Heizkörper: der Ofen (Maskulin). Plural mit Umlaut: die Öfen. Genitiv Singular: 'des Ofens', Plural: 'die Öfen'.",
@@ -15356,8 +15356,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Maskulin",
     "translation": "salesperson · seller · shop assistant",
     "highlightTarget": "Verkäufer",
-    "exampleDe": "Der Verkäufer im Modegeschäft hat mich sehr kompetent beraten.",
-    "exampleEn": "The salesperson in the fashion store advised me very competently.",
+    "exampleDe": "Der Verkäufer im Laden hat mir sehr gut geholfen.",
+    "exampleEn": "The salesperson in the shop helped me very well.",
     "anatomy": {
       "ipa": "[fɛɐ̯ˈkɔɪ̯fɐ]",
       "caseGovernanceNote": "Der Nomen. Personen- und Berufsbezeichnungen auf -er sind immer maskulin (der Verkäufer, der Bäcker). Genitiv Singular: 'des Verkäufers', Plural: 'die Verkäufer'.",
@@ -15417,8 +15417,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Maskulin",
     "translation": "profile · fact sheet · personal profile (also: wanted poster)",
     "highlightTarget": "Steckbrief",
-    "exampleDe": "In der ersten Unterrichtsstunde erstellten alle Teilnehmer einen kurzen Steckbrief.",
-    "exampleEn": "In the first lesson, all participants created a short profile.",
+    "exampleDe": "Im Deutschkurs haben wir heute einen kurzen Steckbrief geschrieben.",
+    "exampleEn": "In the German course today, we wrote a short profile.",
     "anatomy": {
       "ipa": "[ˈʃtɛkˌbʁiːf]",
       "caseGovernanceNote": "Der Nomen. Kompositum mit 'der Brief': das Grundwort Brief bestimmt das maskuline Genus (der Steckbrief). Genitiv Singular: 'des Steckbriefs', Plural: 'die Steckbriefe'.",
@@ -15476,8 +15476,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Maskulin",
     "translation": "plan · schedule · blueprint",
     "highlightTarget": "Pläne",
-    "exampleDe": "Hast du schon konkrete Pläne für deine berufliche Zukunft nach dem Abschluss?",
-    "exampleEn": "Do you already have concrete plans for your professional future after graduation?",
+    "exampleDe": "Hast du schon Pläne für das nächste Wochenende?",
+    "exampleEn": "Do you already have plans for next weekend?",
     "anatomy": {
       "ipa": "[plaːn]",
       "caseGovernanceNote": "Der Nomen. Einsilbige Maskulina bilden den Plural oft mit Umlaut + -e: der Plan → die Pläne, der Zug → die Züge. Genitiv Singular: 'des Plans / Planes', Plural: 'die Pläne'.",
@@ -15538,8 +15538,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Feminin",
     "translation": "future",
     "highlightTarget": "Zukunft",
-    "exampleDe": "Die Medizintechnik bietet hervorragende Chancen für die berufliche Zukunft.",
-    "exampleEn": "Medical engineering offers excellent chances for the professional future.",
+    "exampleDe": "Ich möchte in der Zukunft als Lehrer arbeiten.",
+    "exampleEn": "I would like to work as a teacher in the future.",
     "anatomy": {
       "ipa": "[ˈtsuːˌkʊnft]",
       "caseGovernanceNote": "Die Nomen. Alle Nomen auf -kunft sind ausnahmslos feminin: die Zukunft, die Ankunft, die Herkunft. Genitiv Singular: 'der Zukunft', Plural: '— (selten: die Zukünfte)'.",
@@ -15600,8 +15600,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Feminin",
     "translation": "memory · recollection · reminder",
     "highlightTarget": "Erinnerungen",
-    "exampleDe": "Ich habe viele schöne Erinnerungen an mein erstes Praktikum in Deutschland.",
-    "exampleEn": "I have many fond memories of my first internship in Germany.",
+    "exampleDe": "Ich habe viele schöne Erinnerungen an meine Schulzeit.",
+    "exampleEn": "I have many fond memories of my school days.",
     "anatomy": {
       "ipa": "[ɛɐ̯ˈʔɪnəʁʊŋ]",
       "caseGovernanceNote": "Die Nomen. Nomen auf -ung sind zu 100% feminin: die Erinnerung. Genitiv Singular: 'der Erinnerung', Plural: 'die Erinnerungen'.",
@@ -15661,8 +15661,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Maskulin",
     "translation": "entry · record · blog post / forum post",
     "highlightTarget": "Eintrag",
-    "exampleDe": "Tragen Sie den Termin bitte als festen Eintrag in Ihren digitalen Kalender ein.",
-    "exampleEn": "Please enter the appointment as a fixed entry in your digital calendar.",
+    "exampleDe": "Ich habe einen neuen Eintrag im Forum gelesen.",
+    "exampleEn": "I read a new post in the forum.",
     "anatomy": {
       "ipa": "[ˈaɪ̯nˌtʁaːk]",
       "caseGovernanceNote": "Der Nomen. Stamm vom Verb 'eintragen': Maskulin mit Umlaut-Plural: der Eintrag → die Einträge. Genitiv Singular: 'des Eintrags / Eintrages', Plural: 'die Einträge'.",
@@ -15722,8 +15722,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Pluralwort (Pluraletantum)",
     "translation": "summer vacation · summer holidays",
     "highlightTarget": "Sommerferien",
-    "exampleDe": "In den Sommerferien machen viele Studierende ein bezahltes Praktikum.",
-    "exampleEn": "During the summer holidays, many students do a paid internship.",
+    "exampleDe": "In den Sommerferien fahren wir oft ans Meer.",
+    "exampleEn": "During the summer holidays, we often go to the sea.",
     "anatomy": {
       "ipa": "[ˈzɔmɐˌfeːʁiən]",
       "caseGovernanceNote": "Die Nomen. 'Ferien' existiert im Deutschen ausschließlich im Plural (die Ferien, die Sommerferien). Genitiv Singular: 'der Sommerferien', Plural: 'die Sommerferien (nur Plural)'.",
@@ -15782,8 +15782,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Maskulin",
     "translation": "great fun · huge fun · blast",
     "highlightTarget": "Riesenspaß",
-    "exampleDe": "Die Teamarbeit am Projekt hat uns allen einen Riesenspaß gemacht.",
-    "exampleEn": "The teamwork on the project was a blast for all of us.",
+    "exampleDe": "Das Spiel im Park hat uns einen Riesenspaß gemacht.",
+    "exampleEn": "The game in the park was great fun for us.",
     "anatomy": {
       "ipa": "[ˈʁiːzn̩ˌʃpaːs]",
       "caseGovernanceNote": "Der Nomen. Präfix 'Riesen-' verstärkt Nomen: der Riesenunterschied, der Riesenerfolg, der Riesenspaß. Genitiv Singular: 'des Riesenspaßes', Plural: '—'.",
@@ -15842,8 +15842,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Adjektiv",
     "translation": "terrible · awful · horrible · terribly (intensifier)",
     "highlightTarget": "schrecklich",
-    "exampleDe": "Der erste Tag im neuen Job war schrecklich anstrengend, aber lehrreich.",
-    "exampleEn": "The first day at the new job was terribly exhausting, but instructive.",
+    "exampleDe": "Das Wetter gestern war wirklich schrecklich kalt.",
+    "exampleEn": "The weather yesterday was really terribly cold.",
     "anatomy": {
       "ipa": "[ˈʃʁɛklɪç]",
       "caseGovernanceNote": "Adjektiv mit regelmäßigen Endungen nach bestimmtem, unbestimmtem und ohne Artikel.",
@@ -15933,22 +15933,22 @@ export const RAW_CARDS_DATA: VocabCard[] = [
       "casePattern": "Feste Wendung im Kontext",
       "registerLabel": "Alltag & Gespräch",
       "formalVariant": {
-        "textDe": "In formellem Kontext: ein paar Wochen",
-        "textEn": "In formal context: a few weeks",
-        "contextNote": "B1 Prüfung & Gespräch"
+        "textDe": "Ich arbeite seit einigen Wochen in dieser Firma.",
+        "textEn": "I have been working at this company for several weeks.",
+        "contextNote": "Im Büro / formell"
       },
       "informalVariant": {
-        "textDe": "Im Alltag: ein paar Wochen",
-        "textEn": "In daily life: a few weeks",
-        "contextNote": "Umgangssprachlich"
+        "textDe": "Ich bin seit ein paar Wochen hier.",
+        "textEn": "I have been here for a few weeks.",
+        "contextNote": "Im Alltag"
       },
       "miniDialog": {
-        "speakerA": "Person A",
-        "promptDe": "Wie lange arbeitest du schon in Magdeburg?",
-        "promptEn": "What do you say about a few weeks?",
-        "speakerB": "Person B",
-        "replyDe": "Erst seit ein paar Wochen, aber es gefällt mir schon sehr gut.",
-        "replyEn": "That is right: a few weeks!"
+        "speakerA": "Kollegin",
+        "promptDe": "Wie lange wohnst du schon in Berlin?",
+        "promptEn": "How long have you been living in Berlin?",
+        "speakerB": "Ich",
+        "replyDe": "Erst seit ein paar Wochen, aber ich mag die Stadt sehr.",
+        "replyEn": "Only for a few weeks, but I really like the city."
       }
     }
   },
@@ -15961,8 +15961,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Verb · trennbar · unregelmäßig",
     "translation": "to sleep in · to sleep late · to have a good sleep",
     "highlightTarget": "ausschlafen",
-    "exampleDe": "Endlich Wochenende – morgen kann ich endlich mal ausschlafen!",
-    "exampleEn": "Finally weekend – tomorrow I can finally sleep in!",
+    "exampleDe": "Am Sonntag möchte ich endlich mal lange ausschlafen.",
+    "exampleEn": "On Sunday I would finally like to sleep in for a long time.",
     "anatomy": {
       "ipa": "[ˈaʊ̯sˌʃlaːfn̩]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat ausgeschlafen). · Rektion: bis + Uhrzeit ausschlafen",
@@ -16043,9 +16043,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "verb",
     "grammarLabel": "Verb · reflexiv mit Präposition",
     "translation": "to remember · to recall (+ an + Accusative)",
-    "highlightTarget": "sich",
-    "exampleDe": "Können Sie sich noch an das genaue Datum des Vorfalls erinnern?",
-    "exampleEn": "Can you still remember the exact date of the incident?",
+    "highlightTarget": "erinnern",
+    "exampleDe": "Ich kann mich gut an den Urlaub erinnern.",
+    "exampleEn": "I can remember the vacation well.",
     "anatomy": {
       "ipa": "[zɪç ɛɐ̯ˈʔɪnɐn]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat sich erinnert). · Rektion: an + Akk",
@@ -16125,9 +16125,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "verb",
     "grammarLabel": "Verb · unregelmäßig mit Vokalwechsel",
     "translation": "to wear (clothes) · to carry (heavy load) · to bear",
-    "highlightTarget": "trage",
-    "exampleDe": "Auf der Baustelle muss jeder Arbeiter einen Helm tragen.",
-    "exampleEn": "On the construction site, every worker must wear a helmet.",
+    "highlightTarget": "tragen",
+    "exampleDe": "Bei der Arbeit muss ich einen Helm tragen.",
+    "exampleEn": "At work I have to wear a helmet.",
     "anatomy": {
       "ipa": "[ˈtʁaːɡn̩]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat getragen). · Rektion: etwas (Akk) tragen",
@@ -16209,8 +16209,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Maskulin",
     "translation": "contribution · post/article · fee/dues",
     "highlightTarget": "Beitrag",
-    "exampleDe": "Jeder Mitarbeiter leistet einen wichtigen Beitrag zum Teamerfolg.",
-    "exampleEn": "Every employee makes an important contribution to team success.",
+    "exampleDe": "Ich habe gestern einen guten Beitrag im Internet gelesen.",
+    "exampleEn": "Yesterday I read a good post on the internet.",
     "anatomy": {
       "ipa": "[ˈbaɪ̯ˌtʁaːk]",
       "caseGovernanceNote": "Der Nomen. Stamm vom Verb 'beitragen': Maskulinum mit Umlaut-Plural: der Beitrag → die Beiträge. Genitiv Singular: 'des Beitrags / Beitrages', Plural: 'die Beiträge'.",
@@ -16271,8 +16271,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Verb · Positionsverb (horizontal)",
     "translation": "to lay down · to put horizontally (+ Akkusativ)",
     "highlightTarget": "lege",
-    "exampleDe": "Bitte legen Sie Ihren Personalausweis auf den Schalter.",
-    "exampleEn": "Please place your identity card on the counter.",
+    "exampleDe": "Ich lege mein Handy jetzt auf den Tisch.",
+    "exampleEn": "I am putting my phone on the table now.",
     "anatomy": {
       "ipa": "[ˈleːɡn̩]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat gelegt). · Rektion: auf / in + Akk",
@@ -16354,8 +16354,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Verb · Positionsverb (vertikal)",
     "translation": "to hang up something (+ Akkusativ)",
     "highlightTarget": "hänge",
-    "exampleDe": "Bitte hängen Sie Ihren Mantel an die Garderobe.",
-    "exampleEn": "Please hang your coat on the coat rack.",
+    "exampleDe": "Ich hänge meine Jacke an die Tür.",
+    "exampleEn": "I am hanging my jacket on the door.",
     "anatomy": {
       "ipa": "[ˈhɛŋən]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat gehängt). · Rektion: an / über + Akk",
@@ -16436,8 +16436,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Präposition · Zeitdauer",
     "translation": "since · for (action continuing into present)",
     "highlightTarget": "seit",
-    "exampleDe": "Ich arbeite seit sechs Monaten bei dieser Medizintechnik-Firma.",
-    "exampleEn": "I have been working at this medical technology company for six months.",
+    "exampleDe": "Ich wohne seit zwei Jahren in Berlin.",
+    "exampleEn": "I have been living in Berlin for two years.",
     "anatomy": {
       "ipa": "[zaɪ̯t]",
       "caseGovernanceNote": "Dativ-Präposition der Zeit. Verlangt festen Kasus in zeitlichen oder örtlichen Angaben.",
@@ -16479,9 +16479,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "verb",
     "grammarLabel": "Verb · unregelmäßig mit Vokalwechsel",
     "translation": "to recommend · to suggest",
-    "highlightTarget": "empfehle",
-    "exampleDe": "Was können Sie einem Berufseinsteiger in Deutschland empfehlen?",
-    "exampleEn": "What can you recommend to a career starter in Germany?",
+    "highlightTarget": "empfehlen",
+    "exampleDe": "Welches Café kannst du mir in der Stadt empfehlen?",
+    "exampleEn": "Which café can you recommend to me in the city?",
     "anatomy": {
       "ipa": "[ɛmˈpfeːlən]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat empfohlen). · Rektion: jemandem (Dat) etwas (Akk) empfehlen",
@@ -16562,8 +16562,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Adjektiv",
     "translation": "affordable · inexpensive · favorable · advantageous",
     "highlightTarget": "günstig",
-    "exampleDe": "Die Monatskarte für den öffentlichen Nahverkehr ist für Studierende sehr günstig.",
-    "exampleEn": "The monthly ticket for public transport is very affordable for students.",
+    "exampleDe": "Das Ticket für den Bus ist hier sehr günstig.",
+    "exampleEn": "The ticket for the bus is very affordable here.",
     "anatomy": {
       "ipa": "[ˈɡʏnstɪç]",
       "caseGovernanceNote": "Adjektiv mit regelmäßigen Endungen nach bestimmtem, unbestimmtem und ohne Artikel.",
@@ -16624,8 +16624,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Verb · trennbar · unregelmäßig",
     "translation": "to spend (money) · to distribute · issue",
     "highlightTarget": "ausgeben",
-    "exampleDe": "Man sollte nicht mehr Geld ausgeben, als man verdient.",
-    "exampleEn": "One should not spend more money than one earns.",
+    "exampleDe": "Ich möchte heute nicht so viel Geld ausgeben.",
+    "exampleEn": "I don't want to spend so much money today.",
     "anatomy": {
       "ipa": "[ˈaʊ̯sˌɡeːbn̩]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat ausgegeben). · Rektion: Geld für + Akk ausgeben",
@@ -16707,8 +16707,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Lokaladverb",
     "translation": "outside · on the exterior",
     "highlightTarget": "außen",
-    "exampleDe": "Das Firmenschild ist gut sichtbar außen am Gebäude angebracht.",
-    "exampleEn": "The company sign is visibly mounted on the outside of the building.",
+    "exampleDe": "Die Tür sieht von außen sehr alt aus.",
+    "exampleEn": "The door looks very old from the outside.",
     "anatomy": {
       "ipa": "[ˈaʊ̯sn̩]",
       "caseGovernanceNote": "Adjektiv mit regelmäßigen Endungen nach bestimmtem, unbestimmtem und ohne Artikel.",
@@ -16767,8 +16767,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Temporaladverb · Konnektor",
     "translation": "after that · afterwards · then",
     "highlightTarget": "danach",
-    "exampleDe": "Wir haben erst das Meeting beendet und danach die E-Mails beantwortet.",
-    "exampleEn": "We first finished the meeting and afterwards answered the emails.",
+    "exampleDe": "Zuerst frühstücke ich, und danach gehe ich zur Arbeit.",
+    "exampleEn": "First I eat breakfast, and after that I go to work.",
     "anatomy": {
       "ipa": "[daˈnaːx]",
       "caseGovernanceNote": "Konjunktionaladverb (Hauptsatz). Bestimmt die Satzstellung (Verb am Ende bei Nebensatz bzw. Inversion bei Adverbien).",
@@ -16792,14 +16792,14 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "connDetails": {
       "connectorClass": "Konjunktionaladverb (Inversion)",
       "verbPositionRule": "Position 1 + Verb + Subjekt (Inversion)",
-      "hauptsatzFirstDe": "Wir haben erst das Meeting beendet und danach die E-Mails beantwortet.",
-      "hauptsatzFirstEn": "We first finished the meeting and afterwards answered the emails.",
-      "nebensatzFirstDe": "Danach es so ist, handeln wir.",
-      "nebensatzFirstEn": "After that · afterwards · then, we take action.",
+      "hauptsatzFirstDe": "Ich mache meine Hausaufgaben und spiele danach Fußball.",
+      "hauptsatzFirstEn": "I do my homework and play soccer afterwards.",
+      "nebensatzFirstDe": "Ich trinke einen Kaffee. Danach fahre ich ins Büro.",
+      "nebensatzFirstEn": "I drink a coffee. After that I drive to the office.",
       "contrastPair": {
-        "partnerWord": "trotzdem / deshalb",
-        "partnerRule": "verändert die Satzstellung",
-        "partnerExample": "Es ist so; deshalb handeln wir."
+        "partnerWord": "deshalb / dann",
+        "partnerRule": "gleiche Satzstellung: Adverb + Verb + Subjekt",
+        "partnerExample": "Ich bin müde, deshalb gehe ich jetzt schlafen."
       }
     }
   },
@@ -16811,9 +16811,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "noun",
     "grammarLabel": "Nomen · Maskulin",
     "translation": "degree · graduation · academic qualification · completion",
-    "highlightTarget": "Hochschulabschluss",
-    "exampleDe": "Mit einem anerkannten deutschen Hochschulabschluss hat man beste Berufsaussichten.",
-    "exampleEn": "With a recognized German university degree, one has the best career prospects.",
+    "highlightTarget": "Abschluss",
+    "exampleDe": "Nach dem Abschluss möchte meine Schwester eine Reise machen.",
+    "exampleEn": "After graduation, my sister would like to take a trip.",
     "anatomy": {
       "ipa": "[ˈapˌʃlʊs]",
       "caseGovernanceNote": "Der Nomen. Stamm vom Verb 'abschließen': Maskulinum mit kurzem Stammvokal und Doppel-s: der Abschluss → die Abschlüsse. Genitiv Singular: 'des Abschlusses', Plural: 'die Abschlüsse'.",
@@ -16874,8 +16874,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Feminin",
     "translation": "English studies (linguistics · literature & cultural studies)",
     "highlightTarget": "Anglistik",
-    "exampleDe": "Sie hat an der Universität Leipzig Anglistik und Germanistik studiert.",
-    "exampleEn": "She studied English and German studies at Leipzig University.",
+    "exampleDe": "Meine Freundin studiert Anglistik an der Universität.",
+    "exampleEn": "My friend is studying English studies at the university.",
     "anatomy": {
       "ipa": "[aŋˈɡlɪstɪk]",
       "caseGovernanceNote": "Die Nomen. Wissenschaftsdisziplinen auf -ik sind immer feminin: die Anglistik, die Informatik, die Germanistik, die Physik. Genitiv Singular: 'der Anglistik', Plural: '— (kein Plural)'.",
@@ -16934,8 +16934,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Neutrum",
     "translation": "boarding school",
     "highlightTarget": "Internat",
-    "exampleDe": "Viele Jugendliche wohnen und lernen während der Schulzeit in einem Internat.",
-    "exampleEn": "Many young people live and study in a boarding school during term time.",
+    "exampleDe": "Mein Cousin wohnt und lernt in einem Internat.",
+    "exampleEn": "My cousin lives and studies at a boarding school.",
     "anatomy": {
       "ipa": "[ɪntɛɐ̯ˈnaːt]",
       "caseGovernanceNote": "Das Nomen. Institutionen und Gebäude auf -at sind meist Neutrum: das Internat, das Rektorat, das Dekanat. Genitiv Singular: 'des Internats', Plural: 'die Internate'.",
@@ -16992,9 +16992,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "noun",
     "grammarLabel": "Nomen · Neutrum",
     "translation": "subject (academic/school) · compartment · shelf",
-    "highlightTarget": "Fächer",
-    "exampleDe": "Mathematik und Physik waren schon in der Schule meine liebsten Fächer.",
-    "exampleEn": "Mathematics and physics were already my favorite subjects in school.",
+    "highlightTarget": "Fach",
+    "exampleDe": "Welches Fach hat dir in der Schule gefallen?",
+    "exampleEn": "Which subject did you like in school?",
     "anatomy": {
       "ipa": "[fax]",
       "caseGovernanceNote": "Das Nomen. Einsilbiges Neutrum mit Plural auf -er + Umlaut: das Fach → die Fächer (wie: das Buch → die Bücher). Genitiv Singular: 'des Fachs / Faches', Plural: 'die Fächer'.",
@@ -17054,8 +17054,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Feminin",
     "translation": "medical assistant (female) · doctor's receptionist (modern: MFA)",
     "highlightTarget": "Arzthelferin",
-    "exampleDe": "Die Arzthelferin vergibt die Termine und nimmt den Patienten Blut ab.",
-    "exampleEn": "The medical assistant assigns appointments and draws blood from patients.",
+    "exampleDe": "Die Arzthelferin gibt mir einen neuen Termin.",
+    "exampleEn": "The medical assistant gives me a new appointment.",
     "anatomy": {
       "ipa": "[ˈaːɐ̯tstˌhɛlfəʁɪn]",
       "caseGovernanceNote": "Die Nomen. Weibliche Berufsbezeichnungen auf -in sind immer feminin (die Helferin, die Ärztin, die Lehrerin). Genitiv Singular: 'der Arzthelferin', Plural: 'die Arzthelferinnen'.",
@@ -17115,8 +17115,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Feminin",
     "translation": "comprehensive school (combining Haupt- · Real- and Gymnasium)",
     "highlightTarget": "Gesamtschule",
-    "exampleDe": "An einer Gesamtschule können Schüler alle deutschen Schulabschlüsse erwerben.",
-    "exampleEn": "At a comprehensive school, pupils can obtain all German school qualifications.",
+    "exampleDe": "Meine Kinder gehen zusammen auf eine Gesamtschule.",
+    "exampleEn": "My children go to a comprehensive school together.",
     "anatomy": {
       "ipa": "[ɡəˈzamtˌʃuːlə]",
       "caseGovernanceNote": "Die Nomen. Kompositum mit 'die Schule': das Grundwort Schule bestimmt das feminine Genus (die Gesamtschule). Genitiv Singular: 'der Gesamtschule', Plural: 'die Gesamtschulen'.",
@@ -17175,9 +17175,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "phrase",
     "grammarLabel": "Nomen · Neutrum · Arbeitsleben",
     "translation": "company anniversary · work jubilee (e.g. 10 or 25 years with the firm)",
-    "highlightTarget": "Jubiläum in der Firma",
-    "exampleDe": "Er feiert heute sein 25-jähriges Jubiläum in der Firma.",
-    "exampleEn": "He is celebrating his 25th company anniversary today.",
+    "highlightTarget": "Firmenjubiläum",
+    "exampleDe": "Heute feiern wir im Büro unser großes Firmenjubiläum.",
+    "exampleEn": "Today we are celebrating our big company anniversary in the office.",
     "anatomy": {
       "ipa": "[ˈfɪʁmaŋˌjubiˌlɛːʊm]",
       "caseGovernanceNote": "Feste Wendung / Redemittel für Alltag und B1-Prüfung. Struktur: 'Jubiläum in der Firma feiern'.",
@@ -17205,22 +17205,22 @@ export const RAW_CARDS_DATA: VocabCard[] = [
       "casePattern": "Feste Wendung im Kontext",
       "registerLabel": "Alltag & Gespräch",
       "formalVariant": {
-        "textDe": "In formellem Kontext: Firmenjubiläum",
-        "textEn": "In formal context: company anniversary · work jubilee (e.g. 10 or 25 years with the firm)",
-        "contextNote": "B1 Prüfung & Gespräch"
+        "textDe": "Wir laden Sie herzlich zu unserem Firmenjubiläum ein.",
+        "textEn": "We cordially invite you to our company anniversary.",
+        "contextNote": "Einladung / formell"
       },
       "informalVariant": {
-        "textDe": "Im Alltag: Firmenjubiläum",
-        "textEn": "In daily life: company anniversary · work jubilee (e.g. 10 or 25 years with the firm)",
-        "contextNote": "Umgangssprachlich"
+        "textDe": "Heute feiern wir ein kleines Jubiläum in der Firma.",
+        "textEn": "Today we are celebrating a small anniversary at the company.",
+        "contextNote": "Im Gespräch mit Kollegen"
       },
       "miniDialog": {
-        "speakerA": "Person A",
-        "promptDe": "Warum gibt es heute Sekt und Kuchen in der Kaffeeküche?",
-        "promptEn": "What do you say about company anniversary · work jubilee (e.g. 10 or 25 years with the firm)?",
-        "speakerB": "Person B",
-        "replyDe": "Herr Meier hat heute sein 10-jähriges Jubiläum in der Firma!",
-        "replyEn": "That is right: company anniversary · work jubilee (e.g. 10 or 25 years with the firm)!"
+        "speakerA": "Kollege",
+        "promptDe": "Warum gibt es heute Kuchen in der Küche?",
+        "promptEn": "Why is there cake in the kitchen today?",
+        "speakerB": "Kollegin",
+        "replyDe": "Herr Meier feiert heute sein zehnjähriges Firmenjubiläum!",
+        "replyEn": "Mr. Meier is celebrating his 10th company anniversary today!"
       }
     }
   },
@@ -17232,9 +17232,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "noun",
     "grammarLabel": "Nomen · Feminin",
     "translation": "heading · title · headline",
-    "highlightTarget": "Überschriften",
-    "exampleDe": "Ordnen Sie den einzelnen Textabschnitten die passenden Überschriften zu.",
-    "exampleEn": "Assign the suitable headings to the individual text paragraphs.",
+    "highlightTarget": "Überschrift",
+    "exampleDe": "Lies zuerst die Überschrift über dem Text.",
+    "exampleEn": "First read the heading above the text.",
     "anatomy": {
       "ipa": "[ˈyːbɐˌʃʁɪft]",
       "caseGovernanceNote": "Die Nomen. Nomen mit dem Stamm 'Schrift' sind immer feminin: die Schrift, die Überschrift, die Zeitschrift. Genitiv Singular: 'der Überschrift', Plural: 'die Überschriften'.",
@@ -17294,8 +17294,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Maskulin",
     "translation": "railway employee · train staff",
     "highlightTarget": "Bahn-Mitarbeiter",
-    "exampleDe": "Der freundliche Bahn-Mitarbeiter am Schalter half uns beim Ticketkauf.",
-    "exampleEn": "The friendly railway employee at the counter helped us buy tickets.",
+    "exampleDe": "Der Bahn-Mitarbeiter am Bahnhof hat uns sehr geholfen.",
+    "exampleEn": "The railway employee at the station helped us a lot.",
     "anatomy": {
       "ipa": "[ˈbaːnˌmɪtʔaʁbaɪ̯tɐ]",
       "caseGovernanceNote": "Der Nomen. Personenbezeichnungen auf -er sind immer maskulin (der Mitarbeiter). Genitiv Singular: 'des Bahn-Mitarbeiters', Plural: 'die Bahn-Mitarbeiter'.",
@@ -17355,8 +17355,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Maskulin",
     "translation": "career change · change of profession",
     "highlightTarget": "Berufswechsel",
-    "exampleDe": "Ein Berufswechsel in die Medizintechnik erfordert oft neue Fachkenntnisse.",
-    "exampleEn": "A career change into medical engineering often requires new specialist knowledge.",
+    "exampleDe": "Ein Berufswechsel ist am Anfang nicht immer leicht.",
+    "exampleEn": "A career change is not always easy at the beginning.",
     "anatomy": {
       "ipa": "[bəˈʁuːfsˌvɛksl̩]",
       "caseGovernanceNote": "Der Nomen. Kompositum mit 'der Wechsel': Maskulinum (der Berufswechsel). Genitiv Singular: 'des Berufswechsels', Plural: 'die Berufswechsel'.",
@@ -17416,8 +17416,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Verb · trennbar",
     "translation": "to lay ready · to prepare · to set out (tools/documents)",
     "highlightTarget": "bereitlegen",
-    "exampleDe": "Vor Beginn der Arbeit sollte man alle Werkzeuge griffbereit bereitlegen.",
-    "exampleEn": "Before starting work, one should lay out all tools within reach.",
+    "exampleDe": "Ich möchte alle Sachen für morgen schon bereitlegen.",
+    "exampleEn": "I would like to lay out all the things for tomorrow already.",
     "anatomy": {
       "ipa": "[bəˈʁaɪ̯tˌleːɡn̩]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat bereitgelegt). · Rektion: etwas (Akk) bereitlegen",
@@ -17499,8 +17499,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Neutrum",
     "translation": "employment relationship · terms of employment",
     "highlightTarget": "Arbeitsverhältnis",
-    "exampleDe": "Das Arbeitsverhältnis beginnt am ersten Tag des kommenden Monats.",
-    "exampleEn": "The employment relationship begins on the first day of the coming month.",
+    "exampleDe": "Mein neues Arbeitsverhältnis beginnt am ersten Mai.",
+    "exampleEn": "My new employment relationship begins on May first.",
     "anatomy": {
       "ipa": "[ˈaʁbaɪ̯tsfɛɐ̯ˌhɛltnɪs]",
       "caseGovernanceNote": "Das Nomen. Nomen auf -nis sind überwiegend Neutrum: das Verhältnis, das Arbeitsverhältnis. Genitiv mit Doppel-s: des Arbeitsverhältnisses. Genitiv Singular: 'des Arbeitsverhältnisses', Plural: 'die Arbeitsverhältnisse'.",
@@ -17560,8 +17560,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Adjektiv · Berufsstatus",
     "translation": "self-employed · freelance · independent",
     "highlightTarget": "selbstständig",
-    "exampleDe": "Nach fünf Jahren als Angestellter hat er sich als Ingenieur selbstständig gemacht.",
-    "exampleEn": "After five years as an employee, he became self-employed as an engineer.",
+    "exampleDe": "Meine Tante arbeitet seit drei Jahren selbstständig.",
+    "exampleEn": "My aunt has been working self-employed for three years.",
     "anatomy": {
       "ipa": "[ˈzɛlpstˌʃtɛndɪç]",
       "caseGovernanceNote": "Adjektiv mit regelmäßigen Endungen nach bestimmtem, unbestimmtem und ohne Artikel.",
@@ -17620,8 +17620,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Feminin",
     "translation": "division of labor · sharing of tasks",
     "highlightTarget": "Arbeitsteilung",
-    "exampleDe": "Gute Arbeitsteilung im Ingenieurteam spart enorm viel Entwicklungszeit.",
-    "exampleEn": "Good division of labor in the engineering team saves an enormous amount of development time.",
+    "exampleDe": "Eine gute Arbeitsteilung hilft uns im Büro sehr.",
+    "exampleEn": "A good division of labor helps us a lot in the office.",
     "anatomy": {
       "ipa": "[ˈaʁbaɪ̯tsˌtaɪ̯lʊŋ]",
       "caseGovernanceNote": "Die Nomen. Endung -ung = IMMER feminin: die Teilung, die Arbeitsteilung. Genitiv Singular: 'der Arbeitsteilung', Plural: '—'.",
@@ -17679,9 +17679,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "noun",
     "grammarLabel": "Nomen · Maskulin",
     "translation": "contract · agreement",
-    "highlightTarget": "Arbeitsvertrag",
-    "exampleDe": "Lesen Sie den Arbeitsvertrag sorgfältig durch, bevor Sie ihn unterschreiben.",
-    "exampleEn": "Read the employment contract carefully before you sign it.",
+    "highlightTarget": "Vertrag",
+    "exampleDe": "Ich habe gestern meinen neuen Vertrag unterschrieben.",
+    "exampleEn": "I signed my new contract yesterday.",
     "anatomy": {
       "ipa": "[fɛɐ̯ˈtʁaːk]",
       "caseGovernanceNote": "Der Nomen. Stamm vom Verb 'vertragen': Maskulin mit Umlaut-Plural: der Vertrag → die Verträge. Genitiv Singular: 'des Vertrags / Vertrages', Plural: 'die Verträge'.",
@@ -17743,8 +17743,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Maskulin",
     "translation": "writer · author · novelist",
     "highlightTarget": "Schriftsteller",
-    "exampleDe": "Der berühmte Schriftsteller las aus seinem neuen Kriminalroman vor.",
-    "exampleEn": "The famous writer read from his new detective novel.",
+    "exampleDe": "Der bekannte Schriftsteller hat ein neues Buch geschrieben.",
+    "exampleEn": "The well-known writer has written a new book.",
     "anatomy": {
       "ipa": "[ˈʃʁɪftˌʃtɛlɐ]",
       "caseGovernanceNote": "Der Nomen. Personenbezeichnungen auf -er sind immer maskulin (der Schriftsteller, der Maler). Genitiv Singular: 'des Schriftstellers', Plural: 'die Schriftsteller'.",
@@ -17803,9 +17803,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "verb",
     "grammarLabel": "Verb · untrennbar",
     "translation": "to reward · to recompense",
-    "highlightTarget": "belohnt",
-    "exampleDe": "Gute Vorbereitung zahlt sich aus und wird am Ende immer belohnt.",
-    "exampleEn": "Good preparation pays off and is always rewarded in the end.",
+    "highlightTarget": "belohnen",
+    "exampleDe": "Die Eltern belohnen das Kind mit einem Eis.",
+    "exampleEn": "The parents reward the child with an ice cream.",
     "anatomy": {
       "ipa": "[bəˈloːnən]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat belohnt). · Rektion: jemanden mit + Dat belohnen",
@@ -17885,9 +17885,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "verb",
     "grammarLabel": "Verb · reflexiv · unregelmäßig",
     "translation": "to apply (for a job · position · grant)",
-    "highlightTarget": "beworben",
-    "exampleDe": "Auf wie viele Stellen hast du dich bisher beworben?",
-    "exampleEn": "For how many positions have you applied so far?",
+    "highlightTarget": "bewerben",
+    "exampleDe": "Ich möchte mich um die neue Stelle bewerben.",
+    "exampleEn": "I would like to apply for the new position.",
     "anatomy": {
       "ipa": "[bəˈvɛʁbn̩]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat sich beworben). · Rektion: um + Akk, bei + Dat",
@@ -17969,8 +17969,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Feminin · Tradition",
     "translation": "journeyman years · traditional craft travels (die Walz)",
     "highlightTarget": "Wanderschaft",
-    "exampleDe": "Nach der Lehre gehen viele Handwerker traditionell drei Jahre auf Wanderschaft.",
-    "exampleEn": "After their apprenticeship, many craftspeople traditionally go on journeyman travels for three years.",
+    "exampleDe": "Nach der Ausbildung geht mein Bruder auf Wanderschaft.",
+    "exampleEn": "After the apprenticeship, my brother goes on journeyman travels.",
     "anatomy": {
       "ipa": "[ˈvandɐˌʃaft]",
       "caseGovernanceNote": "Die Nomen. Alle Nomen auf -schaft sind zu 100% feminin: die Wanderschaft, die Landschaft, die Gesellschaft. Genitiv Singular: 'der Wanderschaft', Plural: '—'.",
@@ -18030,8 +18030,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Maskulin",
     "translation": "hometown · place of origin",
     "highlightTarget": "Heimatort",
-    "exampleDe": "Auf der Walz darf der Handwerker seinem Heimatort nicht näher als 50 Kilometer kommen.",
-    "exampleEn": "On the Walz, the craftsperson is not allowed to come closer than 50 kilometers to their hometown.",
+    "exampleDe": "Ich fahre am Wochenende in meinen Heimatort zurück.",
+    "exampleEn": "I am going back to my hometown on the weekend.",
     "anatomy": {
       "ipa": "[ˈhaɪ̯maːtˌʔɔʁt]",
       "caseGovernanceNote": "Der Nomen. Kompositum mit 'der Ort': Maskulin (der Heimatort, der Wohnort, der Geburtsort). Genitiv Singular: 'des Heimatortes', Plural: 'die Heimatorte'.",
@@ -18091,8 +18091,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Feminin",
     "translation": "apprenticeship · vocational training · lesson (moral)",
     "highlightTarget": "Lehre",
-    "exampleDe": "In Deutschland ist eine dreijährige duale Lehre der klassische Weg in ein Handwerk.",
-    "exampleEn": "In Germany, a three-year dual apprenticeship is the classic route into a craft.",
+    "exampleDe": "Mein Sohn macht jetzt eine Lehre als Bäcker.",
+    "exampleEn": "My son is doing an apprenticeship as a baker now.",
     "anatomy": {
       "ipa": "[ˈleːʁə]",
       "caseGovernanceNote": "Die Nomen. Zweisilbige Nomen auf -e sind überwiegend feminin: die Lehre, die Schule, die Reise. Genitiv Singular: 'der Lehre', Plural: 'die Lehren'.",
@@ -18152,9 +18152,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "phrase",
     "grammarLabel": "Prädikative Berufsbezeichnung",
     "translation": "to be a journeyman (fully qualified craftsperson who has passed the apprentice exam)",
-    "highlightTarget": "Gesellenprüfung",
-    "exampleDe": "Nach bestandener Gesellenprüfung ist man offiziell Geselle.",
-    "exampleEn": "After passing the journeyman examination, one is officially a journeyman.",
+    "highlightTarget": "Geselle sein",
+    "exampleDe": "Nach der Ausbildung möchte er bald Geselle sein.",
+    "exampleEn": "After the apprenticeship, he would like to be a journeyman soon.",
     "anatomy": {
       "ipa": "[ɡəˈzɛlə zaɪ̯n]",
       "caseGovernanceNote": "Feste Wendung / Redemittel für Alltag und B1-Prüfung. Struktur: 'Als Geselle arbeiten / Geselle sein'.",
@@ -18182,22 +18182,22 @@ export const RAW_CARDS_DATA: VocabCard[] = [
       "casePattern": "Feste Wendung im Kontext",
       "registerLabel": "Alltag & Gespräch",
       "formalVariant": {
-        "textDe": "In formellem Kontext: Geselle sein",
-        "textEn": "In formal context: to be a journeyman (fully qualified craftsperson who has passed the apprentice exam)",
-        "contextNote": "B1 Prüfung & Gespräch"
+        "textDe": "Nach der Prüfung darf er als Geselle arbeiten.",
+        "textEn": "After the exam, he is allowed to work as a journeyman.",
+        "contextNote": "Beruf & Handwerk"
       },
       "informalVariant": {
-        "textDe": "Im Alltag: Geselle sein",
-        "textEn": "In daily life: to be a journeyman (fully qualified craftsperson who has passed the apprentice exam)",
-        "contextNote": "Umgangssprachlich"
+        "textDe": "Endlich bin ich Geselle!",
+        "textEn": "Finally I am a journeyman!",
+        "contextNote": "Im Gespräch"
       },
       "miniDialog": {
-        "speakerA": "Person A",
-        "promptDe": "Hat Peter seine Ausbildung schon abgeschlossen?",
-        "promptEn": "What do you say about to be a journeyman (fully qualified craftsperson who has passed the apprentice exam)?",
-        "speakerB": "Person B",
-        "replyDe": "Ja, er hat die Prüfung bestanden und ist jetzt Tischlergeselle!",
-        "replyEn": "That is right: to be a journeyman (fully qualified craftsperson who has passed the apprentice exam)!"
+        "speakerA": "Nachbarin",
+        "promptDe": "Hat Peter seine Ausbildung schon fertig?",
+        "promptEn": "Has Peter already finished his apprenticeship?",
+        "speakerB": "Vater",
+        "replyDe": "Ja, er hat die Prüfung bestanden und ist jetzt Geselle!",
+        "replyEn": "Yes, he passed the exam and is now a journeyman!"
       }
     }
   },
@@ -18210,8 +18210,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Feminin · Grammatik",
     "translation": "negation · denial (nicht · kein)",
     "highlightTarget": "Verneinung",
-    "exampleDe": "Im Deutschen erfolgt die Verneinung von Nomen mit Nullartikel durch 'kein', sonst meist durch 'nicht'.",
-    "exampleEn": "In German, negation of nouns without article occurs via 'kein', otherwise mostly via 'nicht'.",
+    "exampleDe": "Im Deutschkurs lernen wir heute die Verneinung mit 'nicht'.",
+    "exampleEn": "In the German course today, we are learning negation with 'nicht'.",
     "anatomy": {
       "ipa": "[fɛɐ̯ˈnaɪ̯nʊŋ]",
       "caseGovernanceNote": "Die Nomen. Nomen auf -ung sind ausnahmslos feminin: die Verneinung, die Bestätigung. Genitiv Singular: 'der Verneinung', Plural: 'die Verneinungen'.",
@@ -18270,8 +18270,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Feminin · Phonetik",
     "translation": "pronunciation · accent",
     "highlightTarget": "Aussprache",
-    "exampleDe": "Mit regelmäßigem Nachsprechen von Audioaufnahmen verbessert man seine Aussprache enorm.",
-    "exampleEn": "With regular repeating of audio recordings, one improves one's pronunciation enormously.",
+    "exampleDe": "Deine deutsche Aussprache ist schon wirklich sehr gut.",
+    "exampleEn": "Your German pronunciation is already really very good.",
     "anatomy": {
       "ipa": "[ˈaʊ̯sˌʃpʁaːxə]",
       "caseGovernanceNote": "Die Nomen. Zweisilbige Nomen auf -e: die Aussprache, die Sprache. Genitiv Singular: 'der Aussprache', Plural: 'die Aussprachen'.",
@@ -18330,8 +18330,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Maskulin",
     "translation": "mistake · error · fault",
     "highlightTarget": "Fehler",
-    "exampleDe": "Fehler zu machen gehört beim Erlernen einer Fremdsprache ganz natürlich dazu.",
-    "exampleEn": "Making mistakes is a completely natural part of learning a foreign language.",
+    "exampleDe": "Ich habe in der Prüfung leider einen Fehler gemacht.",
+    "exampleEn": "Unfortunately, I made a mistake in the exam.",
     "anatomy": {
       "ipa": "[ˈfeːlɐ]",
       "caseGovernanceNote": "Der Nomen. Geräte und Abstraktbegriffe auf -er sind meist maskulin: der Fehler, der Rechner. Genitiv Singular: 'des Fehlers', Plural: 'die Fehler'.",
@@ -18392,8 +18392,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Feminin",
     "translation": "mainstream school · regular state school (non-specialized)",
     "highlightTarget": "Regelschule",
-    "exampleDe": "Gehörlose Kinder werden heute vermehrt auch an einer normalen Regelschule unterrichtet.",
-    "exampleEn": "Deaf children are increasingly being taught at normal mainstream schools today.",
+    "exampleDe": "Viele Kinder lernen heute zusammen an einer Regelschule.",
+    "exampleEn": "Many children learn together at a mainstream school today.",
     "anatomy": {
       "ipa": "[ˈʁeːɡl̩ˌʃuːlə]",
       "caseGovernanceNote": "Die Nomen. Kompositum mit 'die Schule': immer feminin (die Regelschule, die Grundschule). Genitiv Singular: 'der Regelschule', Plural: 'die Regelschulen'.",
@@ -18451,9 +18451,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "noun",
     "grammarLabel": "Nomen · Feminin",
     "translation": "solution · answer · resolution",
-    "highlightTarget": "Lösungen",
-    "exampleDe": "Vergleichen Sie Ihre Antworten bitte mit den Lösungen auf Seite 150.",
-    "exampleEn": "Please compare your answers with the solutions on page 150.",
+    "highlightTarget": "Lösung",
+    "exampleDe": "Wir suchen zusammen eine gute Lösung für das Problem.",
+    "exampleEn": "We are looking together for a good solution to the problem.",
     "anatomy": {
       "ipa": "[ˈløːzʊŋ]",
       "caseGovernanceNote": "Die Nomen. Endung -ung ist immer feminin: die Lösung. Genitiv Singular: 'der Lösung', Plural: 'die Lösungen'.",
@@ -18514,8 +18514,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Feminin",
     "translation": "driving test · driver's license exam",
     "highlightTarget": "Führerscheinprüfung",
-    "exampleDe": "Sie war vor der praktischen Führerscheinprüfung sehr aufgeregt, hat aber bestanden.",
-    "exampleEn": "She was very nervous before the practical driving test, but passed.",
+    "exampleDe": "Ich habe am Montag meine praktische Führerscheinprüfung.",
+    "exampleEn": "I have my practical driving test on Monday.",
     "anatomy": {
       "ipa": "[ˈfyːʁɐʃaɪ̯nˌpʁyːfʊŋ]",
       "caseGovernanceNote": "Die Nomen. Kompositum mit 'die Prüfung': feminin (die Führerscheinprüfung). Genitiv Singular: 'der Führerscheinprüfung', Plural: 'die Führerscheinprüfungen'.",
@@ -18575,9 +18575,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "verb",
     "grammarLabel": "Verb · trennbar · unregelmäßig",
     "translation": "to pronounce (words) · to express (opinions)",
-    "highlightTarget": "aus",
-    "exampleDe": "Man spricht das 'W' im Deutschen wie das englische 'V' aus.",
-    "exampleEn": "One pronounces the 'W' in German like the English 'V'.",
+    "highlightTarget": "aussprechen",
+    "exampleDe": "Wie kann man dieses schwere Wort richtig aussprechen?",
+    "exampleEn": "How can one pronounce this difficult word correctly?",
     "anatomy": {
       "ipa": "[ˈaʊ̯sˌʃpʁɛçn̩]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat ausgesprochen). · Rektion: etwas (Akk) aussprechen",
@@ -18659,8 +18659,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Feminin",
     "translation": "traffic rules · rules of the road",
     "highlightTarget": "Verkehrsregeln",
-    "exampleDe": "In der Fahrschule lernt man alle wichtigen deutschen Verkehrsregeln.",
-    "exampleEn": "In driving school, one learns all important German traffic rules.",
+    "exampleDe": "In der Fahrschule lernen wir alle wichtigen Verkehrsregeln.",
+    "exampleEn": "In driving school we learn all the important traffic rules.",
     "anatomy": {
       "ipa": "[fɛɐ̯ˈkeːɐ̯sˌʁeːɡl̩]",
       "caseGovernanceNote": "Die Nomen. Kompositum mit 'die Regel': feminin (die Verkehrsregel, die Grammatikregel). Genitiv Singular: 'der Verkehrsregel', Plural: 'die Verkehrsregeln'.",
@@ -18720,8 +18720,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Verb · untrennbar",
     "translation": "to teach · to instruct",
     "highlightTarget": "unterrichtet",
-    "exampleDe": "Frau Müller unterrichtet Deutsch als Fremdsprache mit großer Begeisterung.",
-    "exampleEn": "Ms. Müller teaches German as a foreign language with great enthusiasm.",
+    "exampleDe": "Frau Müller unterrichtet Deutsch an unserer Schule.",
+    "exampleEn": "Ms. Müller teaches German at our school.",
     "anatomy": {
       "ipa": "[ˌʊntɐˈʁɪçtn̩]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat unterrichtet). · Rektion: jemanden in + Dat unterrichten, ein Fach unterrichten",
@@ -18802,9 +18802,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "verb",
     "grammarLabel": "Verb · unregelmäßig",
     "translation": "to borrow · to lend",
-    "highlightTarget": "leihe",
-    "exampleDe": "Kannst du mir bitte bis morgen deinen Duden leihen?",
-    "exampleEn": "Can you please lend me your dictionary until tomorrow?",
+    "highlightTarget": "leihen",
+    "exampleDe": "Kannst du mir bitte deinen Stift leihen?",
+    "exampleEn": "Can you please lend me your pen?",
     "anatomy": {
       "ipa": "[ˈlaɪ̯ən]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat geliehen). · Rektion: jemandem (Dat) etwas leihen, sich (Dat) etwas leihen von (Dat)",
@@ -18885,9 +18885,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "verb",
     "grammarLabel": "Verb · regelmäßig",
     "translation": "to practice · to exercise · to drill",
-    "highlightTarget": "Üben",
-    "exampleDe": "Übung macht den Meister – regelmäßiges Üben ist der Schlüssel zum Erfolg.",
-    "exampleEn": "Practice makes perfect – regular practice is the key to success.",
+    "highlightTarget": "üben",
+    "exampleDe": "Wir müssen heute noch viel für den Test üben.",
+    "exampleEn": "We still have to practice a lot for the test today.",
     "anatomy": {
       "ipa": "[ˈyːbn̩]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat geübt). · Rektion: etwas (Akk) üben",
@@ -18967,9 +18967,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "verb",
     "grammarLabel": "Verb · trennbar · unregelmäßig",
     "translation": "to observe · to adhere to · to comply with (rules · deadlines)",
-    "highlightTarget": "einzuhalten",
-    "exampleDe": "Es ist extrem wichtig, vereinbarte Termine pünktlich einzuhalten.",
-    "exampleEn": "It is extremely important to adhere to agreed appointments punctually.",
+    "highlightTarget": "einhalten",
+    "exampleDe": "Wir müssen alle Regeln im Kurs einhalten.",
+    "exampleEn": "We have to follow all rules in the course.",
     "anatomy": {
       "ipa": "[ˈaɪ̯nˌhaltn̩]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat eingehalten). · Rektion: Regeln / Termine (Akk) einhalten",
@@ -19050,9 +19050,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "verb",
     "grammarLabel": "Verb · regelmäßig",
     "translation": "to clarify · to clear up · to resolve (questions · misunderstandings)",
-    "highlightTarget": "kläre",
-    "exampleDe": "Lassen Sie uns dieses Problem in Ruhe gemeinsam klären.",
-    "exampleEn": "Let us calmly resolve this problem together.",
+    "highlightTarget": "klären",
+    "exampleDe": "Wir können diese Frage morgen im Büro klären.",
+    "exampleEn": "We can clarify this question tomorrow in the office.",
     "anatomy": {
       "ipa": "[ˈklɛːʁən]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat geklärt). · Rektion: eine Frage / Situation (Akk) klären",
@@ -19134,8 +19134,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Kollokation · Nomen + Adjektiv",
     "translation": "oral exam · speaking test",
     "highlightTarget": "mündliche Prüfung",
-    "exampleDe": "Die mündliche Prüfung für das Goethe-Zertifikat dauert etwa 15 Minuten zu zweit.",
-    "exampleEn": "The oral exam for the Goethe certificate takes about 15 minutes in pairs.",
+    "exampleDe": "Am Freitag habe ich meine mündliche Prüfung in Deutsch.",
+    "exampleEn": "On Friday I have my oral exam in German.",
     "anatomy": {
       "ipa": "[ˈmʏntlɪçə ˈpʁyːfʊŋ]",
       "caseGovernanceNote": "Die Nomen. Adjektivdeklination: die mündliche (Typ 1, schwach mit -e) Prüfung. Genitiv Singular: 'der mündlichen Prüfung', Plural: 'die mündlichen Prüfungen'.",
@@ -19194,8 +19194,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Maskulin",
     "translation": "examiner · tester",
     "highlightTarget": "Prüfer",
-    "exampleDe": "Die beiden Prüfer waren sehr freundlich und gaben klare Anweisungen.",
-    "exampleEn": "Both examiners were very friendly and gave clear instructions.",
+    "exampleDe": "Der Prüfer im Test war heute sehr freundlich.",
+    "exampleEn": "The examiner in the test was very friendly today.",
     "anatomy": {
       "ipa": "[ˈpʁyːfɐ]",
       "caseGovernanceNote": "Der Nomen. Personenbezeichnungen auf -er sind immer maskulin: der Prüfer. Genitiv Singular: 'des Prüfers', Plural: 'die Prüfer'.",
@@ -19254,8 +19254,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Adjektiv",
     "translation": "quiet · silent · calm · motionless",
     "highlightTarget": "still",
-    "exampleDe": "Während der Klausur muss es im gesamten Raum vollkommen still sein.",
-    "exampleEn": "During the exam, it must be completely silent throughout the room.",
+    "exampleDe": "Im Kursraum ist es vor der Prüfung ganz still.",
+    "exampleEn": "In the classroom it is completely quiet before the exam.",
     "anatomy": {
       "ipa": "[ʃtɪl]",
       "caseGovernanceNote": "Adjektiv mit regelmäßigen Endungen nach bestimmtem, unbestimmtem und ohne Artikel.",
@@ -19315,8 +19315,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Maskulin",
     "translation": "material · subject matter (to study) · fabric · cloth",
     "highlightTarget": "Stoff",
-    "exampleDe": "Vor der Prüfung müssen wir noch den gesamten Stoff aus Kapitel 1 bis 12 wiederholen.",
-    "exampleEn": "Before the exam, we still have to review all the material from chapters 1 to 12.",
+    "exampleDe": "Ich muss heute Abend den Stoff für Deutsch lernen.",
+    "exampleEn": "I have to study the material for German tonight.",
     "anatomy": {
       "ipa": "[ʃtɔf]",
       "caseGovernanceNote": "Der Nomen. Einsilbiges Maskulinum mit kurzem Stammvokal und Doppel-f: der Stoff → die Stoffe. Genitiv Singular: 'des Stoffs / Stoffes', Plural: 'die Stoffe'.",
@@ -19375,8 +19375,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Verb · regelmäßig · Umgangssprache",
     "translation": "to understand · to grasp · to get it (informal)",
     "highlightTarget": "kapiert",
-    "exampleDe": "Hast du kapiert, was der Lehrer gemeint hat?",
-    "exampleEn": "Did you get what the teacher meant?",
+    "exampleDe": "Hast du kapiert, was der Lehrer gesagt hat?",
+    "exampleEn": "Did you get what the teacher said?",
     "anatomy": {
       "ipa": "[kaˈpiːʁən]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat kapiert). · Rektion: etwas (Akk) kapieren",
@@ -19456,8 +19456,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Prädikative Verbindung",
     "translation": "to be consistent · determined · resolute",
     "highlightTarget": "konsequent sein",
-    "exampleDe": "Man muss beim Vokabellernen konsequent sein.",
-    "exampleEn": "One must be consistent when learning vocabulary.",
+    "exampleDe": "Man muss beim Deutschlernen jeden Tag konsequent sein.",
+    "exampleEn": "You have to be consistent every day when learning German.",
     "anatomy": {
       "ipa": "[kɔnzeˈkvɛnt zaɪ̯n]",
       "caseGovernanceNote": "Feste Wendung / Redemittel für Alltag und B1-Prüfung. Struktur: 'beim Lernen konsequent sein'.",
@@ -19485,22 +19485,22 @@ export const RAW_CARDS_DATA: VocabCard[] = [
       "casePattern": "Feste Wendung im Kontext",
       "registerLabel": "Alltag & Gespräch",
       "formalVariant": {
-        "textDe": "In formellem Kontext: konsequent sein",
-        "textEn": "In formal context: to be consistent · determined · resolute",
-        "contextNote": "B1 Prüfung & Gespräch"
+        "textDe": "Im Beruf muss man bei Regeln konsequent sein.",
+        "textEn": "At work, one has to be consistent with rules.",
+        "contextNote": "Im Beruf / formell"
       },
       "informalVariant": {
-        "textDe": "Im Alltag: konsequent sein",
-        "textEn": "In daily life: to be consistent · determined · resolute",
-        "contextNote": "Umgangssprachlich"
+        "textDe": "Beim Sport bin ich jetzt wirklich konsequent.",
+        "textEn": "I am really consistent with sports now.",
+        "contextNote": "Im Alltag"
       },
       "miniDialog": {
-        "speakerA": "Person A",
-        "promptDe": "Wie hast du in so kurzer Zeit B1 erreicht?",
-        "promptEn": "What do you say about to be consistent · determined · resolute?",
-        "speakerB": "Person B",
-        "replyDe": "Ich war einfach jeden Tag konsequent und habe täglich eine Stunde gelernt.",
-        "replyEn": "That is right: to be consistent · determined · resolute!"
+        "speakerA": "Freund",
+        "promptDe": "Wie lernst du so schnell Deutsch?",
+        "promptEn": "How are you learning German so fast?",
+        "speakerB": "Ich",
+        "replyDe": "Ich muss einfach konsequent sein und jeden Tag üben.",
+        "replyEn": "I just have to be consistent and practice every day."
       }
     }
   },
@@ -19512,9 +19512,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "verb",
     "grammarLabel": "Verb · untrennbar · unregelmäßig",
     "translation": "to postpone · to reschedule (appointment · exam) · to move/shift",
-    "highlightTarget": "verschoben",
-    "exampleDe": "Auf wann wurde die mündliche Prüfung verschoben?",
-    "exampleEn": "To when was the oral examination postponed?",
+    "highlightTarget": "verschieben",
+    "exampleDe": "Wir müssen unseren Termin leider auf morgen verschieben.",
+    "exampleEn": "Unfortunately, we have to postpone our appointment to tomorrow.",
     "anatomy": {
       "ipa": "[fɛɐ̯ˈʃiːbn̩]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat verschoben). · Rektion: auf + Akk verschieben",
@@ -19595,8 +19595,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Partizipiales Adjektiv",
     "translation": "solved (problem) · relaxed · relieved (mood)",
     "highlightTarget": "gelöst",
-    "exampleDe": "Nach der bestandenen Prüfung war die Stimmung unter den Prüflingen herrlich gelöst.",
-    "exampleEn": "After the passed exam, the mood among the candidates was wonderfully relaxed.",
+    "exampleDe": "Nach dem Test war die Stimmung im Kurs gelöst.",
+    "exampleEn": "After the test, the mood in the course was relaxed.",
     "anatomy": {
       "ipa": "[ɡəˈløːst]",
       "caseGovernanceNote": "Adjektiv mit regelmäßigen Endungen nach bestimmtem, unbestimmtem und ohne Artikel.",
@@ -19656,9 +19656,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "verb",
     "grammarLabel": "Verb · trennbar · reflexiv",
     "translation": "to introduce oneself (Akk) · to imagine (Dat)",
-    "highlightTarget": "vor",
-    "exampleDe": "In Teil 1 der mündlichen B1-Prüfung stellen Sie sich Ihrem Partner vor.",
-    "exampleEn": "In Part 1 of the oral B1 exam, you introduce yourself to your partner.",
+    "highlightTarget": "vorstellen",
+    "exampleDe": "Ich möchte mich heute im Kurs kurz vorstellen.",
+    "exampleEn": "I would like to briefly introduce myself in the course today.",
     "anatomy": {
       "ipa": "[ˈfoːɐ̯ˌʃtɛlən]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat vorgestellt). · Rektion: sich (Akk) vorstellen, sich (Dat) etwas vorstellen",
@@ -19740,8 +19740,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Feminin · Gesundheit",
     "translation": "flu · influenza",
     "highlightTarget": "Grippe",
-    "exampleDe": "Wegen einer schweren Grippe musste sie das ärztliche Attest für die Prüfung einreichen.",
-    "exampleEn": "Because of severe flu, she had to submit a medical certificate for the exam.",
+    "exampleDe": "Ich habe eine starke Grippe und bleibe im Bett.",
+    "exampleEn": "I have a bad flu and am staying in bed.",
     "anatomy": {
       "ipa": "[ˈɡʁɪpə]",
       "caseGovernanceNote": "Die Nomen. Krankheiten auf -e sind überwiegend feminin: die Grippe, die Masern (Plural), die Allergie. Genitiv Singular: 'der Grippe', Plural: 'die Grippen (selten)'.",
@@ -19800,9 +19800,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "phrase",
     "grammarLabel": "Redemittel · Beruhigung",
     "translation": "to breathe deeply (calming down before tests)",
-    "highlightTarget": "tief",
-    "exampleDe": "Wenn du nervös bist: Einmal tief durchatmen!",
-    "exampleEn": "If you are nervous: take a deep breath once!",
+    "highlightTarget": "tief atmen",
+    "exampleDe": "Vor der Prüfung musst du erst einmal tief atmen.",
+    "exampleEn": "Before the exam, you first have to breathe deeply.",
     "anatomy": {
       "ipa": "[tiːf ˈaːtmən]",
       "caseGovernanceNote": "Feste Wendung / Redemittel für Alltag und B1-Prüfung. Struktur: 'Atme / Atmen Sie tief ein und aus!'.",
@@ -19831,22 +19831,22 @@ export const RAW_CARDS_DATA: VocabCard[] = [
       "casePattern": "Feste Wendung im Kontext",
       "registerLabel": "Alltag & Gespräch",
       "formalVariant": {
-        "textDe": "In formellem Kontext: tief atmen",
-        "textEn": "In formal context: to breathe deeply (calming down before tests)",
-        "contextNote": "B1 Prüfung & Gespräch"
+        "textDe": "Bitte atmen Sie beim Arzt einmal tief ein.",
+        "textEn": "Please breathe in deeply once at the doctor's.",
+        "contextNote": "Beim Arzt / formell"
       },
       "informalVariant": {
-        "textDe": "Im Alltag: tief atmen",
-        "textEn": "In daily life: to breathe deeply (calming down before tests)",
-        "contextNote": "Umgangssprachlich"
+        "textDe": "Mach eine Pause und atme tief durch!",
+        "textEn": "Take a break and breathe deeply!",
+        "contextNote": "Im Alltag"
       },
       "miniDialog": {
-        "speakerA": "Person A",
-        "promptDe": "Mein Herz klopft so schnell vor der mündlichen Prüfung!",
-        "promptEn": "What do you say about to breathe deeply (calming down before tests)?",
-        "speakerB": "Person B",
-        "replyDe": "Keine Sorge, atme ganz tief durch die Nase ein und entspanne dich.",
-        "replyEn": "That is right: to breathe deeply (calming down before tests)!"
+        "speakerA": "Schülerin",
+        "promptDe": "Ich bin vor dem Test so nervös!",
+        "promptEn": "I am so nervous before the test!",
+        "speakerB": "Lehrerin",
+        "replyDe": "Keine Angst, jetzt einfach ruhig und tief atmen.",
+        "replyEn": "Don't worry, just breathe calmly and deeply now."
       }
     }
   },
@@ -19859,8 +19859,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Diskurspartikel · Adverb",
     "translation": "by the way · incidentally",
     "highlightTarget": "übrigens",
-    "exampleDe": "Wir treffen uns übrigens morgen schon um 9 Uhr statt um 10 Uhr.",
-    "exampleEn": "By the way, we are meeting tomorrow at 9 AM already instead of 10 AM.",
+    "exampleDe": "Ich habe übrigens morgen Nachmittag noch einen Termin.",
+    "exampleEn": "By the way, I still have an appointment tomorrow afternoon.",
     "anatomy": {
       "ipa": "[ˈyːbʁɪɡŋ̍s]",
       "caseGovernanceNote": "Adjektiv mit regelmäßigen Endungen nach bestimmtem, unbestimmtem und ohne Artikel.",
@@ -19918,8 +19918,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Adjektiv · Adverb",
     "translation": "urgent · pressing · urgently",
     "highlightTarget": "dringend",
-    "exampleDe": "Ich muss vor dem Prüfungstag dringend noch meinen Personalausweis verlängern.",
-    "exampleEn": "Before exam day, I urgently need to renew my identity card.",
+    "exampleDe": "Ich muss heute dringend meinen Chef anrufen.",
+    "exampleEn": "I urgently need to call my boss today.",
     "anatomy": {
       "ipa": "[ˈdʁɪŋənt]",
       "caseGovernanceNote": "Adjektiv mit regelmäßigen Endungen nach bestimmtem, unbestimmtem und ohne Artikel.",
@@ -19978,8 +19978,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Feminin",
     "translation": "recovery · relaxation · rest",
     "highlightTarget": "Erholung",
-    "exampleDe": "Nach der anstrengenden Prüfungswoche brauchen alle Studierenden dringend Erholung.",
-    "exampleEn": "After the exhausting exam week, all students urgently need rest.",
+    "exampleDe": "Nach der langen Arbeit brauche ich viel Erholung.",
+    "exampleEn": "After the long work, I need a lot of rest.",
     "anatomy": {
       "ipa": "[ɛɐ̯ˈhoːlʊŋ]",
       "caseGovernanceNote": "Die Nomen. Endung -ung = IMMER feminin: die Erholung. Genitiv Singular: 'der Erholung', Plural: '—'.",
@@ -20037,8 +20037,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Verb · trennbar",
     "translation": "to inquire · to ask again / verify",
     "highlightTarget": "nachfragen",
-    "exampleDe": "In der mündlichen Prüfung darf man bei Unklarheiten höflich nachfragen.",
-    "exampleEn": "In the oral exam, one is allowed to inquire politely in case of ambiguities.",
+    "exampleDe": "Wenn du etwas nicht verstehst, kannst du nachfragen.",
+    "exampleEn": "If you don't understand something, you can ask again.",
     "anatomy": {
       "ipa": "[ˈnaːxˌfʁaːɡn̩]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat nachgefragt). · Rektion: bei + Dat nachfragen",
@@ -20120,8 +20120,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Adjektiv",
     "translation": "strict · severe · rigorous",
     "highlightTarget": "streng",
-    "exampleDe": "Die Prüferin bewertete die Grammatikfehler sehr streng.",
-    "exampleEn": "The examiner assessed the grammar mistakes very strictly.",
+    "exampleDe": "Unser Lehrer im Deutschkurs ist manchmal sehr streng.",
+    "exampleEn": "Our teacher in the German course is sometimes very strict.",
     "anatomy": {
       "ipa": "[ʃtʁɛŋ]",
       "caseGovernanceNote": "Adjektiv mit regelmäßigen Endungen nach bestimmtem, unbestimmtem und ohne Artikel.",
@@ -20181,8 +20181,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Verb · trennbar",
     "translation": "to schedule · to factor in · to allow time for",
     "highlightTarget": "einplanen",
-    "exampleDe": "Man sollte für das Lernen mindestens vier Wochen feste Vorbereitungszeit einplanen.",
-    "exampleEn": "One should schedule at least four weeks of fixed preparation time for studying.",
+    "exampleDe": "Wir müssen für die Fahrt eine Stunde Zeit einplanen.",
+    "exampleEn": "We have to allow one hour of time for the trip.",
     "anatomy": {
       "ipa": "[ˈaɪ̯nˌplaːnən]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat eingeplant). · Rektion: Zeit für + Akk einplanen",
@@ -20263,9 +20263,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "verb",
     "grammarLabel": "Verb · untrennbar",
     "translation": "to justify · to give reasons for · to substantiate",
-    "highlightTarget": "begründe",
-    "exampleDe": "Bitte begründen Sie kurz, warum Sie sich für diesen Beruf entschieden haben.",
-    "exampleEn": "Please give reasons briefly why you decided on this profession.",
+    "highlightTarget": "begründen",
+    "exampleDe": "Kannst du deine Meinung im Kurs kurz begründen?",
+    "exampleEn": "Can you briefly explain the reasons for your opinion in the course?",
     "anatomy": {
       "ipa": "[bəˈɡʁʏndn̩]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat begründet). · Rektion: seine Meinung mit + Dat begründen",
@@ -20346,8 +20346,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Maskulin · Inklusion",
     "translation": "sign language interpreter",
     "highlightTarget": "Gebärdendolmetscher",
-    "exampleDe": "Der Gebärdendolmetscher übersetzte die Vorlesung simultan für die gehörlosen Studierenden.",
-    "exampleEn": "The sign language interpreter translated the lecture simultaneously for the deaf students.",
+    "exampleDe": "Ein Gebärdendolmetscher hilft oft bei wichtigen Terminen.",
+    "exampleEn": "A sign language interpreter often helps at important appointments.",
     "anatomy": {
       "ipa": "[ɡəˈbɛːʁdn̩ˌdɔlmɛtʃɐ]",
       "caseGovernanceNote": "Der Nomen. Personenbezeichnungen auf -er sind immer maskulin: der Dolmetscher. Genitiv Singular: 'des Gebärdendolmetschers', Plural: 'die Gebärdendolmetscher'.",
@@ -20406,8 +20406,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Verb · untrennbar",
     "translation": "to accompany · to escort · to guide",
     "highlightTarget": "begleite",
-    "exampleDe": "Ich begleite dich gerne zum Amt, wenn du Hilfe bei den deutschen Formularen brauchst.",
-    "exampleEn": "I will gladly accompany you to the office if you need help with the German forms.",
+    "exampleDe": "Ich begleite dich morgen gerne zum Arzt.",
+    "exampleEn": "I will gladly accompany you to the doctor tomorrow.",
     "anatomy": {
       "ipa": "[bəˈɡlaɪ̯tn̩]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat begleitet). · Rektion: jemanden (Akk) begleiten",
@@ -20487,9 +20487,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "adj",
     "grammarLabel": "Adjektiv · Barrierefreiheit",
     "translation": "deaf · profoundly deaf",
-    "highlightTarget": "Gehörlose",
-    "exampleDe": "Gehörlose Menschen kommunizieren über die visuelle Gebärdensprache.",
-    "exampleEn": "Deaf people communicate via visual sign language.",
+    "highlightTarget": "gehörlos",
+    "exampleDe": "Mein Nachbar ist gehörlos und spricht Gebärdensprache.",
+    "exampleEn": "My neighbor is deaf and speaks sign language.",
     "anatomy": {
       "ipa": "[ɡəˈhøːɐ̯ˌloːs]",
       "caseGovernanceNote": "Adjektiv mit regelmäßigen Endungen nach bestimmtem, unbestimmtem und ohne Artikel.",
@@ -20548,8 +20548,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Feminin",
     "translation": "examination · check-up · medical investigation · inquiry",
     "highlightTarget": "Untersuchung",
-    "exampleDe": "Vor der Immatrikulation verlangt die Universität eine kurze ärztliche Untersuchung.",
-    "exampleEn": "Before enrollment, the university requires a short medical examination.",
+    "exampleDe": "Die Untersuchung beim Arzt hat nur zehn Minuten gedauert.",
+    "exampleEn": "The examination at the doctor's only took ten minutes.",
     "anatomy": {
       "ipa": "[ˈʊntɐˌzuːxʊŋ]",
       "caseGovernanceNote": "Die Nomen. Endung -ung = IMMER feminin: die Untersuchung. Genitiv Singular: 'der Untersuchung', Plural: 'die Untersuchungen'.",
@@ -20608,8 +20608,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Verb · regelmäßig",
     "translation": "to interpret (spoken or signed language)",
     "highlightTarget": "dolmetscht",
-    "exampleDe": "Er dolmetscht ehrenamtlich für Geflüchtete bei Behördenterminen.",
-    "exampleEn": "He interprets voluntarily for refugees during administrative appointments.",
+    "exampleDe": "Meine Schwester dolmetscht bei der Arbeit für viele Gäste.",
+    "exampleEn": "My sister interprets for many guests at work.",
     "anatomy": {
       "ipa": "[ˈdɔlmɛtʃn̩]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat gedolmetscht). · Rektion: aus + Dat in + Akk dolmetschen",
@@ -20690,8 +20690,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Neutrum · Behörde",
     "translation": "civil registry office (births · marriages · deaths)",
     "highlightTarget": "Standesamt",
-    "exampleDe": "In Deutschland ist eine Eheschließung nur rechtsgültig, wenn sie auf dem Standesamt erfolgt.",
-    "exampleEn": "In Germany, a marriage is only legally valid if it takes place at the civil registry office.",
+    "exampleDe": "Am Samstag heiratet mein Bruder auf dem Standesamt.",
+    "exampleEn": "On Saturday my brother is getting married at the civil registry office.",
     "anatomy": {
       "ipa": "[ˈʃtandəsˌʔamt]",
       "caseGovernanceNote": "Das Nomen. Kompositum mit 'das Amt': Behörden sind fast immer Neutrum (das Standesamt, das Bürgeramt, das Prüfungsamt). Genitiv Singular: 'des Standesamtes', Plural: 'die Standesämter'.",
@@ -20751,8 +20751,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Adjektiv",
     "translation": "varied · diverse · full of variety",
     "highlightTarget": "abwechslungsreich",
-    "exampleDe": "Mein neuer Job in der Forschung ist unheimlich spannend und abwechslungsreich.",
-    "exampleEn": "My new job in research is incredibly exciting and full of variety.",
+    "exampleDe": "Meine Arbeit im Büro ist jeden Tag sehr abwechslungsreich.",
+    "exampleEn": "My work in the office is very varied every day.",
     "anatomy": {
       "ipa": "[ˈapvɛkslʊŋsˌʁaɪ̯ç]",
       "caseGovernanceNote": "Adjektiv mit regelmäßigen Endungen nach bestimmtem, unbestimmtem und ohne Artikel.",
@@ -20812,9 +20812,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "noun",
     "grammarLabel": "Nomen · Maskulin",
     "translation": "order · assignment · mandate · commission",
-    "highlightTarget": "Aufträge",
-    "exampleDe": "Der selbstständige Dolmetscher hat viele neue Aufträge von Behörden erhalten.",
-    "exampleEn": "The freelance interpreter received many new assignments from public authorities.",
+    "highlightTarget": "Auftrag",
+    "exampleDe": "Unsere Firma hat heute einen großen Auftrag bekommen.",
+    "exampleEn": "Our company got a big order today.",
     "anatomy": {
       "ipa": "[ˈaʊ̯fˌtʁaːk]",
       "caseGovernanceNote": "Der Nomen. Stamm vom Verb 'auftragen': Maskulin mit Umlaut-Plural: der Auftrag → die Aufträge. Genitiv Singular: 'des Auftrags / Auftrages', Plural: 'die Aufträge'.",
@@ -20874,8 +20874,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Feminin · Beruf",
     "translation": "speech therapist (female) · speech-language pathologist",
     "highlightTarget": "Logopädin",
-    "exampleDe": "Als Logopädin hilft sie Kindern und Erwachsenen bei Sprach- und Sprechstörungen.",
-    "exampleEn": "As a speech therapist, she helps children and adults with language and speech disorders.",
+    "exampleDe": "Die Logopädin hilft meinem kleinen Sohn beim Sprechen.",
+    "exampleEn": "The speech therapist helps my little son with speaking.",
     "anatomy": {
       "ipa": "[loɡoˈpɛːdɪn]",
       "caseGovernanceNote": "Die Nomen. Weibliche Berufsbezeichnungen auf -in sind immer feminin (die Logopädin, die Ärztin). Genitiv Singular: 'der Logopädin', Plural: 'die Logopädinnen'.",
@@ -20934,8 +20934,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Neutrum",
     "translation": "screenplay · script",
     "highlightTarget": "Drehbuch",
-    "exampleDe": "Für ihren neuen Kurzfilm hat die Studentin das Drehbuch selbst verfasst.",
-    "exampleEn": "For her new short film, the student wrote the screenplay herself.",
+    "exampleDe": "Der Autor schreibt gerade das Drehbuch für einen Film.",
+    "exampleEn": "The author is currently writing the script for a film.",
     "anatomy": {
       "ipa": "[ˈdʁeːˌbuːx]",
       "caseGovernanceNote": "Das Nomen. Kompositum mit 'das Buch': Neutrum mit Umlaut-Plural: das Drehbuch → die Drehbücher. Genitiv Singular: 'des Drehbuchs', Plural: 'die Drehbücher'.",
@@ -20994,8 +20994,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Feminin · Grammatik",
     "translation": "time specification · time indication",
     "highlightTarget": "Zeitangabe",
-    "exampleDe": "Im deutschen Hauptsatz steht die Zeitangabe (Temporal) meist vor der Ortsangabe (Lokal: TeKaMoLo).",
-    "exampleEn": "In the German main clause, the time indication (Temporal) usually precedes the place indication (Local: TeKaMoLo).",
+    "exampleDe": "In der E-Mail fehlt leider die genaue Zeitangabe.",
+    "exampleEn": "Unfortunately, the exact time specification is missing in the email.",
     "anatomy": {
       "ipa": "[ˈtsaɪ̯tˌʔanˌɡaːbə]",
       "caseGovernanceNote": "Die Nomen. Zusammensetzung mit 'die Angabe': immer feminin (die Zeitangabe, die Ortsangabe). Genitiv Singular: 'der Zeitangabe', Plural: 'die Zeitangaben'.",
@@ -21054,8 +21054,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Feminin",
     "translation": "director · manager · head (female)",
     "highlightTarget": "Leiterin",
-    "exampleDe": "Die Leiterin des Sprachinstituts begrüßte die neuen Prüflinge persönlich.",
-    "exampleEn": "The director of the language institute welcomed the new examinees personally.",
+    "exampleDe": "Die Leiterin von unserer Schule heißt Frau Weber.",
+    "exampleEn": "The director of our school is named Ms. Weber.",
     "anatomy": {
       "ipa": "[ˈlaɪ̯təʁɪn]",
       "caseGovernanceNote": "Die Nomen. Weibliche Berufs- und Funktionsbezeichnungen auf -in sind immer feminin (die Leiterin, die Chefin). Genitiv Singular: 'der Leiterin', Plural: 'die Leiterinnen'.",
@@ -21115,8 +21115,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Neutrum",
     "translation": "quarter (one fourth) · neighborhood · district",
     "highlightTarget": "Viertel",
-    "exampleDe": "Das Sprachzentrum liegt direkt im studentischen Viertel der Stadt.",
-    "exampleEn": "The language center is located directly in the student quarter of the city.",
+    "exampleDe": "Wir wohnen in einem ruhigen Viertel mit vielen Cafés.",
+    "exampleEn": "We live in a quiet neighborhood with many cafés.",
     "anatomy": {
       "ipa": "[ˈfɪʁtl̩]",
       "caseGovernanceNote": "Das Nomen. Bruchzahlen & Verkleinerungsformen auf -el sind Neutrum: das Viertel, das Drittel. Genitiv Singular: 'des Viertels', Plural: 'die Viertel'.",
@@ -21175,8 +21175,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Verb · regelmäßig",
     "translation": "to lead · to head · to conduct · to manage",
     "highlightTarget": "leitet",
-    "exampleDe": "Er leitet einen Prüfungsvorbereitungskurs für das Goethe B1-Zertifikat.",
-    "exampleEn": "He leads an exam preparation course for the Goethe B1 certificate.",
+    "exampleDe": "Meine Kollegin leitet ein kleines Team im Büro.",
+    "exampleEn": "My colleague leads a small team in the office.",
     "anatomy": {
       "ipa": "[ˈlaɪ̯tn̩]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat geleitet). · Rektion: ein Team / eine Abteilung leiten",
@@ -21257,9 +21257,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "verb",
     "grammarLabel": "Verb · trennbar",
     "translation": "to summarize · to wrap up (also fassen: to grasp · hold)",
-    "highlightTarget": "fassen",
-    "exampleDe": "Bitte fassen Sie Ihre Präsentation in drei Kernaussagen zusammen.",
-    "exampleEn": "Please summarize your presentation in three core statements.",
+    "highlightTarget": "zusammenfassen",
+    "exampleDe": "Ich möchte meine Ideen am Ende kurz zusammenfassen.",
+    "exampleEn": "I would like to briefly summarize my ideas at the end.",
     "anatomy": {
       "ipa": "[tsuˈzamənˌfasn̩]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat zusammengefasst). · Rektion: einen Text (Akk) zusammenfassen",
@@ -21341,8 +21341,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Maskulin",
     "translation": "listener · audience member",
     "highlightTarget": "Zuhörer",
-    "exampleDe": "Bei einer Präsentation sollte man immer Blickkontakt zu den Zuhörern halten.",
-    "exampleEn": "During a presentation, one should always maintain eye contact with the listeners.",
+    "exampleDe": "Alle Zuhörer im Raum haben sehr gut zugehört.",
+    "exampleEn": "All listeners in the room listened very well.",
     "anatomy": {
       "ipa": "[ˈtsuːˌhøːʁɐ]",
       "caseGovernanceNote": "Der Nomen. Personenbezeichnungen auf -er sind immer maskulin: der Zuhörer, der Hörer. Genitiv Singular: 'des Zuhörers', Plural: 'die Zuhörer'.",
@@ -21401,9 +21401,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "phrase",
     "grammarLabel": "Kollokation · Präsentationskompetenz",
     "translation": "to choose the content (for presentation / exam topic)",
-    "highlightTarget": "Inhalt",
-    "exampleDe": "Wählen Sie einen Inhalt, der Sie persönlich interessiert.",
-    "exampleEn": "Choose content that interests you personally.",
+    "highlightTarget": "Inhalt wählen",
+    "exampleDe": "Du kannst für deine Präsentation selbst einen Inhalt wählen.",
+    "exampleEn": "You can choose the content for your presentation yourself.",
     "anatomy": {
       "ipa": "[ˈɪnhalt ˈvɛːlən]",
       "caseGovernanceNote": "Feste Wendung / Redemittel für Alltag und B1-Prüfung. Struktur: 'den passenden Inhalt wählen für ...'.",
@@ -21431,22 +21431,22 @@ export const RAW_CARDS_DATA: VocabCard[] = [
       "casePattern": "Feste Wendung im Kontext",
       "registerLabel": "Alltag & Gespräch",
       "formalVariant": {
-        "textDe": "In formellem Kontext: Inhalt wählen",
-        "textEn": "In formal context: to choose the content (for presentation / exam topic)",
-        "contextNote": "B1 Prüfung & Gespräch"
+        "textDe": "Bitte wählen Sie einen passenden Inhalt für Ihren Vortrag.",
+        "textEn": "Please choose suitable content for your presentation.",
+        "contextNote": "Im Kurs / formell"
       },
       "informalVariant": {
-        "textDe": "Im Alltag: Inhalt wählen",
-        "textEn": "In daily life: to choose the content (for presentation / exam topic)",
-        "contextNote": "Umgangssprachlich"
+        "textDe": "Du kannst den Inhalt selbst wählen.",
+        "textEn": "You can choose the content yourself.",
+        "contextNote": "Im Gespräch"
       },
       "miniDialog": {
-        "speakerA": "Person A",
-        "promptDe": "Über welches Thema hältst du deine B1-Präsentation?",
-        "promptEn": "What do you say about to choose the content (for presentation / exam topic)?",
-        "speakerB": "Person B",
-        "replyDe": "Ich habe als Inhalt 'Erneuerbare Energien in Deutschland' gewählt.",
-        "replyEn": "That is right: to choose the content (for presentation / exam topic)!"
+        "speakerA": "Kursteilnehmer",
+        "promptDe": "Worüber darf ich in der Prüfung sprechen?",
+        "promptEn": "What am I allowed to talk about in the exam?",
+        "speakerB": "Lehrer",
+        "replyDe": "Sie können für Teil 2 selbst einen Inhalt wählen.",
+        "replyEn": "You can choose content yourself for Part 2."
       }
     }
   },
@@ -21459,8 +21459,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Lokaladverb",
     "translation": "over there · on the other side",
     "highlightTarget": "drüben",
-    "exampleDe": "Das Prüfungsbüro befindet sich drüben im Nachbargebäude auf der linken Seite.",
-    "exampleEn": "The examination office is located over there in the neighboring building on the left.",
+    "exampleDe": "Die neue Bäckerei ist drüben auf der anderen Straßenseite.",
+    "exampleEn": "The new bakery is over there on the other side of the street.",
     "anatomy": {
       "ipa": "[ˈdʁyːbn̩]",
       "caseGovernanceNote": "Adjektiv mit regelmäßigen Endungen nach bestimmtem, unbestimmtem und ohne Artikel.",
@@ -21520,8 +21520,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Feminin",
     "translation": "worry · concern · anxiety",
     "highlightTarget": "Sorgen",
-    "exampleDe": "Mach dir bitte keine Sorgen, die Prüfung wird sicher gut laufen!",
-    "exampleEn": "Please do not worry, the exam will surely go well!",
+    "exampleDe": "Mach dir bitte keine Sorgen, wir schaffen das!",
+    "exampleEn": "Please do not worry, we can do it!",
     "anatomy": {
       "ipa": "[ˈzɔʁɡə]",
       "caseGovernanceNote": "Die Nomen. Zweisilbige Nomen auf -e sind überwiegend feminin: die Sorge, die Liebe, die Freude. Genitiv Singular: 'der Sorge', Plural: 'die Sorgen'.",
@@ -21582,8 +21582,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Verb · reflexiv",
     "translation": "to wonder · to be amazed / surprised at",
     "highlightTarget": "wundere mich",
-    "exampleDe": "Ich wundere mich immer wieder, wie schnell man eine neue Sprache lernen kann.",
-    "exampleEn": "I am always amazed at how quickly one can learn a new language.",
+    "exampleDe": "Ich wundere mich über das kalte Wetter heute.",
+    "exampleEn": "I am amazed at the cold weather today.",
     "anatomy": {
       "ipa": "[ˈvʊndɐn]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat sich gewundert). · Rektion: sich über + Akk wundern",
@@ -21663,9 +21663,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "verb",
     "grammarLabel": "Verb · regelmäßig",
     "translation": "to cry · to weep",
-    "highlightTarget": "weine",
-    "exampleDe": "Bei diesem traurigen Film musste das ganze Publikum weinen.",
-    "exampleEn": "During this sad movie, the entire audience had to cry.",
+    "highlightTarget": "geweint",
+    "exampleDe": "Ich habe bei dem traurigen Film geweint.",
+    "exampleEn": "I cried during the sad movie.",
     "anatomy": {
       "ipa": "[ˈvaɪ̯nən]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat geweint). · Rektion: vor + Dat weinen",
@@ -21746,8 +21746,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Adjektiv",
     "translation": "sad · sorrowful · mournful",
     "highlightTarget": "traurig",
-    "exampleDe": "Sie war sehr traurig über den Abschied von ihren Freunden.",
-    "exampleEn": "She was very sad about saying goodbye to her friends.",
+    "exampleDe": "Warum bist du heute so traurig?",
+    "exampleEn": "Why are you so sad today?",
     "anatomy": {
       "ipa": "[ˈtʁaʊ̯ʁɪç]",
       "caseGovernanceNote": "Adjektiv mit regelmäßigen Endungen nach bestimmtem, unbestimmtem und ohne Artikel.",
@@ -21808,8 +21808,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Neutrum",
     "translation": "feeling · emotion · sensation",
     "highlightTarget": "Gefühl",
-    "exampleDe": "Ich habe das Gefühl, dass alles gut wird.",
-    "exampleEn": "I have the feeling that everything will be fine.",
+    "exampleDe": "Ich habe das Gefühl, dass alles gut geht.",
+    "exampleEn": "I have the feeling that everything will go well.",
     "anatomy": {
       "ipa": "[das ɡəˈfyːl]",
       "caseGovernanceNote": "Feste Wendung / Redemittel für Alltag und B1-Prüfung. Struktur: 'ein Gefühl haben / Gefühle zeigen'.",
@@ -21838,22 +21838,22 @@ export const RAW_CARDS_DATA: VocabCard[] = [
       "casePattern": "Feste Wendung im Kontext",
       "registerLabel": "Alltag & Gespräch",
       "formalVariant": {
-        "textDe": "In formellem Kontext: das Gefühl",
-        "textEn": "In formal context: feeling · emotion · sensation",
-        "contextNote": "B1 Prüfung & Gespräch"
+        "textDe": "Ich habe das Gefühl, dass diese Lösung sehr gut ist.",
+        "textEn": "I have the feeling that this solution is very good.",
+        "contextNote": "Formell & im Gespräch"
       },
       "informalVariant": {
-        "textDe": "Im Alltag: das Gefühl",
-        "textEn": "In daily life: feeling · emotion · sensation",
-        "contextNote": "Umgangssprachlich"
+        "textDe": "Ich habe heute ein sehr gutes Gefühl.",
+        "textEn": "I have a very good feeling today.",
+        "contextNote": "Alltag & Freunde"
       },
       "miniDialog": {
         "speakerA": "Person A",
-        "promptDe": "Wie geht es dir vor dem großen Auftritt?",
-        "promptEn": "What do you say about feeling · emotion · sensation?",
+        "promptDe": "Wie geht es dir vor der Prüfung?",
+        "promptEn": "How are you feeling before the exam?",
         "speakerB": "Person B",
-        "replyDe": "Ich habe gemischte Gefühle: ein bisschen Angst, aber auch Vorfreude!",
-        "replyEn": "That is right: feeling · emotion · sensation!"
+        "replyDe": "Ich habe das Gefühl, dass alles gut geht!",
+        "replyEn": "I have the feeling that everything will go well!"
       }
     }
   },
@@ -21866,8 +21866,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Maskulin",
     "translation": "box · crate · chest (also: text box in book)",
     "highlightTarget": "Kasten",
-    "exampleDe": "Werfen Sie den Brief bitte in den gelben Kasten der Post.",
-    "exampleEn": "Please drop the letter into the yellow post box.",
+    "exampleDe": "Ich werfe den Brief in den gelben Kasten.",
+    "exampleEn": "I am dropping the letter into the yellow box.",
     "anatomy": {
       "ipa": "[ˈkastn̩]",
       "caseGovernanceNote": "Der Nomen. Geräte und Behälter: der Kasten. Plural mit Umlaut: die Kästen. Genitiv Singular: 'des Kastens', Plural: 'die Kästen / Kasten'.",
@@ -21926,8 +21926,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Maskulin",
     "translation": "bouquet of flowers · bunch of flowers",
     "highlightTarget": "Blumenstrauß",
-    "exampleDe": "Zum Geburtstag überreichte er ihr einen wunderschönen bunten Blumenstrauß.",
-    "exampleEn": "For her birthday, he presented her with a wonderful colorful bouquet of flowers.",
+    "exampleDe": "Ich kaufe meiner Mutter zum Geburtstag einen Blumenstrauß.",
+    "exampleEn": "I am buying my mother a bouquet of flowers for her birthday.",
     "anatomy": {
       "ipa": "[ˈbluːmənˌʃtʁaʊ̯s]",
       "caseGovernanceNote": "Der Nomen. Kompositum mit 'der Strauß': Maskulinum mit Umlaut-Plural: der Blumenstrauß → die Blumensträuße. Genitiv Singular: 'des Blumenstraußes', Plural: 'die Blumensträuße'.",
@@ -21985,9 +21985,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "verb",
     "grammarLabel": "Verb · regelmäßig",
     "translation": "to show · to point out · to demonstrate",
-    "highlightTarget": "zeige",
-    "exampleDe": "Können Sie mir bitte auf dem Stadtplan zeigen, wo wir gerade sind?",
-    "exampleEn": "Could you please show me on the city map where we currently are?",
+    "highlightTarget": "zeigen",
+    "exampleDe": "Kannst du mir bitte den Weg zeigen?",
+    "exampleEn": "Can you please show me the way?",
     "anatomy": {
       "ipa": "[ˈtsaɪ̯ɡn̩]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat gezeigt). · Rektion: jemandem (Dat) etwas (Akk) zeigen",
@@ -22068,8 +22068,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Maskulin",
     "translation": "congratulation · good wish",
     "highlightTarget": "Glückwunsch",
-    "exampleDe": "Herzlichen Glückwunsch zur bestandenen B1-Prüfung!",
-    "exampleEn": "Heartfelt congratulations on passing the B1 examination!",
+    "exampleDe": "Herzlichen Glückwunsch zum Geburtstag, liebe Anna!",
+    "exampleEn": "Happy birthday, dear Anna!",
     "anatomy": {
       "ipa": "[ˈɡlʏkˌvʊnʃ]",
       "caseGovernanceNote": "Der Nomen. Kompositum mit 'der Wunsch': Maskulin mit Umlaut-Plural: der Glückwunsch → die Glückwünsche. Genitiv Singular: 'des Glückwunsches', Plural: 'die Glückwünsche'.",
@@ -22129,8 +22129,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Verb · regelmäßig",
     "translation": "to be missing · to be lacking · to be missed (emotionally)",
     "highlightTarget": "fehlt",
-    "exampleDe": "Was fehlt Ihnen denn? (Standardfrage beim deutschen Arzt)",
-    "exampleEn": "What is ailing you? / What seems to be the problem?",
+    "exampleDe": "Was fehlt Ihnen? Haben Sie Schmerzen?",
+    "exampleEn": "What is wrong? Are you in pain?",
     "anatomy": {
       "ipa": "[ˈfeːlən]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat gefehlt). · Rektion: jemandem (Dat) fehlen",
@@ -22211,8 +22211,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Feminin",
     "translation": "rejection · cancellation · refusal",
     "highlightTarget": "Absage",
-    "exampleDe": "Leider habe ich auf meine erste Bewerbung eine Absage erhalten.",
-    "exampleEn": "Unfortunately, I received a rejection to my first application.",
+    "exampleDe": "Leider habe ich gestern eine Absage bekommen.",
+    "exampleEn": "Unfortunately, I received a rejection yesterday.",
     "anatomy": {
       "ipa": "[ˈapˌzaːɡə]",
       "caseGovernanceNote": "Die Nomen. Substantivierung vom Verb 'absagen': feminin: die Absage. Genitiv Singular: 'der Absage', Plural: 'die Absagen'.",
@@ -22271,8 +22271,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Neutrum",
     "translation": "bridal couple · newly married couple",
     "highlightTarget": "Brautpaar",
-    "exampleDe": "Alle Hochzeitsgäste jubelten, als das Brautpaar aus der Kirche kam.",
-    "exampleEn": "All wedding guests cheered when the bridal couple came out of the church.",
+    "exampleDe": "Wir kaufen ein schönes Geschenk für das Brautpaar.",
+    "exampleEn": "We are buying a nice gift for the bridal couple.",
     "anatomy": {
       "ipa": "[ˈbʁaʊ̯tˌpaːɐ̯]",
       "caseGovernanceNote": "Das Nomen. Kompositum mit 'das Paar': alle Nomen auf Paar sind Neutrum (das Brautpaar, das Ehepaar). Genitiv Singular: 'des Brautpaars', Plural: 'die Brautpaare'.",
@@ -22392,8 +22392,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Adjektiv",
     "translation": "angry · mad · evil · wicked",
     "highlightTarget": "böse",
-    "exampleDe": "Bitte sei mir nicht böse, aber ich habe deinen Termin ganz vergessen.",
-    "exampleEn": "Please don't be mad at me, but I completely forgot your appointment.",
+    "exampleDe": "Sei mir bitte nicht böse, ich habe es vergessen.",
+    "exampleEn": "Please don't be mad at me, I forgot it.",
     "anatomy": {
       "ipa": "[ˈbøːzə]",
       "caseGovernanceNote": "Adjektiv mit regelmäßigen Endungen nach bestimmtem, unbestimmtem und ohne Artikel.",
@@ -22454,8 +22454,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Adjektiv",
     "translation": "sour · acidic (taste) · angry · pissed off (emotion)",
     "highlightTarget": "sauer",
-    "exampleDe": "Er war ziemlich sauer auf seinen Mitbewohner wegen des dreckigen Geschirrs.",
-    "exampleEn": "He was quite annoyed with his roommate because of the dirty dishes.",
+    "exampleDe": "Meine Schwester ist sauer, weil ich zu spät komme.",
+    "exampleEn": "My sister is angry because I am coming too late.",
     "anatomy": {
       "ipa": "[ˈzaʊ̯ɐ]",
       "caseGovernanceNote": "Adjektiv mit regelmäßigen Endungen nach bestimmtem, unbestimmtem und ohne Artikel.",
@@ -22515,8 +22515,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Maskulin",
     "translation": "accident · crash · mishap",
     "highlightTarget": "Unfall",
-    "exampleDe": "Auf der Autobahn gab es einen Stau wegen eines schweren Unfalls.",
-    "exampleEn": "On the highway, there was a traffic jam due to a serious accident.",
+    "exampleDe": "Auf der Straße gab es heute Morgen einen Unfall.",
+    "exampleEn": "There was an accident on the road this morning.",
     "anatomy": {
       "ipa": "[ˈʊnˌfal]",
       "caseGovernanceNote": "Der Nomen. Stamm vom Verb 'fallen' mit Präfix Un-: Maskulin mit Umlaut-Plural: der Unfall → die Unfälle. Genitiv Singular: 'des Unfalls / Unfalles', Plural: 'die Unfälle'.",
@@ -22577,8 +22577,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Verb · trennbar · unregelmäßig",
     "translation": "to take place · to happen · to be held",
     "highlightTarget": "statt",
-    "exampleDe": "Wann und wo findet die nächste Prüfungskonferenz statt?",
-    "exampleEn": "When and where does the next examination conference take place?",
+    "exampleDe": "Wann findet das Fest im Park statt?",
+    "exampleEn": "When does the festival in the park take place?",
     "anatomy": {
       "ipa": "[ˈʃtatˌfɪndn̩]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat stattgefunden). · Rektion: an einem Ort / zu einer Zeit stattfinden",
@@ -22659,9 +22659,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "adj",
     "grammarLabel": "Adjektiv",
     "translation": "colorful · multicoloured · diverse",
-    "highlightTarget": "bunt",
-    "exampleDe": "Auf dem Marktplatz gab es viele Stände mit bunten Blumen und frischem Obst.",
-    "exampleEn": "At the market square, there were many stalls with colorful flowers and fresh fruit.",
+    "highlightTarget": "bunte",
+    "exampleDe": "Auf dem Tisch stehen viele bunte Blumen.",
+    "exampleEn": "There are many colorful flowers on the table.",
     "anatomy": {
       "ipa": "[bʊnt]",
       "caseGovernanceNote": "Adjektiv mit regelmäßigen Endungen nach bestimmtem, unbestimmtem und ohne Artikel.",
@@ -22721,8 +22721,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Verb · regelmäßig mit Präposition",
     "translation": "to pay attention to · to watch out for · to respect",
     "highlightTarget": "achte",
-    "exampleDe": "Bitte achten Sie genau auf die Anweisungen der Prüfer.",
-    "exampleEn": "Please pay close attention to the instructions of the examiners.",
+    "exampleDe": "Ich achte beim Einkaufen immer auf den Preis.",
+    "exampleEn": "When shopping, I always pay attention to the price.",
     "anatomy": {
       "ipa": "[ˈaxtn̩]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat geachtet). · Rektion: auf + Akk achten",
@@ -22803,8 +22803,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Verb · unregelmäßig",
     "translation": "to sound · to ring",
     "highlightTarget": "klingt",
-    "exampleDe": "Das klingt nach einem perfekten Plan für morgen.",
-    "exampleEn": "That sounds like a perfect plan for tomorrow.",
+    "exampleDe": "Das klingt nach einem guten Plan für morgen.",
+    "exampleEn": "That sounds like a good plan for tomorrow.",
     "anatomy": {
       "ipa": "[ˈklɪŋən]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat geklungen). · Rektion: klingen + Adjektiv, nach + Dat klingen",
@@ -22886,8 +22886,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Adjektiv",
     "translation": "clean · neat · tidy",
     "highlightTarget": "sauber",
-    "exampleDe": "Die Wohnung muss vor dem Einzug der neuen Mieter komplett sauber sein.",
-    "exampleEn": "The apartment must be completely clean before the new tenants move in.",
+    "exampleDe": "Mein Zimmer ist heute endlich wieder sauber.",
+    "exampleEn": "My room is finally clean again today.",
     "anatomy": {
       "ipa": "[ˈzaʊ̯bɐ]",
       "caseGovernanceNote": "Adjektiv mit regelmäßigen Endungen nach bestimmtem, unbestimmtem und ohne Artikel.",
@@ -22948,8 +22948,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Prädikative Verbindung · Emotion",
     "translation": "to be embarrassing / awkward (+ Dativ)",
     "highlightTarget": "peinlich",
-    "exampleDe": "Oh Gott, das ist mir jetzt aber echt peinlich!",
-    "exampleEn": "Oh God, that is really embarrassing for me now!",
+    "exampleDe": "Oh nein, das ist mir jetzt echt peinlich!",
+    "exampleEn": "Oh no, that is really embarrassing for me now!",
     "anatomy": {
       "ipa": "[ˈpaɪ̯nlɪç zaɪ̯n]",
       "caseGovernanceNote": "Feste Wendung / Redemittel für Alltag und B1-Prüfung. Struktur: 'etwas ist jemandem (Dat) peinlich'.",
@@ -22977,22 +22977,22 @@ export const RAW_CARDS_DATA: VocabCard[] = [
       "casePattern": "Feste Wendung im Kontext",
       "registerLabel": "Alltag & Gespräch",
       "formalVariant": {
-        "textDe": "In formellem Kontext: peinlich sein (+ Dativ)",
-        "textEn": "In formal context: to be embarrassing / awkward (+ Dativ)",
-        "contextNote": "B1 Prüfung & Gespräch"
+        "textDe": "Das tut mir sehr leid, das ist mir wirklich peinlich.",
+        "textEn": "I am very sorry, that is really embarrassing for me.",
+        "contextNote": "Formell & im Gespräch"
       },
       "informalVariant": {
-        "textDe": "Im Alltag: peinlich sein (+ Dativ)",
-        "textEn": "In daily life: to be embarrassing / awkward (+ Dativ)",
-        "contextNote": "Umgangssprachlich"
+        "textDe": "Oh nein, das ist mir jetzt echt peinlich!",
+        "textEn": "Oh no, that is really embarrassing for me now!",
+        "contextNote": "Alltag & Freunde"
       },
       "miniDialog": {
         "speakerA": "Person A",
-        "promptDe": "Warum wirst du denn plötzlich so rot im Gesicht?",
-        "promptEn": "What do you say about to be embarrassing / awkward (+ Dativ)?",
+        "promptDe": "Warum bist du plötzlich so rot im Gesicht?",
+        "promptEn": "Why is your face suddenly so red?",
         "speakerB": "Person B",
-        "replyDe": "Ich habe gerade den Namen der Prüferin vergessen – das ist mir so peinlich!",
-        "replyEn": "That is right: to be embarrassing / awkward (+ Dativ)!"
+        "replyDe": "Ich habe ihren Namen vergessen – das ist mir so peinlich!",
+        "replyEn": "I forgot her name – that is so embarrassing for me!"
       }
     }
   },
@@ -23005,8 +23005,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Feminin · Emotion",
     "translation": "yearning · longing · deep emotional desire",
     "highlightTarget": "Sehnsucht",
-    "exampleDe": "Wenn man im Ausland studiert, hat man manchmal große Sehnsucht nach der Familie.",
-    "exampleEn": "When studying abroad, one sometimes has great longing for family.",
+    "exampleDe": "Ich habe große Sehnsucht nach meiner Familie.",
+    "exampleEn": "I have a great longing for my family.",
     "anatomy": {
       "ipa": "[ˈzeːnˌzʊxt]",
       "caseGovernanceNote": "Die Nomen. Nomen auf -sucht (im Sinne von Suchen/Verlangen) sind feminin: die Sehnsucht, die Eifersucht. Genitiv Singular: 'der Sehnsucht', Plural: 'die Sehnsüchte'.",
@@ -23064,8 +23064,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Feminin",
     "translation": "friendship",
     "highlightTarget": "Freundschaft",
-    "exampleDe": "Wahre Freundschaft zeigt sich besonders in schwierigen Zeiten.",
-    "exampleEn": "True friendship shows itself especially in difficult times.",
+    "exampleDe": "Unsere Freundschaft ist mir im Leben sehr wichtig.",
+    "exampleEn": "Our friendship is very important to me in life.",
     "anatomy": {
       "ipa": "[ˈfʁɔɪ̯ntˌʃaft]",
       "caseGovernanceNote": "Die Nomen. Nomen auf -schaft sind immer feminin: die Freundschaft, die Mannschaft, die Gesellschaft. Genitiv Singular: 'der Freundschaft', Plural: 'die Freundschaften'.",
@@ -23127,8 +23127,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Gradadverb",
     "translation": "quite · pretty · fairly · rather",
     "highlightTarget": "ziemlich",
-    "exampleDe": "Die Vorbereitung auf die Prüfung war ziemlich intensiv und fordernd.",
-    "exampleEn": "Preparation for the exam was quite intensive and demanding.",
+    "exampleDe": "Das Wetter ist heute ziemlich kalt und windig.",
+    "exampleEn": "The weather today is pretty cold and windy.",
     "anatomy": {
       "ipa": "[ˈtsiːmlɪç]",
       "caseGovernanceNote": "Adjektiv mit regelmäßigen Endungen nach bestimmtem, unbestimmtem und ohne Artikel.",
@@ -23187,8 +23187,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Verb · trennbar",
     "translation": "to join in · to participate · to take part",
     "highlightTarget": "mitmachen",
-    "exampleDe": "In unserem Sprachkurs soll jeder aktiv mitmachen und Deutsch sprechen.",
-    "exampleEn": "In our language course, everyone should actively participate and speak German.",
+    "exampleDe": "Wir spielen ein Spiel. Möchtest du mitmachen?",
+    "exampleEn": "We are playing a game. Would you like to join in?",
     "anatomy": {
       "ipa": "[ˈmɪtˌmaxn̩]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat mitgemacht). · Rektion: bei + Dat mitmachen",
@@ -23270,8 +23270,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Maskulin",
     "translation": "reason · cause · ground · basis",
     "highlightTarget": "Grund",
-    "exampleDe": "Aus welchem Grund hast du dich damals für das Studium in Magdeburg entschieden?",
-    "exampleEn": "For what reason did you decide on studying in Magdeburg back then?",
+    "exampleDe": "Es gibt keinen Grund für deine Sorgen.",
+    "exampleEn": "There is no reason for your worries.",
     "anatomy": {
       "ipa": "[ɡʁʊnt]",
       "caseGovernanceNote": "Der Nomen. Einsilbiges Maskulinum mit Umlaut-Plural: der Grund → die Gründe. Genitiv Singular: 'des Grunds / Grundes', Plural: 'die Gründe'.",
@@ -23332,8 +23332,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Verb · trennbar · unregelmäßig",
     "translation": "to offer · to provide",
     "highlightTarget": "anbieten",
-    "exampleDe": "Darf ich Ihnen ein Glas Wasser oder einen Kaffee anbieten?",
-    "exampleEn": "May I offer you a glass of water or a coffee?",
+    "exampleDe": "Darf ich Ihnen einen Kaffee oder Tee anbieten?",
+    "exampleEn": "May I offer you a coffee or tea?",
     "anatomy": {
       "ipa": "[ˈanˌbiːtn̩]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat angeboten). · Rektion: jemandem (Dat) etwas (Akk) anbieten",
@@ -23414,9 +23414,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "verb",
     "grammarLabel": "Verb · regelmäßig",
     "translation": "to swap · to exchange · to trade",
-    "highlightTarget": "tausche",
-    "exampleDe": "Wollen wir die Schichten für nächste Woche miteinander tauschen?",
-    "exampleEn": "Shall we swap shifts for next week with each other?",
+    "highlightTarget": "tauschen",
+    "exampleDe": "Wollen wir unsere Plätze im Zug tauschen?",
+    "exampleEn": "Shall we swap our seats on the train?",
     "anatomy": {
       "ipa": "[ˈtaʊ̯ʃn̩]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat getauscht). · Rektion: etwas gegen + Akk tauschen",
@@ -23497,8 +23497,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Adjektiv",
     "translation": "loving · affectionate · caring · thoughtful",
     "highlightTarget": "liebevoll",
-    "exampleDe": "Der Geburtstagstisch war von den Freunden sehr liebevoll dekoriert worden.",
-    "exampleEn": "The birthday table had been very affectionately decorated by the friends.",
+    "exampleDe": "Meine Mutter hat das Geschenk sehr liebevoll verpackt.",
+    "exampleEn": "My mother wrapped the gift very lovingly.",
     "anatomy": {
       "ipa": "[ˈliːbəˌfɔl]",
       "caseGovernanceNote": "Adjektiv mit regelmäßigen Endungen nach bestimmtem, unbestimmtem und ohne Artikel.",
@@ -23559,8 +23559,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Verb · reflexiv mit Präposition",
     "translation": "to look forward to (auf) / to be glad about (über)",
     "highlightTarget": "freue mich",
-    "exampleDe": "Ich freue mich darauf, dich bald persönlich kennenzulernen.",
-    "exampleEn": "I am looking forward to getting to know you in person soon.",
+    "exampleDe": "Ich freue mich sehr auf deine Party am Samstag!",
+    "exampleEn": "I am really looking forward to your party on Saturday!",
     "anatomy": {
       "ipa": "[zɪç ˈfʁɔɪ̯ən]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat sich gefreut). · Rektion: auf + Akk, über + Akk",
@@ -23642,8 +23642,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Feminin · Emotion",
     "translation": "enthusiasm · excitement · passion",
     "highlightTarget": "Begeisterung",
-    "exampleDe": "Mit großer Begeisterung erzählte er von seinem Ingenieurstudium in Deutschland.",
-    "exampleEn": "With great enthusiasm, he spoke about his engineering studies in Germany.",
+    "exampleDe": "Sie hat mit großer Begeisterung von dem Konzert erzählt.",
+    "exampleEn": "She talked about the concert with great enthusiasm.",
     "anatomy": {
       "ipa": "[bəˈɡaɪ̯stəʁʊŋ]",
       "caseGovernanceNote": "Die Nomen. Endung -ung = IMMER feminin: die Begeisterung. Genitiv Singular: 'der Begeisterung', Plural: '—'.",
@@ -23702,8 +23702,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Maskulin · Ausruf",
     "translation": "madness · insanity · amazing! / incredible! (colloquial)",
     "highlightTarget": "Wahnsinn",
-    "exampleDe": "Du hast die Prüfung mit 100 Punkten bestanden? Das ist ja der absolute Wahnsinn!",
-    "exampleEn": "You passed the exam with 100 points? That is absolutely incredible!",
+    "exampleDe": "Du hast die Prüfung bestanden? Das ist ja Wahnsinn!",
+    "exampleEn": "You passed the exam? That is amazing!",
     "anatomy": {
       "ipa": "[ˈvaːnˌzɪn]",
       "caseGovernanceNote": "Der Nomen. Abstraktes Maskulinum: der Wahnsinn, der Unsinn. Genitiv Singular: 'des Wahnsinns', Plural: '—'.",
@@ -23763,8 +23763,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Feminin · Emotion",
     "translation": "disappointment · disillusionment",
     "highlightTarget": "Enttäuschung",
-    "exampleDe": "Die schlechte Note war für ihn eine große persönliche Enttäuschung.",
-    "exampleEn": "The poor grade was a great personal disappointment for him.",
+    "exampleDe": "Die Absage war für mich eine große Enttäuschung.",
+    "exampleEn": "The rejection was a big disappointment for me.",
     "anatomy": {
       "ipa": "[ɛntˈtɔɪ̯ʃʊŋ]",
       "caseGovernanceNote": "Die Nomen. Endung -ung = IMMER feminin: die Enttäuschung. Genitiv Singular: 'der Enttäuschung', Plural: 'die Enttäuschungen'.",
@@ -23822,8 +23822,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Verb · reflexiv · unregelmäßig",
     "translation": "to argue · to quarrel · to fight (verbally)",
     "highlightTarget": "streiten",
-    "exampleDe": "Es lohnt sich nicht, sich über Kleinigkeiten zu streiten.",
-    "exampleEn": "It is not worth arguing over minor details.",
+    "exampleDe": "Die Kinder streiten manchmal über das Spielzeug.",
+    "exampleEn": "The children sometimes argue about the toys.",
     "anatomy": {
       "ipa": "[ˈʃtʁaɪ̯tn̩]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat gestritten). · Rektion: mit + Dat streiten, über + Akk streiten",
@@ -23905,8 +23905,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Feminin",
     "translation": "mood · atmosphere · ambiance",
     "highlightTarget": "Stimmung",
-    "exampleDe": "Auf der Abschlussfeier herrschte eine wunderbar gelöste und fröhliche Stimmung.",
-    "exampleEn": "At the graduation party, a wonderfully relaxed and cheerful atmosphere prevailed.",
+    "exampleDe": "Auf der Party war eine sehr gute Stimmung.",
+    "exampleEn": "There was a very good atmosphere at the party.",
     "anatomy": {
       "ipa": "[ˈʃtɪmʊŋ]",
       "caseGovernanceNote": "Die Nomen. Endung -ung = IMMER feminin: die Stimmung. Genitiv Singular: 'der Stimmung', Plural: 'die Stimmungen'.",
@@ -23967,8 +23967,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Feminin · Phonetik",
     "translation": "stress · accent · emphasis (in pronunciation)",
     "highlightTarget": "Betonung",
-    "exampleDe": "Im Deutschen liegt die Betonung meistens auf der ersten Silbe des Wortstamms.",
-    "exampleEn": "In German, the stress usually lies on the first syllable of the word stem.",
+    "exampleDe": "Bei diesem Wort liegt die Betonung am Anfang.",
+    "exampleEn": "In this word, the stress is at the beginning.",
     "anatomy": {
       "ipa": "[bəˈtoːnʊŋ]",
       "caseGovernanceNote": "Die Nomen. Endung -ung = IMMER feminin: die Betonung. Genitiv Singular: 'der Betonung', Plural: 'die Betonungen'.",
@@ -24027,8 +24027,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Redemittel · Intuition",
     "translation": "to have a strange / funny feeling · to feel uneasy",
     "highlightTarget": "komisches Gefühl",
-    "exampleDe": "Ich hatte von Anfang an ein komisches Gefühl bei diesem Angebot.",
-    "exampleEn": "I had a strange feeling from the beginning about this offer.",
+    "exampleDe": "Ich habe bei dieser Sache ein komisches Gefühl.",
+    "exampleEn": "I have a strange feeling about this matter.",
     "anatomy": {
       "ipa": "[aɪ̯n ˈkoːmɪʃəs ɡəˈfyːl ˈhaːbn̩]",
       "caseGovernanceNote": "Feste Wendung / Redemittel für Alltag und B1-Prüfung. Struktur: 'ein komisches Gefühl bei der Sache haben'.",
@@ -24056,22 +24056,22 @@ export const RAW_CARDS_DATA: VocabCard[] = [
       "casePattern": "Feste Wendung im Kontext",
       "registerLabel": "Alltag & Gespräch",
       "formalVariant": {
-        "textDe": "In formellem Kontext: ein komisches Gefühl haben",
-        "textEn": "In formal context: to have a strange / funny feeling · to feel uneasy",
-        "contextNote": "B1 Prüfung & Gespräch"
+        "textDe": "Ich habe bei diesem Vertrag leider ein komisches Gefühl.",
+        "textEn": "Unfortunately, I have an uneasy feeling about this contract.",
+        "contextNote": "Formell & im Gespräch"
       },
       "informalVariant": {
-        "textDe": "Im Alltag: ein komisches Gefühl haben",
-        "textEn": "In daily life: to have a strange / funny feeling · to feel uneasy",
-        "contextNote": "Umgangssprachlich"
+        "textDe": "Ich habe da irgendwie ein komisches Gefühl.",
+        "textEn": "I somehow have a funny feeling about this.",
+        "contextNote": "Alltag & Freunde"
       },
       "miniDialog": {
         "speakerA": "Person A",
-        "promptDe": "Warum hast du den Mietvertrag doch nicht unterschrieben?",
-        "promptEn": "What do you say about to have a strange / funny feeling · to feel uneasy?",
+        "promptDe": "Warum willst du das Auto nicht kaufen?",
+        "promptEn": "Why don't you want to buy the car?",
         "speakerB": "Person B",
-        "replyDe": "Der Vermieter verlangte Barzahlung ohne Quittung – da hatte ich ein komisches Gefühl.",
-        "replyEn": "That is right: to have a strange / funny feeling · to feel uneasy!"
+        "replyDe": "Es ist zu billig – da habe ich ein komisches Gefühl.",
+        "replyEn": "It is too cheap – I have a funny feeling about that."
       }
     }
   },
@@ -24084,8 +24084,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Adjektiv",
     "translation": "dissatisfied · discontented · unhappy",
     "highlightTarget": "unzufrieden",
-    "exampleDe": "Der Kunde war mit der Reparatur seines Autos unzufrieden und beschwerte sich.",
-    "exampleEn": "The customer was dissatisfied with the repair of his car and complained.",
+    "exampleDe": "Ich bin mit meinem neuen Handy sehr unzufrieden.",
+    "exampleEn": "I am very dissatisfied with my new phone.",
     "anatomy": {
       "ipa": "[ˈʊntsuːˌfʁiːdn̩]",
       "caseGovernanceNote": "Adjektiv mit regelmäßigen Endungen nach bestimmtem, unbestimmtem und ohne Artikel.",
@@ -24145,8 +24145,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Partizipiales Adjektiv",
     "translation": "to be friends with (+ Dativ)",
     "highlightTarget": "befreundet",
-    "exampleDe": "Wir sind seit dem ersten Semester an der Universität eng miteinander befreundet.",
-    "exampleEn": "We have been closely friends with each other since the first semester at university.",
+    "exampleDe": "Ich bin schon lange mit Lisa befreundet.",
+    "exampleEn": "I have been friends with Lisa for a long time.",
     "anatomy": {
       "ipa": "[bəˈfʁɔɪ̯ndət zaɪ̯n]",
       "caseGovernanceNote": "Adjektiv mit regelmäßigen Endungen nach bestimmtem, unbestimmtem und ohne Artikel.",
@@ -24206,8 +24206,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Adjektiv",
     "translation": "accurate · neat · meticulous · exact",
     "highlightTarget": "akkurat",
-    "exampleDe": "Sie arbeitet immer sehr akkurat und achtet auf jedes Detail.",
-    "exampleEn": "She always works very accurately and pays attention to every detail.",
+    "exampleDe": "Sie arbeitet im Büro immer sehr akkurat.",
+    "exampleEn": "She always works very accurately in the office.",
     "anatomy": {
       "ipa": "[ˈakuˌʁaːt]",
       "caseGovernanceNote": "Adjektiv mit regelmäßigen Endungen nach bestimmtem, unbestimmtem und ohne Artikel.",
@@ -24267,8 +24267,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Femininum",
     "translation": "sailing regatta · boat race",
     "highlightTarget": "Segelregatta",
-    "exampleDe": "Bei der Kieler Woche findet jedes Jahr eine weltberühmte Segelregatta statt.",
-    "exampleEn": "A world-famous sailing regatta takes place every year at Kiel Week.",
+    "exampleDe": "Im Sommer gibt es hier eine große Segelregatta.",
+    "exampleEn": "In summer there is a big sailing regatta here.",
     "anatomy": {
       "ipa": "[ˈzeːɡl̩ʁeˌɡata]",
       "caseGovernanceNote": "Die Nomen. Zusammensetzung mit Regatta (die Regatta, aus dem Italienischen): feminin. Genitiv Singular: 'der Segelregatta', Plural: 'die Segelregatten'.",
@@ -24326,8 +24326,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Neutrum",
     "translation": "sailing ship · sailboat",
     "highlightTarget": "Segelschiffe",
-    "exampleDe": "Auf der Ostsee kreuzen im Sommer viele majestätische Segelschiffe.",
-    "exampleEn": "Many majestic sailing ships cruise on the Baltic Sea in summer.",
+    "exampleDe": "Auf dem Meer sehen wir viele weiße Segelschiffe.",
+    "exampleEn": "On the sea we see many white sailing ships.",
     "anatomy": {
       "ipa": "[ˈzeːɡl̩ˌʃɪf]",
       "caseGovernanceNote": "Das Nomen. Zusammensetzung mit Schiff (das Schiff): immer Neutrum. Genitiv Singular: 'des Segelschiffs / Segelschiffes', Plural: 'die Segelschiffe'.",
@@ -24467,9 +24467,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "noun",
     "grammarLabel": "Nomen · Neutrum",
     "translation": "noun · substantive",
-    "highlightTarget": "Substantive",
-    "exampleDe": "Im Deutschen werden alle Substantive immer mit großem Anfangsbuchstaben geschrieben.",
-    "exampleEn": "In German, all nouns are always written with a capital initial letter.",
+    "highlightTarget": "Substantiv",
+    "exampleDe": "Auf Deutsch schreibt man jedes Substantiv groß.",
+    "exampleEn": "In German, you capitalize every noun.",
     "anatomy": {
       "ipa": "[ˈzʊpstantif]",
       "caseGovernanceNote": "Das Nomen. Grammatische Fachbegriffe aus dem Lateinischen auf -iv sind meist Neutrum (das Substantiv, das Adjektiv, das Pronomen). Genitiv Singular: 'des Substantivs', Plural: 'die Substantive'.",
@@ -24527,8 +24527,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Femininum",
     "translation": "event · function · organized gathering",
     "highlightTarget": "Veranstaltung",
-    "exampleDe": "Der Eintritt zu dieser kulturellen Veranstaltung ist für Studenten kostenlos.",
-    "exampleEn": "Admission to this cultural event is free for students.",
+    "exampleDe": "Die Veranstaltung beginnt heute Abend um 19 Uhr.",
+    "exampleEn": "The event starts tonight at 7 p.m.",
     "anatomy": {
       "ipa": "[fɛɐ̯ˈʔanʃtaltʊŋ]",
       "caseGovernanceNote": "Die Nomen. Endung -ung: immer zu 100 % feminin (die Veranstaltung, die Einladung, die Prüfung). Genitiv Singular: 'der Veranstaltung', Plural: 'die Veranstaltungen'.",
@@ -24589,7 +24589,7 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "translation": "to have · possess · (auxiliary) have",
     "highlightTarget": "Hast",
     "exampleDe": "Hast du Lust, am Wochenende ins Kino zu gehen?",
-    "exampleEn": "Do you feel like going to the cinema at the weekend?",
+    "exampleEn": "Do you feel like going to the cinema on the weekend?",
     "anatomy": {
       "ipa": "[ˈhaːbn̩]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat gehabt). · Rektion: haben + Akkusativ",
@@ -24670,8 +24670,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Maskulinum",
     "translation": "carpet · rug",
     "highlightTarget": "Teppich",
-    "exampleDe": "Auf dem Holzfußboden im Wohnzimmer liegt ein bunter Teppich.",
-    "exampleEn": "On the wooden floor in the living room lies a colorful rug.",
+    "exampleDe": "Unter dem Tisch liegt ein schöner Teppich.",
+    "exampleEn": "There is a nice carpet under the table.",
     "anatomy": {
       "ipa": "[ˈtɛpɪç]",
       "caseGovernanceNote": "Der Nomen. Endung -ich ist fast immer maskulin: der Teppich, der Kranich, der Bottich. Genitiv Singular: 'des Teppichs', Plural: 'die Teppiche'.",
@@ -24730,8 +24730,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen-Verb-Verbindung · Redewendung",
     "translation": "to draw a lesson · to learn from an experience",
     "highlightTarget": "eine Lehre ziehen",
-    "exampleDe": "Aus diesem Vorfall müssen wir eine Lehre ziehen.",
-    "exampleEn": "We must learn a lesson from this incident.",
+    "exampleDe": "Aus diesem Fehler muss ich eine Lehre ziehen.",
+    "exampleEn": "I have to learn a lesson from this mistake.",
     "anatomy": {
       "ipa": "[ˈaɪ̯nə ˈleːʁə ˈtsiːən]",
       "caseGovernanceNote": "Feste Wendung / Redemittel für Alltag und B1-Prüfung. Struktur: 'eine Lehre ziehen aus [Dativ]'.",
@@ -24757,22 +24757,22 @@ export const RAW_CARDS_DATA: VocabCard[] = [
       "casePattern": "Feste Wendung im Kontext",
       "registerLabel": "Alltag & Gespräch",
       "formalVariant": {
-        "textDe": "In formellem Kontext: eine Lehre ziehen (aus + Dat)",
-        "textEn": "In formal context: to draw a lesson · to learn from an experience",
-        "contextNote": "B1 Prüfung & Gespräch"
+        "textDe": "Wir müssen aus diesem Fehler eine Lehre ziehen.",
+        "textEn": "We must learn a lesson from this mistake.",
+        "contextNote": "Formell & im Gespräch"
       },
       "informalVariant": {
-        "textDe": "Im Alltag: eine Lehre ziehen (aus + Dat)",
-        "textEn": "In daily life: to draw a lesson · to learn from an experience",
-        "contextNote": "Umgangssprachlich"
+        "textDe": "Daraus muss ich jetzt eine Lehre ziehen.",
+        "textEn": "I have to learn a lesson from that now.",
+        "contextNote": "Alltag & Freunde"
       },
       "miniDialog": {
         "speakerA": "Person A",
-        "promptDe": "Das Projekt ist leider gescheitert.",
-        "promptEn": "What do you say about to draw a lesson · to learn from an experience?",
+        "promptDe": "Mein Handy ist kaputt, weil ich keine Hülle hatte.",
+        "promptEn": "My phone is broken because I didn't have a case.",
         "speakerB": "Person B",
-        "replyDe": "Kopf hoch! Das Wichtigste ist, dass wir eine wertvolle Lehre daraus ziehen.",
-        "replyEn": "That is right: to draw a lesson · to learn from an experience!"
+        "replyDe": "Aus diesem Fehler musst du eine Lehre ziehen.",
+        "replyEn": "You have to learn a lesson from this mistake."
       }
     }
   },
@@ -24784,9 +24784,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "adj",
     "grammarLabel": "Adjektiv",
     "translation": "classic · classical · traditional",
-    "highlightTarget": "klassisch",
-    "exampleDe": "Sie trägt gern klassische Kleidung, die nie aus der Mode kommt.",
-    "exampleEn": "She likes to wear classic clothing that never goes out of style.",
+    "highlightTarget": "klassische",
+    "exampleDe": "Ich höre am Abend gern klassische Musik.",
+    "exampleEn": "I like listening to classical music in the evening.",
     "anatomy": {
       "ipa": "[ˈklasɪʃ]",
       "caseGovernanceNote": "Adjektiv mit regelmäßigen Endungen nach bestimmtem, unbestimmtem und ohne Artikel.",
@@ -24847,7 +24847,7 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "translation": "present · in the process · at the same time · thereby",
     "highlightTarget": "dabei",
     "exampleDe": "Bist du bei dem Ausflug morgen auch dabei?",
-    "exampleEn": "We say: present · in the process · at the same time · thereby.",
+    "exampleEn": "Are you joining the trip tomorrow too?",
     "anatomy": {
       "ipa": "[daˈbaɪ̯]",
       "caseGovernanceNote": "Pronominaladverb / Partikel. Bestimmt die Satzstellung (Verb am Ende bei Nebensatz bzw. Inversion bei Adverbien).",
@@ -24869,14 +24869,14 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "connDetails": {
       "connectorClass": "Konjunktionaladverb (Inversion)",
       "verbPositionRule": "Position 1 + Verb + Subjekt (Inversion)",
-      "hauptsatzFirstDe": "Bist du bei dem Ausflug morgen auch dabei?",
-      "hauptsatzFirstEn": "We say: present · in the process · at the same time · thereby.",
-      "nebensatzFirstDe": "Dabei es so ist, handeln wir.",
-      "nebensatzFirstEn": "Present · in the process · at the same time · thereby, we take action.",
+      "hauptsatzFirstDe": "Wir machen morgen einen Ausflug. Bist du auch dabei?",
+      "hauptsatzFirstEn": "We are going on a trip tomorrow. Are you coming too?",
+      "nebensatzFirstDe": "Ich koche das Essen, dabei höre ich gern Musik.",
+      "nebensatzFirstEn": "I cook the food; while doing so, I like listening to music.",
       "contrastPair": {
         "partnerWord": "trotzdem / deshalb",
-        "partnerRule": "verändert die Satzstellung",
-        "partnerExample": "Es ist so; deshalb handeln wir."
+        "partnerRule": "verändert die Satzstellung (Inversion)",
+        "partnerExample": "Es regnet heute; trotzdem gehen wir spazieren."
       }
     }
   },
@@ -24889,8 +24889,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Verb · trennbar · regelmäßig",
     "translation": "to try out · test · give something a go",
     "highlightTarget": "ausprobieren",
-    "exampleDe": "Man muss neue Ideen einfach mutig ausprobieren.",
-    "exampleEn": "One simply has to try out new ideas courageously.",
+    "exampleDe": "Ich möchte heute ein neues Rezept ausprobieren.",
+    "exampleEn": "I would like to try out a new recipe today.",
     "anatomy": {
       "ipa": "[ˈaʊ̯spʁoˌbiːʁən]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat ausprobiert). · Rektion: etwas (Akk) ausprobieren",
@@ -24972,8 +24972,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Temporales Adverb",
     "translation": "long ago · already for a long time · far from",
     "highlightTarget": "längst",
-    "exampleDe": "Sie hätte längst zu Hause sein müssen.",
-    "exampleEn": "We say: long ago · already for a long time · far from.",
+    "exampleDe": "Mein Freund ist längst nach Hause gegangen.",
+    "exampleEn": "My friend went home a long time ago.",
     "anatomy": {
       "ipa": "[lɛŋst]",
       "caseGovernanceNote": "Adverb der Zeit. Bestimmt die Satzstellung (Verb am Ende bei Nebensatz bzw. Inversion bei Adverbien).",
@@ -24995,14 +24995,14 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "connDetails": {
       "connectorClass": "Konjunktionaladverb (Inversion)",
       "verbPositionRule": "Position 1 + Verb + Subjekt (Inversion)",
-      "hauptsatzFirstDe": "Sie hätte längst zu Hause sein müssen.",
-      "hauptsatzFirstEn": "We say: long ago · already for a long time · far from.",
-      "nebensatzFirstDe": "Längst es so ist, handeln wir.",
-      "nebensatzFirstEn": "Long ago · already for a long time · far from, we take action.",
+      "hauptsatzFirstDe": "Mein Freund ist längst nach Hause gegangen.",
+      "hauptsatzFirstEn": "My friend went home a long time ago.",
+      "nebensatzFirstDe": "Längst hat der Film im Kino angefangen.",
+      "nebensatzFirstEn": "The movie at the cinema started a long time ago.",
       "contrastPair": {
-        "partnerWord": "trotzdem / deshalb",
-        "partnerRule": "verändert die Satzstellung",
-        "partnerExample": "Es ist so; deshalb handeln wir."
+        "partnerWord": "schon / gerade",
+        "partnerRule": "Zeitadverb im Satz",
+        "partnerExample": "Der Zug ist schon vor zehn Minuten abgefahren."
       }
     }
   },
@@ -25015,8 +25015,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Femininum",
     "translation": "variant · variation · alternative version",
     "highlightTarget": "Varianten",
-    "exampleDe": "Für die Reiseroute gibt es zwei günstige Varianten: mit dem Zug oder mit dem Bus.",
-    "exampleEn": "There are two affordable options for the travel itinerary: by train or by bus.",
+    "exampleDe": "Für unsere Reise gibt es zwei gute Varianten.",
+    "exampleEn": "There are two good options for our trip.",
     "anatomy": {
       "ipa": "[vaˈʁi̯antə]",
       "caseGovernanceNote": "Die Nomen. Wörter auf -e sind zu 90 % feminin (die Variante, die Sprache, die Reise). Genitiv Singular: 'der Variante', Plural: 'die Varianten'.",
@@ -25076,8 +25076,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Präposition mit Dativ",
     "translation": "except · apart from · besides · out of",
     "highlightTarget": "außer",
-    "exampleDe": "Niemand wusste die Antwort außer ihm (Dat).",
-    "exampleEn": "We say: except · apart from · besides · out of.",
+    "exampleDe": "Alle Freunde kommen zur Party, außer meinem Bruder.",
+    "exampleEn": "All friends are coming to the party, except my brother.",
     "anatomy": {
       "ipa": "[ˈaʊ̯sɐ]",
       "caseGovernanceNote": "Präposition (Dativ). Bestimmt die Satzstellung (Verb am Ende bei Nebensatz bzw. Inversion bei Adverbien).",
@@ -25099,14 +25099,14 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "connDetails": {
       "connectorClass": "Konjunktionaladverb (Inversion)",
       "verbPositionRule": "Position 1 + Verb + Subjekt (Inversion)",
-      "hauptsatzFirstDe": "Niemand wusste die Antwort außer ihm (Dat).",
-      "hauptsatzFirstEn": "We say: except · apart from · besides · out of.",
-      "nebensatzFirstDe": "Außer (+ dat) es so ist, handeln wir.",
-      "nebensatzFirstEn": "Except · apart from · besides · out of, we take action.",
+      "hauptsatzFirstDe": "Alle Freunde kommen zur Party, außer meinem Bruder.",
+      "hauptsatzFirstEn": "All friends are coming to the party, except my brother.",
+      "nebensatzFirstDe": "Außer mir war heute niemand im Büro.",
+      "nebensatzFirstEn": "Except for me, nobody was in the office today.",
       "contrastPair": {
-        "partnerWord": "trotzdem / deshalb",
-        "partnerRule": "verändert die Satzstellung",
-        "partnerExample": "Es ist so; deshalb handeln wir."
+        "partnerWord": "ohne / mit",
+        "partnerRule": "Präposition mit festem Kasus",
+        "partnerExample": "Ohne meinen Regenschirm gehe ich heute nicht raus."
       }
     }
   },
@@ -25120,7 +25120,7 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "translation": "even (emphasizing something surprising or unexpected)",
     "highlightTarget": "sogar",
     "exampleDe": "Er spricht vier Sprachen, sogar fließend Japanisch.",
-    "exampleEn": "We say: even (emphasizing something surprising or unexpected).",
+    "exampleEn": "He speaks four languages, even fluent Japanese.",
     "anatomy": {
       "ipa": "[zoˈɡaːɐ̯]",
       "caseGovernanceNote": "Fokuspartikel. Bestimmt die Satzstellung (Verb am Ende bei Nebensatz bzw. Inversion bei Adverbien).",
@@ -25143,13 +25143,13 @@ export const RAW_CARDS_DATA: VocabCard[] = [
       "connectorClass": "Konjunktionaladverb (Inversion)",
       "verbPositionRule": "Position 1 + Verb + Subjekt (Inversion)",
       "hauptsatzFirstDe": "Er spricht vier Sprachen, sogar fließend Japanisch.",
-      "hauptsatzFirstEn": "We say: even (emphasizing something surprising or unexpected).",
-      "nebensatzFirstDe": "Sogar es so ist, handeln wir.",
-      "nebensatzFirstEn": "Even (emphasizing something surprising or unexpected), we take action.",
+      "hauptsatzFirstEn": "He speaks four languages, even fluent Japanese.",
+      "nebensatzFirstDe": "Alle haben gelacht, sogar unser strenger Lehrer.",
+      "nebensatzFirstEn": "Everyone laughed, even our strict teacher.",
       "contrastPair": {
-        "partnerWord": "trotzdem / deshalb",
-        "partnerRule": "verändert die Satzstellung",
-        "partnerExample": "Es ist so; deshalb handeln wir."
+        "partnerWord": "auch / besonders",
+        "partnerRule": "hebt etwas Überraschendes hervor",
+        "partnerExample": "Am Sonntag hat es geschneit, und auch heute ist es kalt."
       }
     }
   },
@@ -25162,8 +25162,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Femininum",
     "translation": "registration · enrollment · sign-up · check-in desk",
     "highlightTarget": "Anmeldung",
-    "exampleDe": "Bitte bringen Sie zur Anmeldung Ihren Personalausweis und den Mietvertrag mit.",
-    "exampleEn": "Please bring your ID card and rental agreement to registration.",
+    "exampleDe": "Bitte bringen Sie Ihren Pass zur Anmeldung mit.",
+    "exampleEn": "Please bring your passport to registration.",
     "anatomy": {
       "ipa": "[ˈanˌmɛldʊŋ]",
       "caseGovernanceNote": "Die Nomen. Endung -ung: immer zu 100 % feminin (die Anmeldung). Genitiv Singular: 'der Anmeldung', Plural: 'die Anmeldungen'.",
@@ -25224,8 +25224,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Pronominaladverb",
     "translation": "for it · in favor of that · in exchange for it · on the other hand",
     "highlightTarget": "dafür",
-    "exampleDe": "Wer ist für das Projekt? Fast alle sind dafür.",
-    "exampleEn": "We say: for it · in favor of that · in exchange for it · on the other hand.",
+    "exampleDe": "Wir machen am Samstag eine Party. Alle sind dafür.",
+    "exampleEn": "We are having a party on Saturday. Everyone is in favor of it.",
     "anatomy": {
       "ipa": "[daˈfyːɐ̯]",
       "caseGovernanceNote": "Pronominaladverb. Bestimmt die Satzstellung (Verb am Ende bei Nebensatz bzw. Inversion bei Adverbien).",
@@ -25247,14 +25247,14 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "connDetails": {
       "connectorClass": "Konjunktionaladverb (Inversion)",
       "verbPositionRule": "Position 1 + Verb + Subjekt (Inversion)",
-      "hauptsatzFirstDe": "Wer ist für das Projekt? Fast alle sind dafür.",
-      "hauptsatzFirstEn": "We say: for it · in favor of that · in exchange for it · on the other hand.",
-      "nebensatzFirstDe": "Dafür es so ist, handeln wir.",
-      "nebensatzFirstEn": "For it · in favor of that · in exchange for it · on the other hand, we take action.",
+      "hauptsatzFirstDe": "Wir machen am Samstag eine Party. Alle sind dafür.",
+      "hauptsatzFirstEn": "We are having a party on Saturday. Everyone is in favor of it.",
+      "nebensatzFirstDe": "Das Zimmer ist klein, dafür ist es sehr billig.",
+      "nebensatzFirstEn": "The room is small; in return, it is very cheap.",
       "contrastPair": {
-        "partnerWord": "trotzdem / deshalb",
-        "partnerRule": "verändert die Satzstellung",
-        "partnerExample": "Es ist so; deshalb handeln wir."
+        "partnerWord": "dagegen / trotzdem",
+        "partnerRule": "Verbindung zweier Hauptsätze",
+        "partnerExample": "Das Wetter ist schlecht; trotzdem gehen wir raus."
       }
     }
   },
@@ -25268,7 +25268,7 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "translation": "stay · residence · stopover (train)",
     "highlightTarget": "Aufenthalt",
     "exampleDe": "Der ICE hat in Hannover fünf Minuten Aufenthalt.",
-    "exampleEn": "The ICE train has a five-minute stopover in Hanover.",
+    "exampleEn": "The ICE train has a five-minute stop in Hanover.",
     "anatomy": {
       "ipa": "[ˈaʊ̯fʔɛntˌhalt]",
       "caseGovernanceNote": "Der Nomen. Zusammensetzung mit Halt (der Halt): maskulin. Genitiv Singular: 'des Aufenthalts / Aufenthaltes', Plural: 'die Aufenthalte'.",
@@ -25328,8 +25328,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Partizipiales Adjektiv",
     "translation": "grown-up · adult · mature",
     "highlightTarget": "erwachsen",
-    "exampleDe": "Wenn Kinder 18 Jahre alt werden, sind sie in Deutschland volljährig und erwachsen.",
-    "exampleEn": "When children turn 18, they are of legal age and adult in Germany.",
+    "exampleDe": "Mit 18 Jahren ist man in Deutschland erwachsen.",
+    "exampleEn": "At 18 years old, you are an adult in Germany.",
     "anatomy": {
       "ipa": "[ɛɐ̯ˈvaksn̩]",
       "caseGovernanceNote": "Adjektiv mit regelmäßigen Endungen nach bestimmtem, unbestimmtem und ohne Artikel.",
@@ -25390,8 +25390,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Neutrum",
     "translation": "festival · celebration · party · feast",
     "highlightTarget": "Fest",
-    "exampleDe": "Im Sommer feiert das ganze Viertel ein großes multikulturelles Fest auf dem Marktplatz.",
-    "exampleEn": "In summer the whole quarter celebrates a big multicultural festival on the marketplace.",
+    "exampleDe": "Im Sommer feiern wir ein großes Fest im Garten.",
+    "exampleEn": "In summer we celebrate a big festival in the garden.",
     "anatomy": {
       "ipa": "[fɛst]",
       "caseGovernanceNote": "Das Nomen. Einsilbige Neutra: das Fest, das Zelt, das Brot. Genitiv Singular: 'des Fests / Festes', Plural: 'die Feste'.",
@@ -25452,8 +25452,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Femininum",
     "translation": "housewarming party",
     "highlightTarget": "Einweihungsparty",
-    "exampleDe": "Nach dem Umzug luden wir alle Nachbarn und Freunde zu einer fröhlichen Einweihungsparty ein.",
-    "exampleEn": "After the move we invited all neighbors and friends to a cheerful housewarming party.",
+    "exampleDe": "Wir haben alle Freunde zu unserer Einweihungsparty eingeladen.",
+    "exampleEn": "We invited all our friends to our housewarming party.",
     "anatomy": {
       "ipa": "[ˈaɪ̯nvaɪ̯ʊŋsˌpaːɐ̯ti]",
       "caseGovernanceNote": "Die Nomen. Zusammensetzung mit Party (die Party, aus dem Englischen): immer feminin. Genitiv Singular: 'der Einweihungsparty', Plural: 'die Einweihungspartys'.",
@@ -25512,8 +25512,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Verb · untrennbar · regelmäßig",
     "translation": "to change · alter · modify · (reflexiv) to change oneself / evolve",
     "highlightTarget": "verändern",
-    "exampleDe": "Traditionen verändern sich im Laufe der Generationen.",
-    "exampleEn": "Traditions change over the course of generations.",
+    "exampleDe": "Wir möchten unser Wohnzimmer ein bisschen verändern.",
+    "exampleEn": "We would like to change our living room a little.",
     "anatomy": {
       "ipa": "[fɛɐ̯ˈʔɛndɐn]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat verändert). · Rektion: etwas (Akk) verändern",
@@ -25594,8 +25594,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Partizipiales Adjektiv",
     "translation": "disappointed · disillusioned",
     "highlightTarget": "enttäuscht",
-    "exampleDe": "Die Kinder waren sehr enttäuscht, als das Sommerfest wegen des Regens ausfiel.",
-    "exampleEn": "The children were very disappointed when the summer festival was cancelled due to rain.",
+    "exampleDe": "Die Kinder sind enttäuscht, weil es heute regnet.",
+    "exampleEn": "The children are disappointed because it is raining today.",
     "anatomy": {
       "ipa": "[ɛntˈtɔɪ̯ʃt]",
       "caseGovernanceNote": "Adjektiv mit regelmäßigen Endungen nach bestimmtem, unbestimmtem und ohne Artikel.",
@@ -25737,8 +25737,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Femininum",
     "translation": "wedding · marriage celebration",
     "highlightTarget": "Hochzeit",
-    "exampleDe": "Zur Hochzeit schenkt man dem Brautpaar traditionell Geld oder nützliche Dinge für die gemeinsame Wohnung.",
-    "exampleEn": "For the wedding, one traditionally gifts the bridal couple money or useful things for their shared flat.",
+    "exampleDe": "Wir gehen am Samstag auf eine schöne Hochzeit.",
+    "exampleEn": "We are going to a nice wedding on Saturday.",
     "anatomy": {
       "ipa": "[ˈhɔxˌtsaɪ̯t]",
       "caseGovernanceNote": "Die Nomen. Zusammensetzung mit Zeit (die Zeit): immer feminin. Genitiv Singular: 'der Hochzeit', Plural: 'die Hochzeiten'.",
@@ -25798,9 +25798,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "noun",
     "grammarLabel": "Nomen · Maskulinum",
     "translation": "stork (traditional symbol of childbirth and spring)",
-    "highlightTarget": "Holzstorch",
-    "exampleDe": "In deutschen Dörfern stellt man bei einer Geburt oft einen Holzstorch mit einer Windel vor das Haus.",
-    "exampleEn": "In German villages, a wooden stork with a diaper is often placed in front of the house when a baby is born.",
+    "highlightTarget": "Storch",
+    "exampleDe": "Auf dem Dach sitzt ein großer weißer Storch.",
+    "exampleEn": "A big white stork is sitting on the roof.",
     "anatomy": {
       "ipa": "[ʃtɔʁç]",
       "caseGovernanceNote": "Der Nomen. Einsilbige Maskulina: der Storch, der Hund, der Wolf. Genitiv Singular: 'des Storchs / Storches', Plural: 'die Störche'.",
@@ -25857,8 +25857,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Verb · regelmäßig",
     "translation": "to congratulate",
     "highlightTarget": "gratuliere",
-    "exampleDe": "Wir gratulieren Ihnen zur bestandenen Deutschprüfung!",
-    "exampleEn": "We congratulate you on passing your German exam!",
+    "exampleDe": "Ich gratuliere dir herzlich zum Geburtstag!",
+    "exampleEn": "Happy birthday to you!",
     "anatomy": {
       "ipa": "[ɡʁatuˈliːʁən]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat gratuliert). · Rektion: jemandem (Dat) zu + Dat gratulieren",
@@ -26022,8 +26022,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Maskulinum",
     "translation": "passenger · commuter · traveler",
     "highlightTarget": "Fahrgäste",
-    "exampleDe": "Die Durchsage bat alle Fahrgäste, beim Einsteigen zurückzubleiben.",
-    "exampleEn": "The announcement asked all passengers to stand back when boarding.",
+    "exampleDe": "Viele Fahrgäste warten am Morgen auf den Bus.",
+    "exampleEn": "Many passengers wait for the bus in the morning.",
     "anatomy": {
       "ipa": "[ˈfaːɐ̯ˌɡast]",
       "caseGovernanceNote": "Der Nomen. Zusammensetzung mit Gast (der Gast): maskulin. Genitiv Singular: 'des Fahrgastes / Fahrgasts', Plural: 'die Fahrgäste'.",
@@ -26083,8 +26083,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Adjektiv · Adverb",
     "translation": "lifelong · for life · throughout one's life",
     "highlightTarget": "lebenslang",
-    "exampleDe": "Sie versprachen sich bei der Trauung lebenslange Treue.",
-    "exampleEn": "They promised each other lifelong fidelity at the wedding ceremony.",
+    "exampleDe": "Viele Menschen möchten lebenslang fit und gesund bleiben.",
+    "exampleEn": "Many people want to stay fit and healthy for life.",
     "anatomy": {
       "ipa": "[ˈleːbn̩sˌlaŋ]",
       "caseGovernanceNote": "Adjektiv mit regelmäßigen Endungen nach bestimmtem, unbestimmtem und ohne Artikel.",
@@ -26143,7 +26143,7 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "phrase",
     "grammarLabel": "Kollokation",
     "translation": "permanent job · secure employment",
-    "highlightTarget": "Job",
+    "highlightTarget": "festen Job",
     "exampleDe": "Nach der Ausbildung hat er sofort einen festen Job bekommen.",
     "exampleEn": "After his apprenticeship he immediately got a permanent job.",
     "anatomy": {
@@ -26171,22 +26171,22 @@ export const RAW_CARDS_DATA: VocabCard[] = [
       "casePattern": "Feste Wendung im Kontext",
       "registerLabel": "Alltag & Gespräch",
       "formalVariant": {
-        "textDe": "In formellem Kontext: fester Job",
-        "textEn": "In formal context: permanent job · secure employment",
-        "contextNote": "B1 Prüfung & Gespräch"
+        "textDe": "Nach dem Studium hat sie einen festen Job gefunden.",
+        "textEn": "After her studies, she found a permanent job.",
+        "contextNote": "Formell & im Gespräch"
       },
       "informalVariant": {
-        "textDe": "Im Alltag: fester Job",
-        "textEn": "In daily life: permanent job · secure employment",
-        "contextNote": "Umgangssprachlich"
+        "textDe": "Super, ich habe jetzt endlich einen festen Job!",
+        "textEn": "Great, I finally have a permanent job now!",
+        "contextNote": "Alltag & Freunde"
       },
       "miniDialog": {
         "speakerA": "Person A",
-        "promptDe": "Arbeitest du noch als Praktikant?",
-        "promptEn": "What do you say about permanent job · secure employment?",
+        "promptDe": "Hast du jetzt eine neue Arbeit?",
+        "promptEn": "Do you have a new job now?",
         "speakerB": "Person B",
-        "replyDe": "Nein, mein Chef hat mir endlich einen festen Job angeboten!",
-        "replyEn": "That is right: permanent job · secure employment!"
+        "replyDe": "Ja, mein Chef hat mir endlich einen festen Job gegeben!",
+        "replyEn": "Yes, my boss finally gave me a permanent job!"
       }
     }
   },
@@ -26198,9 +26198,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "adj",
     "grammarLabel": "Adjektiv",
     "translation": "firm · solid · fixed · steady · permanent",
-    "highlightTarget": "fest",
-    "exampleDe": "Wir haben für die Hochzeitsfeier einen festen Termin im August vereinbart.",
-    "exampleEn": "We agreed on a fixed date in August for the wedding celebration.",
+    "highlightTarget": "festen",
+    "exampleDe": "Wir haben schon einen festen Termin für die Party.",
+    "exampleEn": "We already have a fixed date for the party.",
     "anatomy": {
       "ipa": "[fɛst]",
       "caseGovernanceNote": "Adjektiv mit regelmäßigen Endungen nach bestimmtem, unbestimmtem und ohne Artikel.",
@@ -26260,9 +26260,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "verb",
     "grammarLabel": "Verb · reflexiv · regelmäßig",
     "translation": "to separate · part · split up · divorce",
-    "highlightTarget": "trennen",
-    "exampleDe": "In Deutschland trennen die Bürger ihren Müll sorgfältig nach Papier, Plastik und Biomüll.",
-    "exampleEn": "In Germany, citizens carefully separate their waste by paper, plastic, and organic waste.",
+    "highlightTarget": "getrennt",
+    "exampleDe": "Meine Freunde haben sich leider letztes Jahr getrennt.",
+    "exampleEn": "Unfortunately, my friends broke up last year.",
     "anatomy": {
       "ipa": "[ˈtʁɛnən]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat sich getrennt). · Rektion: sich von + Dat trennen, etwas (Akk) trennen",
@@ -26344,8 +26344,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Partizipiales Adjektiv",
     "translation": "borrowed · checked out (book/costume)",
     "highlightTarget": "ausgeliehen",
-    "exampleDe": "Für das Kostümfest hatte er sich einen Frack in einem Kostümverleih ausgeliehen.",
-    "exampleEn": "For the costume party he had borrowed a tailcoat from a costume rental shop.",
+    "exampleDe": "Ich habe ein interessantes Buch in der Bibliothek ausgeliehen.",
+    "exampleEn": "I borrowed an interesting book from the library.",
     "anatomy": {
       "ipa": "[ˈaʊ̯sɡəˌliːən]",
       "caseGovernanceNote": "Adjektiv mit regelmäßigen Endungen nach bestimmtem, unbestimmtem und ohne Artikel.",
@@ -26404,9 +26404,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "verb",
     "grammarLabel": "Verb · trennbar · regelmäßig",
     "translation": "to notice · determine · realize · state",
-    "highlightTarget": "feststellen",
-    "exampleDe": "Ich musste leider feststellen, dass der Laden schon geschlossen hatte.",
-    "exampleEn": "Unfortunately, I had to realize that the shop was already closed.",
+    "highlightTarget": "festgestellt",
+    "exampleDe": "Zu Hause habe ich festgestellt, dass meine Brille fehlt.",
+    "exampleEn": "At home I realized that my glasses are missing.",
     "anatomy": {
       "ipa": "[ˈfɛstˌʃtɛlən]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat festgestellt). · Rektion: feststellen, dass...",
@@ -26488,8 +26488,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Maskulinum",
     "translation": "wedding day · wedding anniversary",
     "highlightTarget": "Hochzeitstag",
-    "exampleDe": "Zu ihrem zehnten Hochzeitstag überraschte er seine Frau mit einem romantischen Wochenendausflug nach Paris.",
-    "exampleEn": "For their tenth wedding anniversary, he surprised his wife with a romantic weekend trip to Paris.",
+    "exampleDe": "Meine Eltern feiern heute ihren zehnten Hochzeitstag.",
+    "exampleEn": "My parents are celebrating their tenth wedding anniversary today.",
     "anatomy": {
       "ipa": "[ˈhɔxˌtsaɪ̯tstaːk]",
       "caseGovernanceNote": "Der Nomen. Zusammensetzung mit Tag (der Tag): immer maskulin. Genitiv Singular: 'des Hochzeitstags / Hochzeitstages', Plural: 'die Hochzeitstage'.",
@@ -26549,8 +26549,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Verb · untrennbar · unregelmäßig",
     "translation": "to pass by · elapse · fly by (time)",
     "highlightTarget": "vergeht",
-    "exampleDe": "Die Zeit vergeht wie im Flug, wenn man gute Freunde trifft.",
-    "exampleEn": "Time flies when meeting good friends.",
+    "exampleDe": "Die Zeit im Urlaub vergeht immer viel zu schnell.",
+    "exampleEn": "Time on vacation always passes much too fast.",
     "anatomy": {
       "ipa": "[fɛɐ̯ˈɡeːən]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'sein' (ist vergangen). · Rektion: die Zeit vergeht",
@@ -26631,8 +26631,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Maskulinum",
     "translation": "retiree · pensioner · senior citizen",
     "highlightTarget": "Rentner",
-    "exampleDe": "Als Rentner hat mein Großvater endlich viel Zeit für seine Enkelkinder und seinen Gemüsegarten.",
-    "exampleEn": "As a retiree, my grandfather finally has plenty of time for his grandchildren and his vegetable patch.",
+    "exampleDe": "Mein Großvater ist jetzt Rentner und hat viel Zeit.",
+    "exampleEn": "My grandfather is retired now and has a lot of time.",
     "anatomy": {
       "ipa": "[ˈʁɛntnɐ]",
       "caseGovernanceNote": "Der Nomen. Nomen auf -er: maskulin. Weibliche Form: die Rentnerin (pl. die Rentnerinnen). Genitiv Singular: 'des Rentners', Plural: 'die Rentner'.",
@@ -26774,7 +26774,7 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "translation": "to commit (a crime · wrongdoing) · (idiom) to do wrong",
     "highlightTarget": "verbrochen",
     "exampleDe": "Ich habe doch gar nichts verbrochen!",
-    "exampleEn": "I haven't committed anything wrong at all!",
+    "exampleEn": "I haven't done anything wrong at all!",
     "anatomy": {
       "ipa": "[fɛɐ̯ˈbʁɛçn̩]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat verbrochen). · Rektion: ein Verbrechen / etwas verbrochen haben",
@@ -26855,8 +26855,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Grammatische Kernformen · Konjunktiv II",
     "translation": "would / would be / would have (hypothetical · wishes · polite requests)",
     "highlightTarget": "wäre",
-    "exampleDe": "Wenn ich reich wäre, hätte ich ein großes Haus am See.",
-    "exampleEn": "If I were rich, I would have a large house by the lake.",
+    "exampleDe": "Wenn ich reich wäre, hätte ich ein Haus am See.",
+    "exampleEn": "If I were rich, I would have a house by the lake.",
     "anatomy": {
       "ipa": "[ˈvʏʁdə / ˈvɛːʁə / ˈhɛtə]",
       "caseGovernanceNote": "Feste Wendung / Redemittel für Alltag und B1-Prüfung. Struktur: 'Wenn ich Zeit hätte, würde ich kommen / wäre ich glücklich.'.",
@@ -26882,22 +26882,22 @@ export const RAW_CARDS_DATA: VocabCard[] = [
       "casePattern": "Feste Wendung im Kontext",
       "registerLabel": "Alltag & Gespräch",
       "formalVariant": {
-        "textDe": "In formellem Kontext: Konjunktiv II Formen (würde / wäre / hätte)",
-        "textEn": "In formal context: would / would be / would have (hypothetical · wishes · polite requests)",
-        "contextNote": "B1 Prüfung & Gespräch"
+        "textDe": "Ich hätte gern eine Tasse Kaffee, bitte.",
+        "textEn": "I would like a cup of coffee, please.",
+        "contextNote": "Höfliche Bitte"
       },
       "informalVariant": {
-        "textDe": "Im Alltag: Konjunktiv II Formen (würde / wäre / hätte)",
-        "textEn": "In daily life: would / would be / would have (hypothetical · wishes · polite requests)",
-        "contextNote": "Umgangssprachlich"
+        "textDe": "Wenn ich Zeit hätte, würde ich gern mitkommen!",
+        "textEn": "If I had time, I would love to come along!",
+        "contextNote": "Alltag & Freunde"
       },
       "miniDialog": {
         "speakerA": "Person A",
-        "promptDe": "Was würdest du tun, wenn du eine Million Euro gewinnen würdest?",
-        "promptEn": "What do you say about would / would be / would have (hypothetical · wishes · polite requests)?",
+        "promptDe": "Was würdest du mit viel Geld machen?",
+        "promptEn": "What would you do with a lot of money?",
         "speakerB": "Person B",
-        "replyDe": "Ich würde eine riesige Party für alle meine Freunde schmeißen!",
-        "replyEn": "That is right: would / would be / would have (hypothetical · wishes · polite requests)!"
+        "replyDe": "Ich würde eine große Party für alle Freunde machen!",
+        "replyEn": "I would throw a big party for all my friends!"
       }
     }
   },
@@ -26909,7 +26909,7 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "verb",
     "grammarLabel": "Verb · regelmäßig",
     "translation": "to share · divide · split (food · joy · memories)",
-    "highlightTarget": "teile",
+    "highlightTarget": "teilen",
     "exampleDe": "Wollen wir uns eine Portion Pommes teilen?",
     "exampleEn": "Shall we share a portion of fries?",
     "anatomy": {
@@ -26992,9 +26992,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "phrase",
     "grammarLabel": "Feste Wendung",
     "translation": "it goes on · it continues · life carries on",
-    "highlightTarget": "geht",
-    "exampleDe": "Keine Sorge, das Leben geht immer weiter!",
-    "exampleEn": "Don't worry, life always goes on!",
+    "highlightTarget": "weitergehen",
+    "exampleDe": "Nach der Pause kann der Kurs weitergehen.",
+    "exampleEn": "After the break, the class can continue.",
     "anatomy": {
       "ipa": "[ɡeːt ɛs ˈvaɪ̯tɐ]",
       "caseGovernanceNote": "Feste Wendung / Redemittel für Alltag und B1-Prüfung. Struktur: 'Wie geht es jetzt weiter?'.",
@@ -27020,22 +27020,22 @@ export const RAW_CARDS_DATA: VocabCard[] = [
       "casePattern": "Feste Wendung im Kontext",
       "registerLabel": "Alltag & Gespräch",
       "formalVariant": {
-        "textDe": "In formellem Kontext: weitergehen",
-        "textEn": "In formal context: it goes on · it continues · life carries on",
-        "contextNote": "B1 Prüfung & Gespräch"
+        "textDe": "Nach der kurzen Pause kann das Treffen weitergehen.",
+        "textEn": "After the short break, the meeting can continue.",
+        "contextNote": "Formell & im Gespräch"
       },
       "informalVariant": {
-        "textDe": "Im Alltag: weitergehen",
-        "textEn": "In daily life: it goes on · it continues · life carries on",
-        "contextNote": "Umgangssprachlich"
+        "textDe": "Keine Sorge, das Leben geht immer weiter!",
+        "textEn": "Don't worry, life always goes on!",
+        "contextNote": "Alltag & Freunde"
       },
       "miniDialog": {
         "speakerA": "Person A",
-        "promptDe": "Das Buffet ist fast leer!",
-        "promptEn": "What do you say about it goes on · it continues · life carries on?",
+        "promptDe": "Wann geht der Deutschkurs heute weiter?",
+        "promptEn": "When does the German class continue today?",
         "speakerB": "Person B",
-        "replyDe": "Keine Panik, gleich geht es mit dem warmen Hauptgang weiter!",
-        "replyEn": "That is right: it goes on · it continues · life carries on!"
+        "replyDe": "In zehn Minuten geht es endlich weiter!",
+        "replyEn": "In ten minutes it finally continues!"
       }
     }
   },
@@ -27131,8 +27131,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Adjektiv",
     "translation": "far · distant · wide · broad",
     "highlightTarget": "weit",
-    "exampleDe": "Verwandte aus weiter Ferne reisten an, um bei der Goldenen Hochzeit dabei zu sein.",
-    "exampleEn": "Relatives from far away traveled to be present at the Golden Wedding.",
+    "exampleDe": "Der Bahnhof ist nicht weit von hier.",
+    "exampleEn": "The train station is not far from here.",
     "anatomy": {
       "ipa": "[vaɪ̯t]",
       "caseGovernanceNote": "Adjektiv mit regelmäßigen Endungen nach bestimmtem, unbestimmtem und ohne Artikel.",
@@ -27191,9 +27191,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "verb",
     "grammarLabel": "Verb · untrennbar · regelmäßig",
     "translation": "to take care of · settle · carry out · complete (tasks/errands)",
-    "highlightTarget": "erledigt",
-    "exampleDe": "Das ist schon erledigt!",
-    "exampleEn": "That's already done / taken care of!",
+    "highlightTarget": "erledigen",
+    "exampleDe": "Ich muss heute noch viele Aufgaben erledigen.",
+    "exampleEn": "I still have to take care of many tasks today.",
     "anatomy": {
       "ipa": "[ɛɐ̯ˈleːdɪɡn̩]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat erledigt). · Rektion: eine Aufgabe / Besorgungen (Akk) erledigen",
@@ -27274,7 +27274,7 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "translation": "to ring (doorbell · telephone · alarm clock)",
     "highlightTarget": "geklingelt",
     "exampleDe": "Hörst du? Es hat gerade an der Tür geklingelt.",
-    "exampleEn": "Do you hear that? The doorbell just rang at the door.",
+    "exampleEn": "Do you hear that? Someone just rang the doorbell.",
     "anatomy": {
       "ipa": "[ˈklɪŋl̩n]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat geklingelt). · Rektion: an der Tür klingeln, es klingelt",
@@ -27355,8 +27355,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Verb · reflexiv · trennbar · regelmäßig",
     "translation": "to rest · take a rest · relax",
     "highlightTarget": "ausruhen",
-    "exampleDe": "Ich bin müde, ich muss mich jetzt ein wenig ausruhen.",
-    "exampleEn": "I am tired, I need to rest a little now.",
+    "exampleDe": "Ich bin müde und muss mich jetzt ausruhen.",
+    "exampleEn": "I am tired and need to rest now.",
     "anatomy": {
       "ipa": "[ˈaʊ̯sˌʁuːən]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat sich ausgeruht). · Rektion: sich von + Dat ausruhen",
@@ -27438,8 +27438,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Femininum",
     "translation": "half of a sentence · sentence clause",
     "highlightTarget": "Satzhälften",
-    "exampleDe": "In der Grammatikübung zu Konjunktionen verbinden die Schüler die beiden passenden Satzhälften.",
-    "exampleEn": "In the grammar exercise on conjunctions, students connect the two matching sentence halves.",
+    "exampleDe": "Verbinden Sie bitte die beiden passenden Satzhälften!",
+    "exampleEn": "Please connect the two matching sentence halves!",
     "anatomy": {
       "ipa": "[ˈzatsˌhɛlftə]",
       "caseGovernanceNote": "Die Nomen. Zusammensetzung mit Hälfte (die Hälfte): immer feminin. Genitiv Singular: 'der Satzhälfte', Plural: 'die Satzhälften'.",
@@ -27498,8 +27498,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Maskulinum",
     "translation": "suggestion · proposal · recommendation",
     "highlightTarget": "Vorschlag",
-    "exampleDe": "Darf ich einen Vorschlag für das Hochzeitsmenü machen?",
-    "exampleEn": "May I make a suggestion for the wedding menu?",
+    "exampleDe": "Ich habe einen guten Vorschlag für das Wochenende.",
+    "exampleEn": "I have a good suggestion for the weekend.",
     "anatomy": {
       "ipa": "[ˈfoːɐ̯ˌʃlaːk]",
       "caseGovernanceNote": "Der Nomen. Stammform von vorschlagen: maskulin (der Schlag, der Vorschlag). Genitiv Singular: 'des Vorschlags / Vorschlages', Plural: 'die Vorschläge'.",
@@ -27559,8 +27559,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Verb · trennbar · regelmäßig",
     "translation": "to agree with · consent to · approve",
     "highlightTarget": "zustimmen",
-    "exampleDe": "Da kann ich dir nur voll und ganz zustimmen!",
-    "exampleEn": "I can only fully and completely agree with you there!",
+    "exampleDe": "Da kann ich dir voll und ganz zustimmen!",
+    "exampleEn": "I can completely agree with you there!",
     "anatomy": {
       "ipa": "[ˈtsuːˌʃtɪmən]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat zugestimmt). · Rektion: jemandem (Dat) / einem Plan (Dat) zustimmen",
@@ -27642,8 +27642,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Maskulinum",
     "translation": "counter-proposal · alternative suggestion",
     "highlightTarget": "Gegenvorschlag",
-    "exampleDe": "Wenn dir das italienische Restaurant nicht gefällt, habe ich einen guten Gegenvorschlag.",
-    "exampleEn": "If you don't like the Italian restaurant, I have a good counter-suggestion.",
+    "exampleDe": "Wenn du keine Pizza willst, habe ich einen Gegenvorschlag.",
+    "exampleEn": "If you don't want pizza, I have a counter-suggestion.",
     "anatomy": {
       "ipa": "[ˈɡeːɡn̩foːɐ̯ˌʃlaːk]",
       "caseGovernanceNote": "Der Nomen. Zusammensetzung mit Vorschlag (der Vorschlag): maskulin. Genitiv Singular: 'des Gegenvorschlags', Plural: 'die Gegenvorschläge'.",
@@ -27702,8 +27702,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Femininum",
     "translation": "inquiry · query · demand (economics: supply and demand)",
     "highlightTarget": "Nachfrage",
-    "exampleDe": "Auf Nachfrage bestätigte die Gastgeberin, dass auch vegetarisches Essen vorbereitet ist.",
-    "exampleEn": "Upon inquiry, the hostess confirmed that vegetarian food is also prepared.",
+    "exampleDe": "Vielen Dank für Ihre freundliche Nachfrage!",
+    "exampleEn": "Thank you very much for your kind inquiry!",
     "anatomy": {
       "ipa": "[ˈnaːxˌfʁaːɡə]",
       "caseGovernanceNote": "Die Nomen. Zusammensetzung mit Frage (die Frage): immer feminin. Genitiv Singular: 'der Nachfrage', Plural: 'die Nachfragen'.",
@@ -27763,8 +27763,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Verb · trennbar · regelmäßig",
     "translation": "to decline · refuse · reject · turn down",
     "highlightTarget": "ablehnen",
-    "exampleDe": "Ich muss die Einladung leider ablehnen, weil ich auf Geschäftsreise bin.",
-    "exampleEn": "Unfortunately, I have to decline the invitation because I am on a business trip.",
+    "exampleDe": "Leider muss ich deine Einladung zur Party ablehnen.",
+    "exampleEn": "Unfortunately, I have to decline your invitation to the party.",
     "anatomy": {
       "ipa": "[ˈapˌleːnən]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat abgelehnt). · Rektion: eine Einladung / ein Angebot (Akk) ablehnen",
@@ -27845,8 +27845,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Feste Wendung · Alltagsredemittel",
     "translation": "What's the matter with...? / What's going on with...?",
     "highlightTarget": "los mit",
-    "exampleDe": "Was ist eigentlich los mit Thomas? Er wirkt heute so traurig.",
-    "exampleEn": "What's actually the matter with Thomas? He seems so sad today.",
+    "exampleDe": "Was ist los mit dir? Bist du heute traurig?",
+    "exampleEn": "What is wrong with you? Are you sad today?",
     "anatomy": {
       "ipa": "[ˈloːs mɪt]",
       "caseGovernanceNote": "Feste Wendung / Redemittel für Alltag und B1-Prüfung. Struktur: 'Was ist los mit [Dativ]?'.",
@@ -27872,22 +27872,22 @@ export const RAW_CARDS_DATA: VocabCard[] = [
       "casePattern": "Feste Wendung im Kontext",
       "registerLabel": "Alltag & Gespräch",
       "formalVariant": {
-        "textDe": "In formellem Kontext: Was ist los mit...?",
-        "textEn": "In formal context: What's the matter with...? / What's going on with...?",
-        "contextNote": "B1 Prüfung & Gespräch"
+        "textDe": "Entschuldigung, was ist denn los mit Ihnen?",
+        "textEn": "Excuse me, what is wrong with you?",
+        "contextNote": "Formell & im Gespräch"
       },
       "informalVariant": {
-        "textDe": "Im Alltag: Was ist los mit...?",
-        "textEn": "In daily life: What's the matter with...? / What's going on with...?",
-        "contextNote": "Umgangssprachlich"
+        "textDe": "Hey, was ist los mit dir heute?",
+        "textEn": "Hey, what is up with you today?",
+        "contextNote": "Alltag & Freunde"
       },
       "miniDialog": {
         "speakerA": "Person A",
         "promptDe": "Was ist denn los mit dir?",
-        "promptEn": "What do you say about What's the matter with...? / What's going on with...??",
+        "promptEn": "What is the matter with you?",
         "speakerB": "Person B",
         "replyDe": "Nichts Schlimmes, ich habe nur schlecht geschlafen.",
-        "replyEn": "That is right: What's the matter with...? / What's going on with...?!"
+        "replyEn": "Nothing bad, I just slept poorly."
       }
     }
   },
@@ -27899,9 +27899,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "verb",
     "grammarLabel": "Verb · untrennbar · unregelmäßig",
     "translation": "to postpone · reschedule · delay · to move/shift physically",
-    "highlightTarget": "verschoben",
-    "exampleDe": "Der Prüfungstermin wurde um zwei Tage verschoben.",
-    "exampleEn": "The exam date was postponed by two days.",
+    "highlightTarget": "verschieben",
+    "exampleDe": "Wir müssen unseren Termin leider auf morgen verschieben.",
+    "exampleEn": "Unfortunately, we have to postpone our appointment until tomorrow.",
     "anatomy": {
       "ipa": "[fɛɐ̯ˈʃiːbn̩]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat verschoben). · Rektion: einen Termin auf + Akk verschieben",
@@ -27981,8 +27981,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Femininum",
     "translation": "gap · blank (in exercises · teeth · memory)",
     "highlightTarget": "Lücken",
-    "exampleDe": "In der Grammatikprüfung soll man die Lücken mit den passenden Verben im Perfekt ausfüllen.",
-    "exampleEn": "In the grammar exam you are supposed to fill the blanks with the matching verbs in the perfect tense.",
+    "exampleDe": "Bitte füllen Sie die Lücken im Text aus!",
+    "exampleEn": "Please fill in the blanks in the text!",
     "anatomy": {
       "ipa": "[ˈlʏkə]",
       "caseGovernanceNote": "Die Nomen. Zweisilbige Substantive auf -e sind meist feminin (die Lücke). Genitiv Singular: 'der Lücke', Plural: 'die Lücken'.",
@@ -28042,8 +28042,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Adjektiv",
     "translation": "sensible · meaningful · worthwhile · reasonable",
     "highlightTarget": "sinnvoll",
-    "exampleDe": "Es ist sinnvoll, für die Hochzeitsgäste eine Wunschliste anzulegen, damit keine Geschenke doppelt gekauft werden.",
-    "exampleEn": "It is sensible to create a wish list for wedding guests so that no gifts are bought twice.",
+    "exampleDe": "Diese Übung ist für den Kurs sehr sinnvoll.",
+    "exampleEn": "This exercise is very useful for the course.",
     "anatomy": {
       "ipa": "[ˈzɪnˌfɔl]",
       "caseGovernanceNote": "Adjektiv mit regelmäßigen Endungen nach bestimmtem, unbestimmtem und ohne Artikel.",
@@ -28103,9 +28103,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "noun",
     "grammarLabel": "Nomen · Femininum",
     "translation": "past · past tense (grammar) · past era",
-    "highlightTarget": "der Vergangenheit",
-    "exampleDe": "In der Vergangenheit feierten die Menschen Hochzeiten oft drei Tage lang im ganzen Dorf.",
-    "exampleEn": "In the past, people often celebrated weddings for three days in the whole village.",
+    "highlightTarget": "Vergangenheit",
+    "exampleDe": "In der Vergangenheit hatten die Menschen noch kein Handy.",
+    "exampleEn": "In the past, people did not have mobile phones yet.",
     "anatomy": {
       "ipa": "[fɛɐ̯ˈɡaŋənhaɪ̯t]",
       "caseGovernanceNote": "Die Nomen. Endung -heit: immer zu 100 % feminin (die Vergangenheit, die Freiheit, die Schönheit). Genitiv Singular: 'der Vergangenheit', Plural: '-'.",
@@ -28163,8 +28163,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Neutrum",
     "translation": "adventure · thrilling experience",
     "highlightTarget": "Abenteuer",
-    "exampleDe": "Die Hochzeitsreise mit dem Rucksack durch Südamerika war das größte Abenteuer ihres Lebens.",
-    "exampleEn": "The honeymoon backpacking through South America was the greatest adventure of their lives.",
+    "exampleDe": "Die Reise durch Afrika war ein großes Abenteuer.",
+    "exampleEn": "The trip through Africa was a big adventure.",
     "anatomy": {
       "ipa": "[ˈaːbm̩ˌtɔɪ̯ɐ]",
       "caseGovernanceNote": "Das Nomen. Nomen auf -er romanischen Ursprungs sind oft Neutrum: das Abenteuer, das Theater, das Zimmer. Genitiv Singular: 'des Abenteuers', Plural: 'die Abenteuer'.",
@@ -28223,9 +28223,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "adj",
     "grammarLabel": "Adjektiv",
     "translation": "electric · electrical",
-    "highlightTarget": "elektrisch",
-    "exampleDe": "Auf der Berghütte gab es kein elektrisches Licht, sondern nur Kerzen und Petroleumlampen.",
-    "exampleEn": "In the mountain cabin there was no electric light, only candles and kerosene lamps.",
+    "highlightTarget": "elektrisches",
+    "exampleDe": "In der alten Hütte gibt es kein elektrisches Licht.",
+    "exampleEn": "In the old cabin there is no electric light.",
     "anatomy": {
       "ipa": "[eˈlɛktʁɪʃ]",
       "caseGovernanceNote": "Adjektiv mit regelmäßigen Endungen nach bestimmtem, unbestimmtem und ohne Artikel.",
@@ -28284,8 +28284,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Neutrum",
     "translation": "candlelight",
     "highlightTarget": "Kerzenlicht",
-    "exampleDe": "Am Heiligabend leuchtet das Wohnzimmer im warmen Kerzenlicht des Weihnachtsbaums.",
-    "exampleEn": "On Christmas Eve the living room glows in the warm candlelight of the Christmas tree.",
+    "exampleDe": "Am Abend essen wir gern bei warmem Kerzenlicht.",
+    "exampleEn": "In the evening we like to eat by warm candlelight.",
     "anatomy": {
       "ipa": "[ˈkɛʁtsn̩ˌlɪçt]",
       "caseGovernanceNote": "Das Nomen. Zusammensetzung mit Licht (das Licht): immer Neutrum. Genitiv Singular: 'des Kerzenlichts / Kerzenlichtes', Plural: 'die Kerzenlichter'.",
@@ -28345,8 +28345,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Partizipiales Adjektiv",
     "translation": "running / flowing (water) · fluent (language)",
     "highlightTarget": "fließend",
-    "exampleDe": "Auf der historischen Almhütte gab es damals noch kein fließendes Wasser.",
-    "exampleEn": "In the historic alpine hut back then there was not yet any running water.",
+    "exampleDe": "Meine Freundin spricht jetzt schon fließend Deutsch.",
+    "exampleEn": "My friend already speaks German fluently now.",
     "anatomy": {
       "ipa": "[ˈfliːsn̩t]",
       "caseGovernanceNote": "Adjektiv mit regelmäßigen Endungen nach bestimmtem, unbestimmtem und ohne Artikel.",
@@ -28404,9 +28404,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "noun",
     "grammarLabel": "Nomen · Femininum",
     "translation": "plant (botanical · houseplant)",
-    "highlightTarget": "Zimmerpflanze",
-    "exampleDe": "Als Gastgeschenk zur Einweihungsparty brachte sie eine schöne grüne Zimmerpflanze mit.",
-    "exampleEn": "As a housewarming gift she brought along a lovely green houseplant.",
+    "highlightTarget": "Pflanzen",
+    "exampleDe": "Auf meinem Balkon stehen viele schöne Pflanzen.",
+    "exampleEn": "There are many nice plants on my balcony.",
     "anatomy": {
       "ipa": "[ˈpflantsə]",
       "caseGovernanceNote": "Die Nomen. Zweisilbige Substantive auf -e sind meist feminin (die Pflanze, die Blume). Genitiv Singular: 'der Pflanze', Plural: 'die Pflanzen'.",
@@ -28465,9 +28465,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "noun",
     "grammarLabel": "Nomen · Femininum",
     "translation": "clock · watch · o'clock (time)",
-    "highlightTarget": "Uhren",
-    "exampleDe": "Zu Mitternacht schlugen alle Uhren im Dorf zwölf und das neue Jahr begann.",
-    "exampleEn": "At midnight all clocks in the village struck twelve and the new year began.",
+    "highlightTarget": "Uhr",
+    "exampleDe": "Ich habe zum Geburtstag eine neue Uhr bekommen.",
+    "exampleEn": "I got a new watch for my birthday.",
     "anatomy": {
       "ipa": "[uːɐ̯]",
       "caseGovernanceNote": "Die Nomen. Einsilbige Feminina: die Uhr, die Zeit, die Tür. Genitiv Singular: 'der Uhr', Plural: 'die Uhren'.",
@@ -28526,9 +28526,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "verb",
     "grammarLabel": "Verb · trennbar · regelmäßig",
     "translation": "to choose · pick out · select (a gift/dress)",
-    "highlightTarget": "sich",
-    "exampleDe": "Du darfst dir zum Geburtstag wünschen, was du möchtest! (sich)",
-    "exampleEn": "You may choose whatever you'd like for your birthday!",
+    "highlightTarget": "aussuchen",
+    "exampleDe": "Du darfst dir zum Geburtstag ein Geschenk aussuchen.",
+    "exampleEn": "You may choose a gift for your birthday.",
     "anatomy": {
       "ipa": "[ˈaʊ̯sˌzuːxn̩]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat ausgesucht). · Rektion: sich (Dat) etwas (Akk) aussuchen",
@@ -28610,8 +28610,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Adjektiv · Gradadverb",
     "translation": "eternal · everlasting · forever · (colloquial) forever · ages",
     "highlightTarget": "ewig",
-    "exampleDe": "Sie versprachen sich ewige Liebe und Treue bis an ihr Lebensende.",
-    "exampleEn": "They promised each other eternal love and fidelity until the end of their lives.",
+    "exampleDe": "Der Bus kommt nicht, wir warten schon ewig!",
+    "exampleEn": "The bus isn't coming, we've been waiting forever!",
     "anatomy": {
       "ipa": "[ˈeːvɪç]",
       "caseGovernanceNote": "Adjektiv mit regelmäßigen Endungen nach bestimmtem, unbestimmtem und ohne Artikel.",
@@ -28671,8 +28671,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Konnektoradverb · Indefinitum",
     "translation": "otherwise · else · usually · normally",
     "highlightTarget": "sonst",
-    "exampleDe": "Zieh eine Jacke an, sonst erkältest du dich auf dem Heimweg.",
-    "exampleEn": "We say: otherwise · else · usually · normally.",
+    "exampleDe": "Zieh bitte eine Jacke an, sonst wirst du krank!",
+    "exampleEn": "Please put on a jacket, otherwise you will get sick!",
     "anatomy": {
       "ipa": "[zɔnst]",
       "caseGovernanceNote": "Adverb. Bestimmt die Satzstellung (Verb am Ende bei Nebensatz bzw. Inversion bei Adverbien).",
@@ -28694,14 +28694,14 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "connDetails": {
       "connectorClass": "Konjunktionaladverb (Inversion)",
       "verbPositionRule": "Position 1 + Verb + Subjekt (Inversion)",
-      "hauptsatzFirstDe": "Zieh eine Jacke an, sonst erkältest du dich auf dem Heimweg.",
-      "hauptsatzFirstEn": "We say: otherwise · else · usually · normally.",
-      "nebensatzFirstDe": "Sonst es so ist, handeln wir.",
-      "nebensatzFirstEn": "Otherwise · else · usually · normally, we take action.",
+      "hauptsatzFirstDe": "Zieh bitte eine Jacke an, sonst wirst du krank!",
+      "hauptsatzFirstEn": "Please put on a jacket, otherwise you will get sick!",
+      "nebensatzFirstDe": "Wir müssen jetzt gehen, sonst verpassen wir den Zug.",
+      "nebensatzFirstEn": "We have to go now, otherwise we will miss the train.",
       "contrastPair": {
-        "partnerWord": "trotzdem / deshalb",
-        "partnerRule": "verändert die Satzstellung",
-        "partnerExample": "Es ist so; deshalb handeln wir."
+        "partnerWord": "deshalb / trotzdem",
+        "partnerRule": "verändert die Satzstellung (Inversion)",
+        "partnerExample": "Es ist kalt, deshalb ziehe ich eine Jacke an."
       }
     }
   },
@@ -28714,8 +28714,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Adjektiv",
     "translation": "hard · tough · harsh · severe",
     "highlightTarget": "hart",
-    "exampleDe": "Das Leben der Bergbauern in früheren Jahrhunderten war von harter Arbeit geprägt.",
-    "exampleEn": "The life of mountain farmers in earlier centuries was characterized by hard labor.",
+    "exampleDe": "Das Brot von gestern ist heute leider schon hart.",
+    "exampleEn": "Yesterday's bread is unfortunately already hard today.",
     "anatomy": {
       "ipa": "[haːɐ̯t]",
       "caseGovernanceNote": "Adjektiv mit regelmäßigen Endungen nach bestimmtem, unbestimmtem und ohne Artikel.",
@@ -28857,8 +28857,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Verb · untrennbar · unregelmäßig",
     "translation": "to design · draft · outline · sketch (plans · invitations)",
     "highlightTarget": "entwerfe",
-    "exampleDe": "Wir müssen zuerst einen groben Plan für den Ablauf entwerfen.",
-    "exampleEn": "First we need to draft a rough plan for the schedule.",
+    "exampleDe": "Ich entwerfe heute eine Einladung für meine Party.",
+    "exampleEn": "Today I am designing an invitation for my party.",
     "anatomy": {
       "ipa": "[ɛntˈvɛʁfn̩]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat entworfen). · Rektion: einen Plan / Entwurf (Akk) entwerfen",
@@ -28938,8 +28938,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Neutrum",
     "translation": "proverb · saying · adage",
     "highlightTarget": "Sprichwort",
-    "exampleDe": "Ein bekanntes deutsches Sprichwort lautet: 'Zeit heilt alle Wunden.'",
-    "exampleEn": "A well-known German proverb goes: 'Time heals all wounds.'",
+    "exampleDe": "Dieses deutsche Sprichwort ist bei uns sehr bekannt.",
+    "exampleEn": "This German proverb is very well known here.",
     "anatomy": {
       "ipa": "[ˈʃpʁɪçˌvɔʁt]",
       "caseGovernanceNote": "Das Nomen. Zusammensetzung mit Wort (das Wort): Neutrum. Plural für Sprichwörter: die Sprichwörter. Genitiv Singular: 'des Sprichworts / Sprichwortes', Plural: 'die Sprichwörter'.",
@@ -28998,9 +28998,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "verb",
     "grammarLabel": "Verb · regelmäßig",
     "translation": "to heal · cure (wounds · sickness)",
-    "highlightTarget": "heile",
-    "exampleDe": "Gute Freunde helfen dabei, Liebeskummer zu heilen.",
-    "exampleEn": "Good friends help to heal heartbreak.",
+    "highlightTarget": "heilen",
+    "exampleDe": "Der Arzt kann diese Krankheit gut heilen.",
+    "exampleEn": "The doctor can cure this illness well.",
     "anatomy": {
       "ipa": "[ˈhaɪ̯lən]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat geheilt / ist verheilt). · Rektion: eine Krankheit (Akk) heilen",
@@ -29081,8 +29081,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Femininum",
     "translation": "wound · cut · injury (physical and emotional)",
     "highlightTarget": "Wunde",
-    "exampleDe": "Sie klebte schnell ein Pflaster auf die kleine Wunde am Finger.",
-    "exampleEn": "She quickly stuck a plaster on the small cut on her finger.",
+    "exampleDe": "Ich habe eine kleine Wunde am Finger.",
+    "exampleEn": "I have a small cut on my finger.",
     "anatomy": {
       "ipa": "[ˈvʊndə]",
       "caseGovernanceNote": "Die Nomen. Zweisilbige Substantive auf -e sind meist feminin (die Wunde). Genitiv Singular: 'der Wunde', Plural: 'die Wunden'.",
@@ -29142,8 +29142,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Verb · unregelmäßig",
     "translation": "to grow · increase · develop",
     "highlightTarget": "gewachsen",
-    "exampleDe": "Über die Jahre ist eine tiefe Freundschaft zwischen den Nachbarn gewachsen.",
-    "exampleEn": "Over the years a deep friendship has grown between the neighbors.",
+    "exampleDe": "Die Blumen im Garten sind schnell gewachsen.",
+    "exampleEn": "The flowers in the garden grew quickly.",
     "anatomy": {
       "ipa": "[ˈvaksn̩]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'sein' (ist gewachsen). · Rektion: schnell / langsam wachsen",
@@ -29223,9 +29223,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "verb",
     "grammarLabel": "Verb · unregelmäßig",
     "translation": "to pull · draw · to move (change residence: ist gezogen)",
-    "highlightTarget": "ziehe",
-    "exampleDe": "Morgen ziehen unsere neuen Nachbarn in die Wohnung nebenan ein.",
-    "exampleEn": "Tomorrow our new neighbors are moving into the flat next door.",
+    "highlightTarget": "ziehen",
+    "exampleDe": "Wir ziehen nächste Woche in eine neue Wohnung.",
+    "exampleEn": "We are moving into a new apartment next week.",
     "anatomy": {
       "ipa": "[ˈtsiːən]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben / sein' (hat gezogen / ist gezogen). · Rektion: an + Dat ziehen, in + Akk ziehen",
@@ -29308,8 +29308,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Femininum",
     "translation": "patience · endurance",
     "highlightTarget": "Geduld",
-    "exampleDe": "Beim Planen einer großen Hochzeitsfeier braucht man oft viel Geduld mit den Lieferanten.",
-    "exampleEn": "When planning a large wedding party, one often needs plenty of patience with suppliers.",
+    "exampleDe": "Beim Deutschlernen braucht man viel Geduld.",
+    "exampleEn": "When learning German, you need a lot of patience.",
     "anatomy": {
       "ipa": "[ɡəˈdʊlt]",
       "caseGovernanceNote": "Die Nomen. Nomen auf -t mit Präfix Ge- sind oft feminin: die Geduld, die Geburt. Genitiv Singular: 'der Geduld', Plural: '-'.",
@@ -29369,8 +29369,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Verb · trennbar · unregelmäßig",
     "translation": "to depend on · to hang out (slang)",
     "highlightTarget": "hängt",
-    "exampleDe": "Das hängt davon ab, wie viel Zeit wir am Wochenende haben.",
-    "exampleEn": "That depends on how much time we have at the weekend.",
+    "exampleDe": "Das hängt vom Wetter ab.",
+    "exampleEn": "That depends on the weather.",
     "anatomy": {
       "ipa": "[ˈapˌhɛŋən]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat abgehangen). · Rektion: von + Dat abhängen",
@@ -29452,8 +29452,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Partizipiales Adjektiv",
     "translation": "impressed · awed",
     "highlightTarget": "beeindruckt",
-    "exampleDe": "Die Gäste waren von der prachtvollen Dekoration und der festlichen Atmosphäre tief beeindruckt.",
-    "exampleEn": "The guests were deeply impressed by the splendid decoration and the festive atmosphere.",
+    "exampleDe": "Die Gäste waren von dem Fest sehr beeindruckt.",
+    "exampleEn": "The guests were very impressed by the party.",
     "anatomy": {
       "ipa": "[bəˈʔaɪ̯nˌdʁʊkt]",
       "caseGovernanceNote": "Adjektiv mit regelmäßigen Endungen nach bestimmtem, unbestimmtem und ohne Artikel.",
@@ -29513,8 +29513,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Femininum",
     "translation": "hostess · female host",
     "highlightTarget": "Gastgeberin",
-    "exampleDe": "Die Gastgeberin begrüßte jeden Gast an der Tür persönlich mit einem Willkommensgetränk.",
-    "exampleEn": "The hostess welcomed every guest at the door personally with a welcome drink.",
+    "exampleDe": "Die Gastgeberin hat uns an der Tür begrüßt.",
+    "exampleEn": "The hostess greeted us at the door.",
     "anatomy": {
       "ipa": "[ˈɡastˌɡeːbəʁɪn]",
       "caseGovernanceNote": "Die Nomen. Weibliche Berufs- und Personenbezeichnungen auf -in sind immer feminin (die Gastgeberin, die Lehrerin). Genitiv Singular: 'der Gastgeberin', Plural: 'die Gastgeberinnen'.",
@@ -29573,8 +29573,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Femininum",
     "translation": "ceremony · solemn rite · service",
     "highlightTarget": "Zeremonie",
-    "exampleDe": "Die romantische Zeremonie im alten Rathaus dauerte etwa vierzig Minuten.",
-    "exampleEn": "The romantic ceremony in the old town hall lasted about forty minutes.",
+    "exampleDe": "Die Zeremonie im Rathaus war sehr schön.",
+    "exampleEn": "The ceremony in the town hall was very nice.",
     "anatomy": {
       "ipa": "[tsəʁemoˈniː]",
       "caseGovernanceNote": "Die Nomen. Fremdwörter auf -ie sind meist feminin: die Zeremonie, die Energie, die Philosophie. Genitiv Singular: 'der Zeremonie', Plural: 'die Zeremonien'.",
@@ -29632,9 +29632,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "verb",
     "grammarLabel": "Verb · regelmäßig",
     "translation": "to decorate · trim · adorn",
-    "highlightTarget": "dekoriere",
-    "exampleDe": "Wie wollen wir den Raum für die Überraschungsparty dekorieren?",
-    "exampleEn": "How shall we decorate the room for the surprise party?",
+    "highlightTarget": "dekorieren",
+    "exampleDe": "Wir dekorieren das Wohnzimmer für die Party.",
+    "exampleEn": "We are decorating the living room for the party.",
     "anatomy": {
       "ipa": "[dekoˈʁiːʁən]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat dekoriert). · Rektion: einen Raum (Akk) mit + Dat dekorieren",
@@ -29714,8 +29714,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Adjektiv",
     "translation": "strict · severe · rigorous · austere",
     "highlightTarget": "streng",
-    "exampleDe": "Früher gab es bei Tisch strenge Benimmregeln, an die sich alle Kinder halten mussten.",
-    "exampleEn": "In earlier times there were strict table etiquette rules that all children had to adhere to.",
+    "exampleDe": "Mein Vater war früher sehr streng.",
+    "exampleEn": "My father used to be very strict.",
     "anatomy": {
       "ipa": "[ʃtʁɛŋ]",
       "caseGovernanceNote": "Adjektiv mit regelmäßigen Endungen nach bestimmtem, unbestimmtem und ohne Artikel.",
@@ -29774,8 +29774,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Neutrum",
     "translation": "Thanksgiving · Harvest Thanksgiving Festival (traditional autumn church festival)",
     "highlightTarget": "Erntedankfest",
-    "exampleDe": "Am ersten Sonntag im Oktober feiern die Menschen in Deutschland das Erntedankfest und danken für die Ernte des Jahres.",
-    "exampleEn": "On the first Sunday of October, people in Germany celebrate Harvest Thanksgiving and give thanks for the year's harvest.",
+    "exampleDe": "Im Oktober feiern viele Menschen in Deutschland das Erntedankfest.",
+    "exampleEn": "In October, many people in Germany celebrate Harvest Thanksgiving.",
     "anatomy": {
       "ipa": "[ˈɛʁntədaŋkˌfɛst]",
       "caseGovernanceNote": "Das Nomen. Zusammensetzung mit Fest (das Fest): immer Neutrum. Genitiv Singular: 'des Erntedankfests / Erntedankfestes', Plural: 'die Erntedankfeste'.",
@@ -29835,9 +29835,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "noun",
     "grammarLabel": "Nomen · Neutrum · Eigenname",
     "translation": "Christmas (celebrated primarily on Dec 24 · Heiligabend)",
-    "highlightTarget": "Weihnachtsfestes",
-    "exampleDe": "In Deutschland ist der 24. Dezember (Heiligabend) der wichtigste Tag des Weihnachtsfestes mit Bescherung und festlichem Essen.",
-    "exampleEn": "In Germany, December 24 (Christmas Eve) is the most important day of the Christmas holiday with gift-giving and festive dining.",
+    "highlightTarget": "Weihnachten",
+    "exampleDe": "An Weihnachten feiern wir zusammen mit der Familie.",
+    "exampleEn": "At Christmas, we celebrate together with the family.",
     "anatomy": {
       "ipa": "[ˈvaɪ̯naxtn̩]",
       "caseGovernanceNote": "Das Nomen. Wird meist ohne Artikel verwendet ('Frohe Weihnachten!'), grammatisch Neutrum: das Weihnachtsfest. Genitiv Singular: 'des Weihnachten', Plural: 'die Weihnachten'.",
@@ -29898,8 +29898,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Femininum",
     "translation": "fruit · crop (literal and figurative fruit of labor)",
     "highlightTarget": "Früchte",
-    "exampleDe": "Zum Erntedankfest werden frische Früchte wie Äpfel, Birnen und Weintrauben in Körben ausgestellt.",
-    "exampleEn": "For Harvest Thanksgiving, fresh fruits like apples, pears, and grapes are displayed in baskets.",
+    "exampleDe": "Im Sommer gibt es hier viele frische Früchte.",
+    "exampleEn": "In summer there are many fresh fruits here.",
     "anatomy": {
       "ipa": "[fʁʊxt]",
       "caseGovernanceNote": "Die Nomen. Einsilbige Feminina mit Plural-Umlaut: die Frucht → die Früchte (wie die Hand → die Hände). Genitiv Singular: 'der Frucht', Plural: 'die Früchte'.",
@@ -29959,8 +29959,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Adjektiv",
     "translation": "strange · odd · peculiar · funny · comical",
     "highlightTarget": "komisch",
-    "exampleDe": "Einige alte Höflichkeitsregeln wirken auf junge Leute heute ziemlich komisch und altmodisch.",
-    "exampleEn": "Some old etiquette rules seem quite strange and old-fashioned to young people today.",
+    "exampleDe": "Das schmeckt heute ein bisschen komisch.",
+    "exampleEn": "This tastes a bit strange today.",
     "anatomy": {
       "ipa": "[ˈkoːmɪʃ]",
       "caseGovernanceNote": "Adjektiv mit regelmäßigen Endungen nach bestimmtem, unbestimmtem und ohne Artikel.",
@@ -30020,8 +30020,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Temporales Adverb",
     "translation": "recently · the other day · lately",
     "highlightTarget": "Neulich",
-    "exampleDe": "Neulich habe ich auf einem Fest einen alten Schulfreund wiedergetroffen.",
-    "exampleEn": "We say: recently · the other day · lately.",
+    "exampleDe": "Neulich habe ich einen alten Freund getroffen.",
+    "exampleEn": "The other day I met an old friend.",
     "anatomy": {
       "ipa": "[ˈnɔɪ̯lɪç]",
       "caseGovernanceNote": "Adverb der Zeit. Bestimmt die Satzstellung (Verb am Ende bei Nebensatz bzw. Inversion bei Adverbien).",
@@ -30043,14 +30043,14 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "connDetails": {
       "connectorClass": "Konjunktionaladverb (Inversion)",
       "verbPositionRule": "Position 1 + Verb + Subjekt (Inversion)",
-      "hauptsatzFirstDe": "Neulich habe ich auf einem Fest einen alten Schulfreund wiedergetroffen.",
-      "hauptsatzFirstEn": "We say: recently · the other day · lately.",
-      "nebensatzFirstDe": "Neulich es so ist, handeln wir.",
-      "nebensatzFirstEn": "Recently · the other day · lately, we take action.",
+      "hauptsatzFirstDe": "Neulich habe ich einen alten Freund getroffen.",
+      "hauptsatzFirstEn": "The other day I met an old friend.",
+      "nebensatzFirstDe": "Ich habe neulich ein schönes Geschenk gekauft.",
+      "nebensatzFirstEn": "I bought a nice gift the other day.",
       "contrastPair": {
-        "partnerWord": "trotzdem / deshalb",
-        "partnerRule": "verändert die Satzstellung",
-        "partnerExample": "Es ist so; deshalb handeln wir."
+        "partnerWord": "deshalb / trotzdem",
+        "partnerRule": "verändert die Satzstellung (Position 1 + Verb + Subjekt)",
+        "partnerExample": "Ich hatte keine Zeit, deshalb bin ich zu Hause geblieben."
       }
     }
   },
@@ -30063,8 +30063,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Adjektiv (Komparativ: gemütlicher)",
     "translation": "cozy · comfortable · snug · homely · leisurely",
     "highlightTarget": "gemütlich",
-    "exampleDe": "Mit Kaminfeuer und Kerzenlicht ist das Wohnzimmer im Winter noch viel gemütlicher.",
-    "exampleEn": "With a fireplace and candlelight, the living room is so much cozier in winter.",
+    "exampleDe": "Unser Wohnzimmer ist am Abend sehr gemütlich.",
+    "exampleEn": "Our living room is very cozy in the evening.",
     "anatomy": {
       "ipa": "[ɡəˈmyːtlɪç / ɡəˈmyːtlɪçɐ]",
       "caseGovernanceNote": "Adjektiv mit regelmäßigen Endungen nach bestimmtem, unbestimmtem und ohne Artikel.",
@@ -30123,9 +30123,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "verb",
     "grammarLabel": "Verb · trennbar · unregelmäßig",
     "translation": "to take off (shoes/coat) · to move out (of an apartment)",
-    "highlightTarget": "aus",
-    "exampleDe": "Bitte ziehen Sie vor dem Betreten der Wohnung die Schuhe aus.",
-    "exampleEn": "Please take off your shoes before entering the apartment.",
+    "highlightTarget": "ausziehen",
+    "exampleDe": "Im Flur muss man die Schuhe ausziehen.",
+    "exampleEn": "In the hallway you have to take off your shoes.",
     "anatomy": {
       "ipa": "[ˈaʊ̯sˌtsiːən]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben (clothes) / sein (move)' (hat ausgezogen / ist ausgezogen). · Rektion: die Schuhe / den Mantel (Akk) ausziehen, aus der Wohnung ausziehen",
@@ -30207,8 +30207,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Adjektiv (umgangssprachlich)",
     "translation": "stupid · silly · annoying · awkward (situation)",
     "highlightTarget": "blöd",
-    "exampleDe": "Es ist wirklich eine blöde Situation, wenn man den Namen des Gastgebers vergisst.",
-    "exampleEn": "It is really an awkward situation when you forget the host's name.",
+    "exampleDe": "Ich habe meinen Schirm vergessen, das ist blöd.",
+    "exampleEn": "I forgot my umbrella, that is annoying.",
     "anatomy": {
       "ipa": "[bløːt]",
       "caseGovernanceNote": "Adjektiv mit regelmäßigen Endungen nach bestimmtem, unbestimmtem und ohne Artikel.",
@@ -30268,8 +30268,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Adjektiv",
     "translation": "impolite · rude · discourteous",
     "highlightTarget": "unhöflich",
-    "exampleDe": "In Deutschland gilt es als extrem unhöflich, beim Essen auf das Smartphone zu schauen.",
-    "exampleEn": "In Germany it is considered extremely rude to look at one's smartphone during a meal.",
+    "exampleDe": "Lautes Telefonieren im Zug ist unhöflich.",
+    "exampleEn": "Talking loudly on the phone on the train is impolite.",
     "anatomy": {
       "ipa": "[ˈʊnˌhøːflɪç]",
       "caseGovernanceNote": "Adjektiv mit regelmäßigen Endungen nach bestimmtem, unbestimmtem und ohne Artikel.",
@@ -30330,8 +30330,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Verb · trennbar · regelmäßig",
     "translation": "to listen to · pay attention to (someone speaking)",
     "highlightTarget": "zuhören",
-    "exampleDe": "Bitte hör mir jetzt genau zu, das ist sehr wichtig. (zuhören)",
-    "exampleEn": "Please listen to me carefully now, this is very important.",
+    "exampleDe": "Du musst mir jetzt gut zuhören.",
+    "exampleEn": "You have to listen to me carefully now.",
     "anatomy": {
       "ipa": "[ˈtsuːˌhøːʁən]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat zugehört). · Rektion: jemandem (Dat) zuhören",
@@ -30412,9 +30412,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "verb",
     "grammarLabel": "Verb · regelmäßig",
     "translation": "to clean · brush (teeth) · blow (nose: Nase putzen)",
-    "highlightTarget": "Putztag",
-    "exampleDe": "Am Samstag ist in unserer WG großer Putztag.",
-    "exampleEn": "Saturday is big cleaning day in our flatshare.",
+    "highlightTarget": "putze",
+    "exampleDe": "Ich putze jeden Morgen meine Zähne.",
+    "exampleEn": "I brush my teeth every morning.",
     "anatomy": {
       "ipa": "[ˈpʊtsn̩]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat geputzt). · Rektion: sich (Dat) die Zähne (Akk) putzen, sich die Nase putzen",
@@ -30496,9 +30496,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "noun",
     "grammarLabel": "Nomen · Neutrum",
     "translation": "handkerchief · tissue · pocket handkerchief",
-    "highlightTarget": "Papiertaschentücher",
-    "exampleDe": "In Deutschland benutzt man fast immer Papiertaschentücher und wirft sie nach dem Schneuzen weg.",
-    "exampleEn": "In Germany people almost always use paper tissues and throw them away after blowing their nose.",
+    "highlightTarget": "Taschentuch",
+    "exampleDe": "Hast du bitte ein Taschentuch für mich?",
+    "exampleEn": "Do you have a tissue for me, please?",
     "anatomy": {
       "ipa": "[ˈtaʃn̩ˌtuːx]",
       "caseGovernanceNote": "Das Nomen. Zusammensetzung mit Tuch (das Tuch): immer Neutrum. Genitiv Singular: 'des Taschentuchs / Taschentuches', Plural: 'die Taschentücher'.",
@@ -30558,9 +30558,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "verb",
     "grammarLabel": "Verb · trennbar · regelmäßig",
     "translation": "to stir (tea · soup · sauce)",
-    "highlightTarget": "Rühren",
-    "exampleDe": "Rühren Sie den Zucker gut im Tee um.",
-    "exampleEn": "Stir the sugar well into the tea.",
+    "highlightTarget": "umrühren",
+    "exampleDe": "Ich muss die Suppe gut umrühren.",
+    "exampleEn": "I have to stir the soup well.",
     "anatomy": {
       "ipa": "[ˈʊmˌʁyːʁən]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat umgerührt). · Rektion: die Suppe / den Tee (Akk) umrühren",
@@ -30641,8 +30641,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Adjektiv · Adverb",
     "translation": "careful · cautious · gentle · carefully",
     "highlightTarget": "vorsichtig",
-    "exampleDe": "Sei bitte vorsichtig mit den teuren Kristallgläsern!",
-    "exampleEn": "Please be careful with the expensive crystal glasses!",
+    "exampleDe": "Sei bitte vorsichtig mit den Gläsern!",
+    "exampleEn": "Please be careful with the glasses!",
     "anatomy": {
       "ipa": "[ˈfoːɐ̯ˌzɪçtɪç]",
       "caseGovernanceNote": "Adjektiv mit regelmäßigen Endungen nach bestimmtem, unbestimmtem und ohne Artikel.",
@@ -30702,8 +30702,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Verb · regelmäßig",
     "translation": "to slurp · sip loudly",
     "highlightTarget": "schlürfe",
-    "exampleDe": "Bitte schlürfe nicht so laut beim Trinken!",
-    "exampleEn": "Please don't slurp so loudly while drinking!",
+    "exampleDe": "Bitte schlürfe die Suppe nicht so laut!",
+    "exampleEn": "Please don't slurp the soup so loudly!",
     "anatomy": {
       "ipa": "[ˈʃlʏʁfn̩]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat geschlürft). · Rektion: Suppe / Tee (Akk) schlürfen",
@@ -30782,8 +30782,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Maskulinum",
     "translation": "host (party · country · dinner)",
     "highlightTarget": "Gastgeber",
-    "exampleDe": "Der Gastgeber hielt vor dem Essen eine kurze, herzliche Begrüßungsrede.",
-    "exampleEn": "The host gave a brief, warm welcome speech before the meal.",
+    "exampleDe": "Der Gastgeber kocht heute Abend für alle.",
+    "exampleEn": "The host is cooking for everyone tonight.",
     "anatomy": {
       "ipa": "[ˈɡastˌɡeːbɐ]",
       "caseGovernanceNote": "Der Nomen. Agens-Nomen auf -er: immer maskulin (der Gastgeber). Weibliche Form: die Gastgeberin. Genitiv Singular: 'des Gastgebers', Plural: 'die Gastgeber'.",
@@ -30843,8 +30843,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Adjektiv",
     "translation": "greedy · ravenous · grasping",
     "highlightTarget": "gierig",
-    "exampleDe": "Es wirkt unhöflich, wenn man sich am Buffet sofort gierig den Teller volllädt.",
-    "exampleEn": "It looks impolite if one immediately and greedily piles one's plate high at the buffet.",
+    "exampleDe": "Der Hund frisst das Essen sehr gierig.",
+    "exampleEn": "The dog eats the food very greedily.",
     "anatomy": {
       "ipa": "[ˈɡiːʁɪç]",
       "caseGovernanceNote": "Adjektiv mit regelmäßigen Endungen nach bestimmtem, unbestimmtem und ohne Artikel.",
@@ -30904,8 +30904,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Femininum",
     "translation": "intention · purpose · aim · intent",
     "highlightTarget": "Absicht",
-    "exampleDe": "Ich habe die Absicht, nächstes Jahr eine große Feier zum runden Geburtstag zu organisieren.",
-    "exampleEn": "I have the intention of organizing a big celebration for my milestone birthday next year.",
+    "exampleDe": "Ich habe das nicht mit Absicht gemacht.",
+    "exampleEn": "I didn't do that on purpose.",
     "anatomy": {
       "ipa": "[ˈapˌzɪçt]",
       "caseGovernanceNote": "Die Nomen. Nomen auf -sicht sind immer feminin: die Absicht, die Aussicht, die Übersicht, die Vorsicht. Genitiv Singular: 'der Absicht', Plural: 'die Absichten'.",
@@ -30965,8 +30965,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Substantivierter Infinitiv · Neutrum",
     "translation": "manners · behavior · conduct · deportment",
     "highlightTarget": "Benehmen",
-    "exampleDe": "Gutes Benehmen bei Tisch wird in der deutschen Kultur sehr geschätzt.",
-    "exampleEn": "Good table manners are highly appreciated in German culture.",
+    "exampleDe": "Gutes Benehmen beim Essen ist sehr wichtig.",
+    "exampleEn": "Good manners at the table are very important.",
     "anatomy": {
       "ipa": "[bəˈneːmən]",
       "caseGovernanceNote": "Das Nomen. Substantivierte Infinitive sind immer zu 100 % Neutrum: das Benehmen, das Essen, das Leben. Genitiv Singular: 'des Benehmens', Plural: '-'.",
@@ -31024,9 +31024,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "noun",
     "grammarLabel": "Nomen · Femininum",
     "translation": "politeness · courtesy · civility",
-    "highlightTarget": "der Höflichkeit",
-    "exampleDe": "Pünktlichkeit gilt in Deutschland als das erste Gebot der Höflichkeit.",
-    "exampleEn": "Punctuality is considered the first rule of politeness in Germany.",
+    "highlightTarget": "Höflichkeit",
+    "exampleDe": "Bitte und Danke sagen gehört zur Höflichkeit.",
+    "exampleEn": "Saying please and thank you is part of politeness.",
     "anatomy": {
       "ipa": "[ˈhøːflɪçkaɪ̯t]",
       "caseGovernanceNote": "Die Nomen. Endung -keit: immer zu 100 % feminin (die Höflichkeit, die Pünktlichkeit). Genitiv Singular: 'der Höflichkeit', Plural: 'die Höflichkeiten'.",
@@ -31085,8 +31085,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Adjektiv · Adverb",
     "translation": "quiet · soft · low-volume · quietly",
     "highlightTarget": "leise",
-    "exampleDe": "Seid bitte leise, die Kinder schlafen schon im Nachbarzimmer.",
-    "exampleEn": "Please be quiet, the children are already sleeping in the next room.",
+    "exampleDe": "Seid bitte leise, das Baby schläft schon.",
+    "exampleEn": "Please be quiet, the baby is already sleeping.",
     "anatomy": {
       "ipa": "[ˈlaɪ̯zə]",
       "caseGovernanceNote": "Adjektiv mit regelmäßigen Endungen nach bestimmtem, unbestimmtem und ohne Artikel.",
@@ -31145,8 +31145,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Femininum",
     "translation": "form of address · salutation · title (Du vs. Sie)",
     "highlightTarget": "Anrede",
-    "exampleDe": "In Deutschland wählt man im Beruf meistens das formelle 'Sie' als Anrede, bis einem das 'Du' angeboten wird.",
-    "exampleEn": "In Germany, one usually chooses the formal 'Sie' at work until the informal 'Du' is offered.",
+    "exampleDe": "Im Brief braucht man eine höfliche Anrede.",
+    "exampleEn": "In a letter you need a polite form of address.",
     "anatomy": {
       "ipa": "[ˈanˌʁeːdə]",
       "caseGovernanceNote": "Die Nomen. Zusammensetzung mit Rede (die Rede): feminin. Genitiv Singular: 'der Anrede', Plural: 'die Anreden'.",
@@ -31206,8 +31206,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Indefinitpronomen",
     "translation": "some · several · a few",
     "highlightTarget": "Einige",
-    "exampleDe": "Einige Gäste brachten selbstgebackenen Kuchen mit.",
-    "exampleEn": "We say: some · several · a few.",
+    "exampleDe": "Einige Freunde kommen heute Abend zu mir.",
+    "exampleEn": "Some friends are coming to my place tonight.",
     "anatomy": {
       "ipa": "[ˈaɪ̯nɪɡə]",
       "caseGovernanceNote": "Indefinitpronomen. Bestimmt die Satzstellung (Verb am Ende bei Nebensatz bzw. Inversion bei Adverbien).",
@@ -31229,14 +31229,14 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "connDetails": {
       "connectorClass": "Konjunktionaladverb (Inversion)",
       "verbPositionRule": "Position 1 + Verb + Subjekt (Inversion)",
-      "hauptsatzFirstDe": "Einige Gäste brachten selbstgebackenen Kuchen mit.",
-      "hauptsatzFirstEn": "We say: some · several · a few.",
-      "nebensatzFirstDe": "Einige es so ist, handeln wir.",
-      "nebensatzFirstEn": "Some · several · a few, we take action.",
+      "hauptsatzFirstDe": "Einige Freunde kommen heute Abend zu mir.",
+      "hauptsatzFirstEn": "Some friends are coming to my place tonight.",
+      "nebensatzFirstDe": "Ich habe auf dem Fest einige alte Freunde getroffen.",
+      "nebensatzFirstEn": "I met some old friends at the party.",
       "contrastPair": {
-        "partnerWord": "trotzdem / deshalb",
-        "partnerRule": "verändert die Satzstellung",
-        "partnerExample": "Es ist so; deshalb handeln wir."
+        "partnerWord": "viele / alle",
+        "partnerRule": "stehen ebenfalls vor einem Nomen im Plural",
+        "partnerExample": "Viele Gäste haben ein Geschenk mitgebracht."
       }
     }
   },
@@ -31249,8 +31249,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Femininum",
     "translation": "distance · reserve · personal space",
     "highlightTarget": "Distanz",
-    "exampleDe": "In der deutschen Kultur halten Fremde bei einer Unterhaltung etwa einen Meter körperliche Distanz.",
-    "exampleEn": "In German culture, strangers maintain about one meter of physical distance during a conversation.",
+    "exampleDe": "Beim Sprechen halten viele Menschen gern etwas Distanz.",
+    "exampleEn": "When speaking, many people like to keep some distance.",
     "anatomy": {
       "ipa": "[dɪsˈtants]",
       "caseGovernanceNote": "Die Nomen. Fremdwörter auf -anz sind feminin: die Distanz, die Toleranz, die Eleganz. Genitiv Singular: 'der Distanz', Plural: 'die Distanzen'.",
@@ -31309,8 +31309,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Verb · unregelmäßig",
     "translation": "to be called / named · to mean · signify · to command",
     "highlightTarget": "heißt",
-    "exampleDe": "Das heißt also, dass wir morgen nicht kommen können.",
-    "exampleEn": "That means then that we cannot come tomorrow.",
+    "exampleDe": "Wie heißt dieses Wort auf Deutsch?",
+    "exampleEn": "What is this word called in German?",
     "anatomy": {
       "ipa": "[ˈhaɪ̯sn̩]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat geheißen). · Rektion: heißen + Name, das heißt (d. h.)",
@@ -31391,8 +31391,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Adjektiv",
     "translation": "strange · unfamiliar · foreign · alien",
     "highlightTarget": "fremd",
-    "exampleDe": "Gegenüber fremden Menschen verhalten sich viele Deutsche anfangs eher zurückhaltend.",
-    "exampleEn": "Towards strangers, many Germans initially behave rather reservedly.",
+    "exampleDe": "Die Sprache war am Anfang ganz fremd für mich.",
+    "exampleEn": "The language was completely unfamiliar to me at first.",
     "anatomy": {
       "ipa": "[fʁɛmt]",
       "caseGovernanceNote": "Adjektiv mit regelmäßigen Endungen nach bestimmtem, unbestimmtem und ohne Artikel.",
@@ -31451,9 +31451,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "noun",
     "grammarLabel": "Substantiviertes Adjektiv · Maskulinum",
     "translation": "civil servant · public official · government employee",
-    "highlightTarget": "verbeamtet",
-    "exampleDe": "Lehrer an staatlichen Schulen und Polizisten sind in Deutschland häufig verbeamtet.",
-    "exampleEn": "Teachers at state schools and police officers are frequently civil servants in Germany.",
+    "highlightTarget": "Beamter",
+    "exampleDe": "Mein Onkel arbeitet als Beamter bei der Stadt.",
+    "exampleEn": "My uncle works as a civil servant for the city.",
     "anatomy": {
       "ipa": "[bəˈʔamtə]",
       "caseGovernanceNote": "Der Nomen. Dekliniert wie ein Adjektiv: ein Beamter, der Beamte, die Beamten. Weiblich: die Beamtin. Genitiv Singular: 'des Beamten', Plural: 'die Beamten'.",
@@ -31513,8 +31513,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Femininum",
     "translation": "exception",
     "highlightTarget": "Ausnahme",
-    "exampleDe": "Zu Silvester machen die Nachbarn eine Ausnahme und tolerieren Musik bis spät in die Nacht.",
-    "exampleEn": "On New Year's Eve, the neighbors make an exception and tolerate music until late into the night.",
+    "exampleDe": "Heute machen wir eine Ausnahme und essen Pizza.",
+    "exampleEn": "Today we are making an exception and eating pizza.",
     "anatomy": {
       "ipa": "[ˈaʊ̯sˌnaːmə]",
       "caseGovernanceNote": "Die Nomen. Zweisilbige Substantive auf -e sind meist feminin (die Ausnahme, die Einnahme). Genitiv Singular: 'der Ausnahme', Plural: 'die Ausnahmen'.",
@@ -31573,9 +31573,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "noun",
     "grammarLabel": "Nomen · Maskulinum",
     "translation": "difference · distinction · variation",
-    "highlightTarget": "Unterschiede",
-    "exampleDe": "Es gibt große kulturelle Unterschiede zwischen formellen und informellen Festen.",
-    "exampleEn": "There are big cultural differences between formal and informal parties.",
+    "highlightTarget": "Unterschied",
+    "exampleDe": "Was ist der Unterschied zwischen „Sie“ und „du“?",
+    "exampleEn": "What is the difference between \"Sie\" and \"du\"?",
     "anatomy": {
       "ipa": "[ˈʊntɐˌʃiːt]",
       "caseGovernanceNote": "Der Nomen. Stammform von unterscheiden: maskulin (der Unterschied, der Abschied). Genitiv Singular: 'des Unterschieds / Unterschiedes', Plural: 'die Unterschiede'.",
@@ -31636,8 +31636,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Substantiviertes Adjektiv",
     "translation": "acquaintance · person known to someone",
     "highlightTarget": "Bekannte",
-    "exampleDe": "Zur Silberhochzeit luden sie über fünfzig Verwandte, Freunde und gute Bekannte ein.",
-    "exampleEn": "For their Silver Wedding they invited over fifty relatives, friends, and good acquaintances.",
+    "exampleDe": "Auf dem Fest haben wir viele Bekannte getroffen.",
+    "exampleEn": "At the party we met many acquaintances.",
     "anatomy": {
       "ipa": "[bəˈkantə]",
       "caseGovernanceNote": "Der Nomen. Dekliniert wie ein Adjektiv: ein Bekannter, der Bekannte, die Bekannte (feminin), die Bekannten (plural). Genitiv Singular: 'des Bekannten', Plural: 'die Bekannten'.",
@@ -31696,8 +31696,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Neutrum",
     "translation": "punctuation mark (period · comma · exclamation mark)",
     "highlightTarget": "Satzzeichen",
-    "exampleDe": "In der schriftlichen Einladung dürfen wichtige Satzzeichen wie Kommas und Punkte nicht fehlen.",
-    "exampleEn": "In written invitations, important punctuation marks like commas and periods must not be missing.",
+    "exampleDe": "Der Punkt und das Komma sind wichtige Satzzeichen.",
+    "exampleEn": "The period and the comma are important punctuation marks.",
     "anatomy": {
       "ipa": "[ˈzatsˌtsaɪ̯çn̩]",
       "caseGovernanceNote": "Das Nomen. Zusammensetzung mit Zeichen (das Zeichen): immer Neutrum. Genitiv Singular: 'des Satzzeichens', Plural: 'die Satzzeichen'.",
@@ -31756,9 +31756,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "verb",
     "grammarLabel": "Verb · regelmäßig",
     "translation": "to care for · nurse · maintain · to cultivate (traditions/friendships)",
-    "highlightTarget": "pflege",
-    "exampleDe": "Es ist wichtig, gute Nachbarschaftsbeziehungen regelmäßig zu pflegen.",
-    "exampleEn": "It is important to regularly nurture good neighborly relations.",
+    "highlightTarget": "pflegt",
+    "exampleDe": "Meine Oma pflegt die Blumen im Garten.",
+    "exampleEn": "My grandma takes care of the flowers in the garden.",
     "anatomy": {
       "ipa": "[ˈpfleːɡn̩]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat gepflegt). · Rektion: Bräuche / Freundschaften (Akk) pflegen",
@@ -31839,8 +31839,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Femininum",
     "translation": "alpine pasture hut · mountain cabin",
     "highlightTarget": "Almhütte",
-    "exampleDe": "Nach der anstrengenden Bergwanderung feierten wir den Geburtstag zünftig auf einer gemütlichen Almhütte.",
-    "exampleEn": "After the strenuous mountain hike we celebrated the birthday heartily in a cozy alpine hut.",
+    "exampleDe": "Wir haben am Wochenende in einer Almhütte übernachtet.",
+    "exampleEn": "We stayed overnight in an alpine cabin on the weekend.",
     "anatomy": {
       "ipa": "[ˈalmˌhʏtə]",
       "caseGovernanceNote": "Die Nomen. Zusammensetzung mit Hütte (die Hütte): immer feminin. Genitiv Singular: 'der Almhütte', Plural: 'die Almhütten'.",
@@ -31900,8 +31900,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Verb · trennbar · unregelmäßig",
     "translation": "to stand out · be noticeable · catch someone's eye / attention",
     "highlightTarget": "aufgefallen",
-    "exampleDe": "Mir ist aufgefallen, dass in Deutschland viele Menschen pünktlich auf die Minute sind.",
-    "exampleEn": "I noticed that in Germany many people are punctual to the minute.",
+    "exampleDe": "Mir ist deine neue Tasche sofort aufgefallen.",
+    "exampleEn": "I noticed your new bag right away.",
     "anatomy": {
       "ipa": "[ˈaʊ̯fˌfalən]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'sein' (ist aufgefallen). · Rektion: jemandem (Dat) auffallen",
@@ -31982,8 +31982,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Partizipiales Adjektiv · Adverb",
     "translation": "concluding · final · in conclusion",
     "highlightTarget": "Abschließend",
-    "exampleDe": "Abschließend möchte ich allen danken, die dieses wundervolle Jubiläum ermöglicht haben.",
-    "exampleEn": "In conclusion, I would like to thank all those who made this wonderful anniversary possible.",
+    "exampleDe": "Abschließend möchten wir zusammen ein Foto machen.",
+    "exampleEn": "Finally, we would like to take a photo together.",
     "anatomy": {
       "ipa": "[ˈapˌʃliːsn̩t]",
       "caseGovernanceNote": "Adjektiv mit regelmäßigen Endungen nach bestimmtem, unbestimmtem und ohne Artikel.",
@@ -32041,9 +32041,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "noun",
     "grammarLabel": "Nomen · Femininum",
     "translation": "imperial era · German Empire period (1871–1918) / Austro-Hungarian era",
-    "highlightTarget": "der Kaiserzeit",
-    "exampleDe": "In der Kaiserzeit um 1900 galten beim Wiener Hofball extrem strenge gesellschaftliche Benimmregeln.",
-    "exampleEn": "In the imperial era around 1900, extremely strict social etiquette rules applied at the Vienna court ball.",
+    "highlightTarget": "Kaiserzeit",
+    "exampleDe": "Dieses alte Schloss ist aus der Kaiserzeit.",
+    "exampleEn": "This old castle is from the imperial era.",
     "anatomy": {
       "ipa": "[ˈkaɪ̯zɐˌtsaɪ̯t]",
       "caseGovernanceNote": "Die Nomen. Zusammensetzung mit Zeit (die Zeit): immer feminin. Genitiv Singular: 'der Kaiserzeit', Plural: 'die Kaiserzeiten'.",
@@ -32102,8 +32102,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Femininum",
     "translation": "princess",
     "highlightTarget": "Prinzessin",
-    "exampleDe": "Im prächtigen weißen Brautkleid fühlte sich die Braut für einen Tag wie eine echte Prinzessin.",
-    "exampleEn": "In the magnificent white wedding dress, the bride felt like a real princess for a day.",
+    "exampleDe": "Meine kleine Tochter möchte heute eine Prinzessin sein.",
+    "exampleEn": "My little daughter wants to be a princess today.",
     "anatomy": {
       "ipa": "[pʁɪnˈtsɛsɪn]",
       "caseGovernanceNote": "Die Nomen. Endung -in: immer feminin. Plural verdoppelt das 'n': die Prinzessinnen. Genitiv Singular: 'der Prinzessin', Plural: 'die Prinzessinnen'.",
@@ -32161,8 +32161,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Maskulinum",
     "translation": "hand kiss · kissing a lady's hand (traditional Austrian/Viennese chivalric greeting)",
     "highlightTarget": "Handkuss",
-    "exampleDe": "In Wien war der Handkuss früher eine traditionelle und galante Begrüßung für Damen.",
-    "exampleEn": "In Vienna, the hand kiss was formerly a traditional and chivalrous greeting for ladies.",
+    "exampleDe": "Früher war der Handkuss in Wien sehr bekannt.",
+    "exampleEn": "In the past, the hand kiss was very well known in Vienna.",
     "anatomy": {
       "ipa": "[ˈhantˌkʊs]",
       "caseGovernanceNote": "Der Nomen. Zusammensetzung mit Kuss (der Kuss): maskulin. Genitiv Singular: 'des Handkusses', Plural: 'die Handküsse'.",
@@ -32221,8 +32221,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Interjektion · Ausruf",
     "translation": "Nonsense! Rubbish! Baloney!",
     "highlightTarget": "Quatsch",
-    "exampleDe": "Ach Quatsch, das hast du doch gar nicht so gemeint!",
-    "exampleEn": "Oh nonsense, you didn't mean it that way at all!",
+    "exampleDe": "Ach Quatsch, das stimmt doch gar nicht!",
+    "exampleEn": "Oh nonsense, that isn't true at all!",
     "anatomy": {
       "ipa": "[kvatʃ]",
       "caseGovernanceNote": "Feste Wendung / Redemittel für Alltag und B1-Prüfung. Struktur: 'Ach, Quatsch! / Das ist doch Quatsch!'.",
@@ -32248,22 +32248,22 @@ export const RAW_CARDS_DATA: VocabCard[] = [
       "casePattern": "Feste Wendung im Kontext",
       "registerLabel": "Alltag & Gespräch",
       "formalVariant": {
-        "textDe": "In formellem Kontext: Quatsch!",
-        "textEn": "In formal context: Nonsense! Rubbish! Baloney!",
-        "contextNote": "B1 Prüfung & Gespräch"
+        "textDe": "Das stimmt leider nicht. / Das ist ein Missverständnis.",
+        "textEn": "Unfortunately that is not true. / That is a misunderstanding.",
+        "contextNote": "Höflich & formell"
       },
       "informalVariant": {
-        "textDe": "Im Alltag: Quatsch!",
-        "textEn": "In daily life: Nonsense! Rubbish! Baloney!",
-        "contextNote": "Umgangssprachlich"
+        "textDe": "Ach Quatsch! Das stimmt doch nicht!",
+        "textEn": "Oh nonsense! That isn't true!",
+        "contextNote": "Umgangssprachlich unter Freunden"
       },
       "miniDialog": {
         "speakerA": "Person A",
-        "promptDe": "Ich glaube, der Gastgeber mag mich nicht.",
-        "promptEn": "What do you say about Nonsense! Rubbish! Baloney!?",
+        "promptDe": "Ich glaube, du bist böse auf mich.",
+        "promptEn": "I think you are angry with me.",
         "speakerB": "Person B",
-        "replyDe": "So ein Quatsch! Er hat sich doch riesig gefreut, dass du da bist!",
-        "replyEn": "That is right: Nonsense! Rubbish! Baloney!!"
+        "replyDe": "Ach Quatsch! Ich bin nur ein bisschen müde.",
+        "replyEn": "Oh nonsense! I am just a little tired."
       }
     }
   },
@@ -32275,9 +32275,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "verb",
     "grammarLabel": "Verb · untrennbar · regelmäßig",
     "translation": "to offend · insult · affront",
-    "highlightTarget": "beleidigt",
-    "exampleDe": "Er war sichtlich beleidigt, weil man ihn nicht um Rat gefragt hatte.",
-    "exampleEn": "He was visibly offended because they hadn't asked him for advice.",
+    "highlightTarget": "beleidigen",
+    "exampleDe": "Ich wollte dich nicht beleidigen.",
+    "exampleEn": "I didn't want to offend you.",
     "anatomy": {
       "ipa": "[bəˈlaɪ̯dɪɡn̩]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat beleidigt). · Rektion: jemanden (Akk) beleidigen",
@@ -32358,8 +32358,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Neutrum",
     "translation": "schnitzel (breaded cutlet · classic Wiener Schnitzel)",
     "highlightTarget": "Schnitzel",
-    "exampleDe": "Das Wiener Schnitzel mit Zitrone und Preiselbeeren ist der berühmteste kulinarische Klassiker Österreichs.",
-    "exampleEn": "Wiener schnitzel with lemon and cranberries is Austria's most famous culinary classic.",
+    "exampleDe": "Im Restaurant esse ich gern ein Schnitzel mit Pommes.",
+    "exampleEn": "At the restaurant I like to eat a schnitzel with fries.",
     "anatomy": {
       "ipa": "[ˈʃnɪtsl̩]",
       "caseGovernanceNote": "Das Nomen. Verkleinerungsform auf -el / Speisebegriffe sind meist Neutrum: das Schnitzel. Genitiv Singular: 'des Schnitzels', Plural: 'die Schnitzel'.",
@@ -32418,9 +32418,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "verb",
     "grammarLabel": "Verb · regelmäßig (umgangssprachlich)",
     "translation": "to get · receive · catch (colloquial synonym for 'bekommen')",
-    "highlightTarget": "kriege",
+    "highlightTarget": "kriegen",
     "exampleDe": "Kann ich bitte noch ein Stück Kuchen kriegen?",
-    "exampleEn": "Can I get another piece of cake please?",
+    "exampleEn": "Can I please get another piece of cake?",
     "anatomy": {
       "ipa": "[ˈkʁiːɡn̩]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat gekriegt). · Rektion: etwas (Akk) kriegen",
@@ -32499,9 +32499,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "verb",
     "grammarLabel": "Gemischtes Verb · unregelmäßig",
     "translation": "to call · name · mention",
-    "highlightTarget": "Nennen",
-    "exampleDe": "Nennen Sie bitte die wichtigsten Feste im Jahreslauf.",
-    "exampleEn": "Please name the most important festivals in the course of the year.",
+    "highlightTarget": "nennen",
+    "exampleDe": "Meine Freunde nennen mich oft Leo.",
+    "exampleEn": "My friends often call me Leo.",
     "anatomy": {
       "ipa": "[ˈnɛnən]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat genannt). · Rektion: jemanden (Akk) etwas (Akk) nennen",
@@ -32665,8 +32665,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Adjektiv",
     "translation": "frequent · common (deklinierte Form)",
     "highlightTarget": "häufig",
-    "exampleDe": "Geburtstage und Hochzeiten sind die häufigsten Gründe für große Familienfeiern.",
-    "exampleEn": "Birthdays and weddings are the most frequent reasons for large family gatherings.",
+    "exampleDe": "Wir gehen im Sommer häufig ins Kino.",
+    "exampleEn": "In summer we frequently go to the cinema.",
     "anatomy": {
       "ipa": "[ˈhɔɪ̯fɪç]",
       "caseGovernanceNote": "Adjektiv mit regelmäßigen Endungen nach bestimmtem, unbestimmtem und ohne Artikel.",
@@ -32724,9 +32724,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "verb",
     "grammarLabel": "Verb · trennbar · regelmäßig",
     "translation": "to summarize · sum up · recapitulate",
-    "highlightTarget": "Zusammenfassend",
-    "exampleDe": "Zusammenfassend kann man sagen, dass das Fest ein voller Erfolg war.",
-    "exampleEn": "In summary, one can say that the festival was a complete success.",
+    "highlightTarget": "zusammenfassen",
+    "exampleDe": "Kannst du den Text kurz zusammenfassen?",
+    "exampleEn": "Can you briefly summarize the text?",
     "anatomy": {
       "ipa": "[tsuˈzamənˌfasn̩]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat zusammengefasst). · Rektion: etwas (Akk) zusammenfassen",
@@ -32808,8 +32808,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Femininum",
     "translation": "appointment · date · social arrangement",
     "highlightTarget": "Verabredung",
-    "exampleDe": "Ich habe heute Abend um 19 Uhr eine Verabredung mit Freunden im Kino.",
-    "exampleEn": "I have an arrangement / date with friends at the cinema tonight at 7 p.m.",
+    "exampleDe": "Ich habe heute Abend eine Verabredung mit Freunden.",
+    "exampleEn": "I have plans to meet friends tonight.",
     "anatomy": {
       "ipa": "[fɛɐ̯ˈʔapˌʁeːdʊŋ]",
       "caseGovernanceNote": "Die Nomen. Endung -ung: immer zu 100 % feminin (die Verabredung). Genitiv Singular: 'der Verabredung', Plural: 'die Verabredungen'.",
@@ -32869,8 +32869,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Femininum",
     "translation": "exhibition · show · art display",
     "highlightTarget": "Ausstellung",
-    "exampleDe": "Im Museum für Moderne Kunst gibt es zurzeit eine faszinierende Ausstellung zeitgenössischer Fotografie.",
-    "exampleEn": "In the Museum of Modern Art there is currently a fascinating exhibition of contemporary photography.",
+    "exampleDe": "Im Museum gibt es eine neue Ausstellung.",
+    "exampleEn": "There is a new exhibition at the museum.",
     "anatomy": {
       "ipa": "[ˈaʊ̯sˌʃtɛlʊŋ]",
       "caseGovernanceNote": "Die Nomen. Endung -ung: immer zu 100 % feminin (die Ausstellung). Genitiv Singular: 'der Ausstellung', Plural: 'die Ausstellungen'.",
@@ -32929,9 +32929,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "phrase",
     "grammarLabel": "Themenfeld · Nomen-Phrase",
     "translation": "media in everyday life (internet · smartphone · TV · streaming)",
-    "highlightTarget": "Mediennutzung",
-    "exampleDe": "In Lektion 3 sprechen wir über unsere Mediennutzung im Alltag.",
-    "exampleEn": "In lesson 3 we talk about our media consumption in everyday life.",
+    "highlightTarget": "Medien im Alltag",
+    "exampleDe": "Wir nutzen viele Medien im Alltag, zum Beispiel das Handy.",
+    "exampleEn": "We use a lot of media in everyday life, for example our mobile phone.",
     "anatomy": {
       "ipa": "[ˈmeːdi̯ən ɪm ˈaltak]",
       "caseGovernanceNote": "Feste Wendung / Redemittel für Alltag und B1-Prüfung. Struktur: 'Medien im Alltag [nutzen / konsumieren]'.",
@@ -32957,22 +32957,22 @@ export const RAW_CARDS_DATA: VocabCard[] = [
       "casePattern": "Feste Wendung im Kontext",
       "registerLabel": "Alltag & Gespräch",
       "formalVariant": {
-        "textDe": "In formellem Kontext: Medien im Alltag",
-        "textEn": "In formal context: media in everyday life (internet · smartphone · TV · streaming)",
-        "contextNote": "B1 Prüfung & Gespräch"
+        "textDe": "Wie nutzen Sie digitale Medien im Alltag?",
+        "textEn": "How do you use digital media in everyday life?",
+        "contextNote": "Formell (Sie)"
       },
       "informalVariant": {
-        "textDe": "Im Alltag: Medien im Alltag",
-        "textEn": "In daily life: media in everyday life (internet · smartphone · TV · streaming)",
-        "contextNote": "Umgangssprachlich"
+        "textDe": "Welche Medien nutzt du im Alltag gern?",
+        "textEn": "Which media do you like to use in everyday life?",
+        "contextNote": "Informell (du)"
       },
       "miniDialog": {
         "speakerA": "Person A",
-        "promptDe": "Welche Medien nutzt du im Alltag am häufigsten?",
-        "promptEn": "What do you say about media in everyday life (internet · smartphone · TV · streaming)?",
+        "promptDe": "Welche Medien nutzt du im Alltag am liebsten?",
+        "promptEn": "Which media do you like to use most in everyday life?",
         "speakerB": "Person B",
-        "replyDe": "Ganz klar mein Smartphone für Nachrichten und Musik-Streaming.",
-        "replyEn": "That is right: media in everyday life (internet · smartphone · TV · streaming)!"
+        "replyDe": "Ich benutze mein Handy für Nachrichten und Musik.",
+        "replyEn": "I use my phone for messages and music."
       }
     }
   },
@@ -32984,9 +32984,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "verb",
     "grammarLabel": "Verb · untrennbar · unregelmäßig",
     "translation": "to describe · depict · portray",
-    "highlightTarget": "Beschreiben",
-    "exampleDe": "Beschreiben Sie bitte kurz, worum es in dem Buch geht.",
-    "exampleEn": "Please briefly describe what the book is about.",
+    "highlightTarget": "beschreiben",
+    "exampleDe": "Kannst du bitte das Foto beschreiben?",
+    "exampleEn": "Can you please describe the photo?",
     "anatomy": {
       "ipa": "[bəˈʃʁaɪ̯bn̩]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat beschrieben). · Rektion: etwas (Akk) beschreiben",
@@ -33066,9 +33066,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "noun",
     "grammarLabel": "Nomen · Maskulinum",
     "translation": "media day · daily media consumption routine",
-    "highlightTarget": "Medientage",
-    "exampleDe": "In einem Medientagebuch notieren die Schüler, wie viele Stunden sie an einem Medientag online sind.",
-    "exampleEn": "In a media diary students note down how many hours they are online on a media day.",
+    "highlightTarget": "Medientag",
+    "exampleDe": "Wie sieht ein normaler Medientag bei dir aus?",
+    "exampleEn": "What does a normal media day look like for you?",
     "anatomy": {
       "ipa": "[ˈmeːdi̯ənˌtaːk]",
       "caseGovernanceNote": "Der Nomen. Zusammensetzung mit Tag (der Tag): immer maskulin. Genitiv Singular: 'des Medientags / Medientages', Plural: 'die Medientage'.",
@@ -33126,8 +33126,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Verb · trennbar · unregelmäßig",
     "translation": "to watch · look at · view (a film · video · painting)",
     "highlightTarget": "ansehen",
-    "exampleDe": "Schau mal, das musst du dir unbedingt ansehen!",
-    "exampleEn": "Look, you absolutely have to see this!",
+    "exampleDe": "Ich möchte mir heute Abend einen Film ansehen.",
+    "exampleEn": "I would like to watch a movie tonight.",
     "anatomy": {
       "ipa": "[ˈanˌzeːən]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat angesehen). · Rektion: sich (Dat) einen Film (Akk) ansehen, jemanden (Akk) ansehen",
@@ -33210,8 +33210,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Verb · trennbar · unregelmäßig",
     "translation": "to download (files · music · apps · podcasts)",
     "highlightTarget": "herunterladen",
-    "exampleDe": "Sie können die App kostenlos im App Store herunterladen.",
-    "exampleEn": "You can download the app for free in the App Store.",
+    "exampleDe": "Ich möchte eine neue App herunterladen.",
+    "exampleEn": "I want to download a new app.",
     "anatomy": {
       "ipa": "[hɛˈʁʊntɐˌlaːdn̩]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat heruntergeladen). · Rektion: Dateien (Akk) aus dem Internet herunterladen",
@@ -33291,9 +33291,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "adj",
     "grammarLabel": "Adjektiv (Superlativ)",
     "translation": "most frequently · most often · most common",
-    "highlightTarget": "häufig",
-    "exampleDe": "Welche Social-Media-App nutzt du auf deinem Smartphone am häufigsten?",
-    "exampleEn": "Which social media app do you use most frequently on your smartphone?",
+    "highlightTarget": "häufigsten",
+    "exampleDe": "Welche App benutzt du auf dem Handy am häufigsten?",
+    "exampleEn": "Which app do you use most often on your phone?",
     "anatomy": {
       "ipa": "[am ˈhɔɪ̯fɪçstn̩]",
       "caseGovernanceNote": "Adjektiv mit regelmäßigen Endungen nach bestimmtem, unbestimmtem und ohne Artikel.",
@@ -33351,8 +33351,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Femininum",
     "translation": "order · sequence · chronological order",
     "highlightTarget": "Reihenfolge",
-    "exampleDe": "Bringen Sie die Bilder der Filmhandlung in die richtige Reihenfolge.",
-    "exampleEn": "Put the pictures of the film plot into the correct order.",
+    "exampleDe": "Bringen Sie die Fotos in die richtige Reihenfolge.",
+    "exampleEn": "Please put the photos in the right order.",
     "anatomy": {
       "ipa": "[ˈʁaɪ̯ənˌfɔlɡə]",
       "caseGovernanceNote": "Die Nomen. Zusammensetzung mit Folge (die Folge): immer feminin. Genitiv Singular: 'der Reihenfolge', Plural: 'die Reihenfolgen'.",
@@ -33411,9 +33411,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "noun",
     "grammarLabel": "Nomen · Femininum",
     "translation": "page (book) · website · webpage · side · aspect",
-    "highlightTarget": "Internetseite",
-    "exampleDe": "Auf welcher Internetseite kann man die günstigsten Konzertkarten bestellen?",
-    "exampleEn": "On which website can one order the cheapest concert tickets?",
+    "highlightTarget": "Seite",
+    "exampleDe": "Auf dieser Seite finde ich viele Informationen.",
+    "exampleEn": "On this website I find a lot of information.",
     "anatomy": {
       "ipa": "[ˈzaɪ̯tə]",
       "caseGovernanceNote": "Die Nomen. Zweisilbige Substantive auf -e sind meist feminin (die Seite, die Reise). Genitiv Singular: 'der Seite', Plural: 'die Seiten'.",
@@ -33475,8 +33475,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Maskulinum",
     "translation": "screen · monitor · display",
     "highlightTarget": "Bildschirm",
-    "exampleDe": "Zu viel Zeit vor dem Bildschirm schadet den Augen und dem gesunden Schlaf.",
-    "exampleEn": "Too much screen time harms the eyes and healthy sleep.",
+    "exampleDe": "Ich sitze heute schon lange vor dem Bildschirm.",
+    "exampleEn": "I have already been sitting in front of the screen for a long time today.",
     "anatomy": {
       "ipa": "[ˈbɪltˌʃɪʁm]",
       "caseGovernanceNote": "Der Nomen. Zusammensetzung mit Schirm (der Schirm): immer maskulin. Genitiv Singular: 'des Bildschirms', Plural: 'die Bildschirme'.",
@@ -33536,9 +33536,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "adj",
     "grammarLabel": "Adjektiv (Komparativ)",
     "translation": "cheaper · more inexpensive",
-    "highlightTarget": "billig",
-    "exampleDe": "Online-Streaming ist oft deutlich billiger als regelmäßige Kinobesuche.",
-    "exampleEn": "Online streaming is often significantly cheaper than regular cinema visits.",
+    "highlightTarget": "billiger",
+    "exampleDe": "Dieses Handy ist viel billiger als das andere.",
+    "exampleEn": "This mobile phone is much cheaper than the other one.",
     "anatomy": {
       "ipa": "[ˈbɪlɪç / ˈbɪlɪɡɐ]",
       "caseGovernanceNote": "Adjektiv mit regelmäßigen Endungen nach bestimmtem, unbestimmtem und ohne Artikel.",
@@ -33596,8 +33596,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Adjektiv",
     "translation": "expensive · costly · dear",
     "highlightTarget": "teuer",
-    "exampleDe": "Die neuesten Smartphones mit großen Bildschirmen sind oft extrem teuer.",
-    "exampleEn": "The latest smartphones with large screens are often extremely expensive.",
+    "exampleDe": "Neue Handys sind heute oft sehr teuer.",
+    "exampleEn": "New mobile phones are often very expensive today.",
     "anatomy": {
       "ipa": "[ˈtɔɪ̯ɐ]",
       "caseGovernanceNote": "Adjektiv mit regelmäßigen Endungen nach bestimmtem, unbestimmtem und ohne Artikel.",
@@ -33656,8 +33656,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Adjektiv · Adverb",
     "translation": "slow · slowly",
     "highlightTarget": "langsam",
-    "exampleDe": "Wenn die Internetverbindung so langsam ist, dauert das Herunterladen von Videos ewig.",
-    "exampleEn": "When the internet connection is so slow, downloading videos takes forever.",
+    "exampleDe": "Das Internet ist heute Abend sehr langsam.",
+    "exampleEn": "The internet is very slow tonight.",
     "anatomy": {
       "ipa": "[ˈlaŋˌzaːm]",
       "caseGovernanceNote": "Adjektiv mit regelmäßigen Endungen nach bestimmtem, unbestimmtem und ohne Artikel.",
@@ -33716,8 +33716,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Adjektiv",
     "translation": "easy · simple · light (weight)",
     "highlightTarget": "leicht",
-    "exampleDe": "Moderne Tablets sind sehr leicht und lassen sich überallhin bequem mitnehmen.",
-    "exampleEn": "Modern tablets are very light and can easily be taken anywhere.",
+    "exampleDe": "Mein neuer Laptop ist sehr leicht.",
+    "exampleEn": "My new laptop is very light.",
     "anatomy": {
       "ipa": "[laɪ̯çt]",
       "caseGovernanceNote": "Adjektiv mit regelmäßigen Endungen nach bestimmtem, unbestimmtem und ohne Artikel.",
@@ -33777,8 +33777,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Femininum",
     "translation": "survey · poll · opinion poll",
     "highlightTarget": "Umfrage",
-    "exampleDe": "Laut einer aktuellen Umfrage nutzen 85 Prozent der Deutschen täglich das Internet auf dem Smartphone.",
-    "exampleEn": "According to a recent survey, 85 percent of Germans use the internet daily on their smartphone.",
+    "exampleDe": "Wir machen im Kurs eine Umfrage über Musik.",
+    "exampleEn": "We are doing a survey about music in class.",
     "anatomy": {
       "ipa": "[ˈʊmˌfʁaːɡə]",
       "caseGovernanceNote": "Die Nomen. Zusammensetzung mit Frage (die Frage): immer feminin. Genitiv Singular: 'der Umfrage', Plural: 'die Umfragen'.",
@@ -33838,9 +33838,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "noun",
     "grammarLabel": "Nomen · Neutrum",
     "translation": "device · appliance · gadget · apparatus",
-    "highlightTarget": "Geräte",
-    "exampleDe": "In einem modernen Haushalt sind durchschnittlich über zehn vernetzte Geräte im WLAN angemeldet.",
-    "exampleEn": "In a modern household, an average of over ten networked devices are logged into the Wi-Fi.",
+    "highlightTarget": "Gerät",
+    "exampleDe": "Dieses Gerät funktioniert mit einer App.",
+    "exampleEn": "This device works with an app.",
     "anatomy": {
       "ipa": "[ɡəˈʁɛːt]",
       "caseGovernanceNote": "Das Nomen. Kollektiv- und Sachbegriffe mit Ge- sind meist Neutrum: das Gerät, das Besteck, das Gebäude. Genitiv Singular: 'des Geräts / Gerätes', Plural: 'die Geräte'.",
@@ -33900,8 +33900,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Temporales Adverb",
     "translation": "currently · at present · at the moment",
     "highlightTarget": "Zurzeit",
-    "exampleDe": "Zurzeit läuft eine sehr spannende Krimiserie im Fernsehen.",
-    "exampleEn": "We say: currently · at present · at the moment.",
+    "exampleDe": "Zurzeit sehe ich gern eine neue Serie.",
+    "exampleEn": "Currently I like watching a new series.",
     "anatomy": {
       "ipa": "[tsuːɐ̯ˈtsaɪ̯t]",
       "caseGovernanceNote": "Adverb der Zeit. Bestimmt die Satzstellung (Verb am Ende bei Nebensatz bzw. Inversion bei Adverbien).",
@@ -33923,14 +33923,14 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "connDetails": {
       "connectorClass": "Konjunktionaladverb (Inversion)",
       "verbPositionRule": "Position 1 + Verb + Subjekt (Inversion)",
-      "hauptsatzFirstDe": "Zurzeit läuft eine sehr spannende Krimiserie im Fernsehen.",
-      "hauptsatzFirstEn": "We say: currently · at present · at the moment.",
-      "nebensatzFirstDe": "Zurzeit es so ist, handeln wir.",
-      "nebensatzFirstEn": "Currently · at present · at the moment, we take action.",
+      "hauptsatzFirstDe": "Zurzeit sehe ich gern eine neue Serie.",
+      "hauptsatzFirstEn": "Currently I like watching a new series.",
+      "nebensatzFirstDe": "Ich habe zurzeit viel Arbeit im Büro.",
+      "nebensatzFirstEn": "I currently have a lot of work in the office.",
       "contrastPair": {
-        "partnerWord": "trotzdem / deshalb",
-        "partnerRule": "verändert die Satzstellung",
-        "partnerExample": "Es ist so; deshalb handeln wir."
+        "partnerWord": "deshalb / trotzdem",
+        "partnerRule": "verändert die Satzstellung (Position 1 + Verb + Subjekt)",
+        "partnerExample": "Ich habe zurzeit wenig Zeit, deshalb bleibe ich zu Hause."
       }
     }
   },
@@ -33943,8 +33943,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Vergleichspartikel",
     "translation": "just as ... as · equally · in exactly the same way",
     "highlightTarget": "genauso",
-    "exampleDe": "E-Books sind oft genauso teuer wie gedruckte Bücher.",
-    "exampleEn": "We say: just as ... as · equally · in exactly the same way.",
+    "exampleDe": "Mein Handy ist genauso neu wie dein Handy.",
+    "exampleEn": "My mobile phone is just as new as your mobile phone.",
     "anatomy": {
       "ipa": "[ɡəˈnaʊ̯zoː]",
       "caseGovernanceNote": "Partikel / Adverb. Bestimmt die Satzstellung (Verb am Ende bei Nebensatz bzw. Inversion bei Adverbien).",
@@ -33966,14 +33966,14 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "connDetails": {
       "connectorClass": "Konjunktionaladverb (Inversion)",
       "verbPositionRule": "Position 1 + Verb + Subjekt (Inversion)",
-      "hauptsatzFirstDe": "E-Books sind oft genauso teuer wie gedruckte Bücher.",
-      "hauptsatzFirstEn": "We say: just as ... as · equally · in exactly the same way.",
-      "nebensatzFirstDe": "Genauso ... wie es so ist, handeln wir.",
-      "nebensatzFirstEn": "Just as ... as · equally · in exactly the same way, we take action.",
+      "hauptsatzFirstDe": "Mein Handy ist genauso neu wie dein Handy.",
+      "hauptsatzFirstEn": "My mobile phone is just as new as your mobile phone.",
+      "nebensatzFirstDe": "Der Film ist genauso gut wie das Buch.",
+      "nebensatzFirstEn": "The movie is just as good as the book.",
       "contrastPair": {
-        "partnerWord": "trotzdem / deshalb",
-        "partnerRule": "verändert die Satzstellung",
-        "partnerExample": "Es ist so; deshalb handeln wir."
+        "partnerWord": "größer als / besser als",
+        "partnerRule": "Komparativ mit „als“ bei Unterschieden",
+        "partnerExample": "Dieses Handy ist teurer als mein altes Handy."
       }
     }
   },
@@ -33985,9 +33985,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "verb",
     "grammarLabel": "Verb · regelmäßig",
     "translation": "to whisper",
-    "highlightTarget": "flüstere",
-    "exampleDe": "Bitte flüstere im Lesesaal der Bibliothek!",
-    "exampleEn": "Please whisper in the library reading room!",
+    "highlightTarget": "flüstern",
+    "exampleDe": "Im Kino müssen wir leise flüstern.",
+    "exampleEn": "In the cinema we have to whisper quietly.",
     "anatomy": {
       "ipa": "[ˈflʏstɐn]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat geflüstert). · Rektion: jemandem (Dat) etwas (Akk) ins Ohr flüstern",
@@ -34067,8 +34067,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Femininum",
     "translation": "round · circle (of friends) · group · round of drinks",
     "highlightTarget": "Runde",
-    "exampleDe": "Nach der Filmvorführung saßen wir noch in gemütlicher Runde zusammen und diskutierten über das Ende.",
-    "exampleEn": "After the film screening we sat together in a cozy circle and discussed the ending.",
+    "exampleDe": "Nach dem Film sitzen wir in einer netten Runde zusammen.",
+    "exampleEn": "After the movie we sit together in a nice group.",
     "anatomy": {
       "ipa": "[ˈʁʊndə]",
       "caseGovernanceNote": "Die Nomen. Zweisilbige Substantive auf -e sind meist feminin (die Runde). Genitiv Singular: 'der Runde', Plural: 'die Runden'.",
@@ -34129,8 +34129,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Adjektiv · Adverb",
     "translation": "personal · in person · private · personally",
     "highlightTarget": "persönlich",
-    "exampleDe": "Trotz Social Media schätze ich ein persönliches Gespräch von Angesicht zu Angesicht viel mehr.",
-    "exampleEn": "Despite social media, I value a personal face-to-face conversation much more.",
+    "exampleDe": "Ich spreche lieber persönlich mit meinen Freunden.",
+    "exampleEn": "I prefer to speak with my friends in person.",
     "anatomy": {
       "ipa": "[pɛɐ̯ˈzøːnlɪç]",
       "caseGovernanceNote": "Adjektiv mit regelmäßigen Endungen nach bestimmtem, unbestimmtem und ohne Artikel.",
@@ -34189,9 +34189,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "verb",
     "grammarLabel": "Verb · trennbar · regelmäßig (Alltag)",
     "translation": "to turn on · switch on (TV/light) · to hit on / flirt with (slang)",
-    "highlightTarget": "Mach",
-    "exampleDe": "Mach bitte den Fernseher an, das Fußballspiel fängt gleich an!",
-    "exampleEn": "Please switch on the TV, the football match is starting right away!",
+    "highlightTarget": "anmachen",
+    "exampleDe": "Kannst du bitte das Licht anmachen?",
+    "exampleEn": "Can you please turn on the light?",
     "anatomy": {
       "ipa": "[ˈanˌmaxn̩]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat angemacht). · Rektion: den Fernseher / das Licht (Akk) anmachen",
@@ -34272,9 +34272,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "adj",
     "grammarLabel": "Adjektiv (Komparativ)",
     "translation": "more careful · more cautious",
-    "highlightTarget": "vorsichtig",
-    "exampleDe": "Im Internet sollte man mit seinen persönlichen Daten deutlich vorsichtiger umgehen.",
-    "exampleEn": "On the internet one should be significantly more cautious with personal data.",
+    "highlightTarget": "vorsichtiger",
+    "exampleDe": "Im Internet muss man heute vorsichtiger sein.",
+    "exampleEn": "On the internet one has to be more careful today.",
     "anatomy": {
       "ipa": "[ˈfoːɐ̯ˌzɪçtɪɡɐ]",
       "caseGovernanceNote": "Adjektiv mit regelmäßigen Endungen nach bestimmtem, unbestimmtem und ohne Artikel.",
@@ -34333,8 +34333,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Interjektion · Prädikatives Adjektiv",
     "translation": "pity · shame · too bad (What a pity!)",
     "highlightTarget": "schade",
-    "exampleDe": "Es ist wirklich schade, dass die Theatervorstellung heute ausfällt.",
-    "exampleEn": "It is really a pity that the theater performance is cancelled today.",
+    "exampleDe": "Wie schade, dass du keine Zeit hast!",
+    "exampleEn": "What a pity that you don't have time!",
     "anatomy": {
       "ipa": "[ˈʃaːdə]",
       "caseGovernanceNote": "Feste Wendung / Redemittel für Alltag und B1-Prüfung. Struktur: 'Wie schade! / Es ist schade, dass...'.",
@@ -34360,22 +34360,22 @@ export const RAW_CARDS_DATA: VocabCard[] = [
       "casePattern": "Feste Wendung im Kontext",
       "registerLabel": "Alltag & Gespräch",
       "formalVariant": {
-        "textDe": "In formellem Kontext: schade / Wie schade!",
-        "textEn": "In formal context: pity · shame · too bad (What a pity!)",
-        "contextNote": "B1 Prüfung & Gespräch"
+        "textDe": "Es ist wirklich schade, dass Sie heute nicht kommen können.",
+        "textEn": "It is really a pity that you cannot come today.",
+        "contextNote": "Höflich & formell (Sie)"
       },
       "informalVariant": {
-        "textDe": "Im Alltag: schade / Wie schade!",
-        "textEn": "In daily life: pity · shame · too bad (What a pity!)",
-        "contextNote": "Umgangssprachlich"
+        "textDe": "Oh, wie schade! Dann sehen wir uns nächste Woche.",
+        "textEn": "Oh, what a pity! Then we'll see each other next week.",
+        "contextNote": "Umgangssprachlich unter Freunden"
       },
       "miniDialog": {
         "speakerA": "Person A",
-        "promptDe": "Die Karten für das Konzert von Rammstein sind leider komplett ausverkauft.",
-        "promptEn": "What do you say about pity · shame · too bad (What a pity!)?",
+        "promptDe": "Ich muss heute leider länger arbeiten und kann nicht ins Kino.",
+        "promptEn": "Unfortunately I have to work longer today and can't go to the cinema.",
         "speakerB": "Person B",
-        "replyDe": "Oh, wie schade! Ich hatte mich so darauf gefreut.",
-        "replyEn": "That is right: pity · shame · too bad (What a pity!)!"
+        "replyDe": "Oh, wie schade! Ich habe mich so auf den Film gefreut.",
+        "replyEn": "Oh, what a pity! I was looking forward to the movie so much."
       }
     }
   },
@@ -34387,9 +34387,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "noun",
     "grammarLabel": "Nomen · Femininum",
     "translation": "danger · hazard · risk · peril",
-    "highlightTarget": "Gefahren",
-    "exampleDe": "Viren und betrügerische E-Mails sind große Gefahren für unerfahrene Internetnutzer.",
-    "exampleEn": "Viruses and fraudulent emails are major dangers for inexperienced internet users.",
+    "highlightTarget": "Gefahr",
+    "exampleDe": "Unbekannte Links im Internet sind eine Gefahr.",
+    "exampleEn": "Unknown links on the internet are a danger.",
     "anatomy": {
       "ipa": "[ɡəˈfaːɐ̯]",
       "caseGovernanceNote": "Die Nomen. Nomen auf -ahr sind meist feminin: die Gefahr, die Abfahrt. Genitiv Singular: 'der Gefahr', Plural: 'die Gefahren'.",
@@ -34449,8 +34449,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Lokales Adverb",
     "translation": "everywhere · all over the place · ubiquitously",
     "highlightTarget": "überall",
-    "exampleDe": "Mit einem Smartphone hat man das Internet überall griffbereit.",
-    "exampleEn": "We say: everywhere · all over the place · ubiquitously.",
+    "exampleDe": "Mit dem Handy hat man heute überall Internet.",
+    "exampleEn": "With a mobile phone, you have internet everywhere today.",
     "anatomy": {
       "ipa": "[ˌyːbɐˈʔal]",
       "caseGovernanceNote": "Adverb des Ortes. Bestimmt die Satzstellung (Verb am Ende bei Nebensatz bzw. Inversion bei Adverbien).",
@@ -34472,14 +34472,14 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "connDetails": {
       "connectorClass": "Konjunktionaladverb (Inversion)",
       "verbPositionRule": "Position 1 + Verb + Subjekt (Inversion)",
-      "hauptsatzFirstDe": "Mit einem Smartphone hat man das Internet überall griffbereit.",
-      "hauptsatzFirstEn": "We say: everywhere · all over the place · ubiquitously.",
-      "nebensatzFirstDe": "Überall es so ist, handeln wir.",
-      "nebensatzFirstEn": "Everywhere · all over the place · ubiquitously, we take action.",
+      "hauptsatzFirstDe": "Überall haben die Menschen heute ein Handy dabei.",
+      "hauptsatzFirstEn": "Everywhere today, people carry a mobile phone with them.",
+      "nebensatzFirstDe": "Mit dem Handy hat man heute überall Internet.",
+      "nebensatzFirstEn": "With a mobile phone, you have internet everywhere today.",
       "contrastPair": {
-        "partnerWord": "trotzdem / deshalb",
-        "partnerRule": "verändert die Satzstellung",
-        "partnerExample": "Es ist so; deshalb handeln wir."
+        "partnerWord": "nirgendwo / hier",
+        "partnerRule": "zeigt den Ort an",
+        "partnerExample": "Im Zug hatte ich leider nirgendwo Internet."
       }
     }
   },
@@ -34491,9 +34491,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "noun",
     "grammarLabel": "Substantiviertes Adjektiv",
     "translation": "criminal · offender · cybercriminal",
-    "highlightTarget": "Cyberkriminelle",
-    "exampleDe": "Cyberkriminelle versuchen oft mit gefälschten E-Mails an Passwörter und Bankdaten zu kommen.",
-    "exampleEn": "Cybercriminals often try to obtain passwords and banking information with spoofed emails.",
+    "highlightTarget": "Kriminelle",
+    "exampleDe": "Im Internet gibt es leider auch Kriminelle.",
+    "exampleEn": "Unfortunately there are also criminals on the internet.",
     "anatomy": {
       "ipa": "[kʁimiˈnɛlə]",
       "caseGovernanceNote": "Der Nomen. Dekliniert wie ein Adjektiv: ein Krimineller, der Kriminelle, die Kriminellen. Genitiv Singular: 'des Kriminellen', Plural: 'die Kriminellen'.",
@@ -34551,9 +34551,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "verb",
     "grammarLabel": "Verb · trennbar · regelmäßig",
     "translation": "to pay attention · watch out · mind · look after",
-    "highlightTarget": "auf",
-    "exampleDe": "Pass auf dich auf!",
-    "exampleEn": "Take care of yourself!",
+    "highlightTarget": "aufpassen",
+    "exampleDe": "Im Internet muss man immer gut aufpassen.",
+    "exampleEn": "On the internet you always have to watch out carefully.",
     "anatomy": {
       "ipa": "[ˈaʊ̯fˌpasn̩]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat aufgepasst). · Rektion: auf + Akk aufpassen, Pass auf!",
@@ -34635,8 +34635,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Adjektiv",
     "translation": "dangerous · hazardous · risky · perilous",
     "highlightTarget": "gefährlich",
-    "exampleDe": "Es ist gefährlich, verdächtige Links in unbekannten E-Mails anzuklicken.",
-    "exampleEn": "It is dangerous to click on suspicious links in unknown emails.",
+    "exampleDe": "Manche Webseiten im Internet sind sehr gefährlich.",
+    "exampleEn": "Some websites on the internet are very dangerous.",
     "anatomy": {
       "ipa": "[ɡəˈfɛːɐ̯lɪç]",
       "caseGovernanceNote": "Adjektiv mit regelmäßigen Endungen nach bestimmtem, unbestimmtem und ohne Artikel.",
@@ -34696,8 +34696,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Femininum",
     "translation": "magazine · periodical · journal",
     "highlightTarget": "Zeitschrift",
-    "exampleDe": "Am Kiosk am Bahnhof kaufte er sich eine Zeitschrift über Film und Fotografie.",
-    "exampleEn": "At the station kiosk he bought himself a magazine about film and photography.",
+    "exampleDe": "Ich kaufe am Bahnhof gern eine Zeitschrift.",
+    "exampleEn": "I like to buy a magazine at the train station.",
     "anatomy": {
       "ipa": "[ˈtsaɪ̯tˌʃʁɪft]",
       "caseGovernanceNote": "Die Nomen. Zusammensetzung mit Schrift (die Schrift): immer feminin. Genitiv Singular: 'der Zeitschrift', Plural: 'die Zeitschriften'.",
@@ -34758,8 +34758,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Femininum",
     "translation": "advertising · advertisement · commercial (TV/radio)",
     "highlightTarget": "Werbung",
-    "exampleDe": "Private Fernsehsender unterbrechen spannende Spielfilme alle zwanzig Minuten durch Werbung.",
-    "exampleEn": "Commercial television channels interrupt exciting feature films every twenty minutes with commercials.",
+    "exampleDe": "Im Fernsehen kommt am Abend viel Werbung.",
+    "exampleEn": "In the evening there are many commercials on TV.",
     "anatomy": {
       "ipa": "[ˈvɛʁbʊŋ]",
       "caseGovernanceNote": "Die Nomen. Endung -ung: immer zu 100 % feminin (die Werbung). Genitiv Singular: 'der Werbung', Plural: 'die Werbungen'.",
@@ -34820,9 +34820,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "noun",
     "grammarLabel": "Nomen · Maskulinum",
     "translation": "book publishing company · book publisher",
-    "highlightTarget": "Buchverlage",
-    "exampleDe": "Auf der Frankfurter Buchmesse präsentieren Hunderte von Buchverlagen ihre Neuerscheinungen.",
-    "exampleEn": "At the Frankfurt Book Fair, hundreds of book publishers present their new releases.",
+    "highlightTarget": "Buchverlag",
+    "exampleDe": "Meine Schwester arbeitet bei einem Buchverlag in München.",
+    "exampleEn": "My sister works at a book publisher in Munich.",
     "anatomy": {
       "ipa": "[ˈbuːx fɛɐ̯ˌlaːk]",
       "caseGovernanceNote": "Der Nomen. Zusammensetzung mit Verlag (der Verlag): immer maskulin. Genitiv Singular: 'des Buchverlags / Buchverlages', Plural: 'die Buchverlage'.",
@@ -34881,8 +34881,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Verb · regelmäßig",
     "translation": "to last · take (a certain amount of time)",
     "highlightTarget": "dauert",
-    "exampleDe": "Wie lange dauert die Fahrt mit dem ICE von Frankfurt nach Berlin?",
-    "exampleEn": "How long does the train ride with the ICE from Frankfurt to Berlin take?",
+    "exampleDe": "Der Film dauert heute nur 90 Minuten.",
+    "exampleEn": "The movie only lasts 90 minutes today.",
     "anatomy": {
       "ipa": "[ˈdaʊ̯ɐn]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat gedauert). · Rektion: wie lange dauert etwas?",
@@ -35045,9 +35045,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "noun",
     "grammarLabel": "Nomen · Maskulinum",
     "translation": "favorite sports club / favorite football team",
-    "highlightTarget": "Lieblingsvereins",
-    "exampleDe": "Am Samstagnachmittag schaut er jedes Spiel seines Lieblingsvereins live im Fernsehen.",
-    "exampleEn": "On Saturday afternoon he watches every match of his favorite team live on TV.",
+    "highlightTarget": "Lieblingsverein",
+    "exampleDe": "Am Samstag spielt mein Lieblingsverein im Fernsehen.",
+    "exampleEn": "On Saturday my favorite team is playing on TV.",
     "anatomy": {
       "ipa": "[ˈliːplɪŋsfɛɐ̯ˌʔaɪ̯n]",
       "caseGovernanceNote": "Der Nomen. Zusammensetzung mit Verein (der Verein): immer maskulin. Genitiv Singular: 'des Lieblingsvereins', Plural: 'die Lieblingsvereine'.",
@@ -35107,8 +35107,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Adjektiv",
     "translation": "famous · celebrated · renowned",
     "highlightTarget": "berühmt",
-    "exampleDe": "Das Schloss Neuschwanstein ist auf der ganzen Welt berühmt und zieht Millionen Touristen an.",
-    "exampleEn": "Neuschwanstein Castle is famous worldwide and attracts millions of tourists.",
+    "exampleDe": "Diese Sängerin ist auf der ganzen Welt berühmt.",
+    "exampleEn": "This singer is famous all over the world.",
     "anatomy": {
       "ipa": "[bəˈʁyːmt]",
       "caseGovernanceNote": "Adjektiv mit regelmäßigen Endungen nach bestimmtem, unbestimmtem und ohne Artikel.",
@@ -35167,8 +35167,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Neutrum",
     "translation": "pattern · design (visual) · sample · template · model",
     "highlightTarget": "Muster",
-    "exampleDe": "Der historische Teppich im Schloss zeigt ein kunstvolles orientalisches Muster.",
-    "exampleEn": "The historic carpet in the castle displays an elaborate oriental pattern.",
+    "exampleDe": "Dein neues Hemd hat ein schönes Muster.",
+    "exampleEn": "Your new shirt has a nice pattern.",
     "anatomy": {
       "ipa": "[ˈmʊstɐ]",
       "caseGovernanceNote": "Das Nomen. Nomen auf -er: das Muster (Neutrum!), wie das Fenster, das Zimmer. Genitiv Singular: 'des Musters', Plural: 'die Muster'.",
@@ -35228,8 +35228,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Neutrum",
     "translation": "sheet (of paper) · leaf (botanical) · newspaper (newspaper rag)",
     "highlightTarget": "Blatt",
-    "exampleDe": "Bitte nehmen Sie ein leeres Blatt Papier und schreiben Sie die Zusammenfassung auf.",
-    "exampleEn": "Please take a blank sheet of paper and write down the summary.",
+    "exampleDe": "Gib mir bitte ein Blatt Papier!",
+    "exampleEn": "Please give me a sheet of paper!",
     "anatomy": {
       "ipa": "[blat]",
       "caseGovernanceNote": "Das Nomen. Einsilbige Neutra: das Blatt, das Bild, das Kind. Plural mit Umlaut und -er: die Blätter. Genitiv Singular: 'des Blatts / Blattes', Plural: 'die Blätter'.",
@@ -35289,8 +35289,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Maskulinum (Beruf)",
     "translation": "director (film · movie · theater)",
     "highlightTarget": "Regisseur",
-    "exampleDe": "Der berühmte Regisseur erhielt auf dem Filmfestival einen Oscar für sein Lebenswerk.",
-    "exampleEn": "The famous director received an Oscar at the film festival for his life's work.",
+    "exampleDe": "Der Regisseur hat einen tollen Film gemacht.",
+    "exampleEn": "The director made a great movie.",
     "anatomy": {
       "ipa": "[ʁeʒɪˈsøːɐ̯]",
       "caseGovernanceNote": "Der Nomen. Fremdwort aus dem Französischen auf -eur: immer maskulin (der Regisseur, der Friseur). Weiblich: die Regisseurin. Genitiv Singular: 'des Regisseurs', Plural: 'die Regisseure'.",
@@ -35350,8 +35350,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Paarformel · Zwillingsformel",
     "translation": "laughed and cried (experiencing deep emotional range in a film/story)",
     "highlightTarget": "gelacht und geweint",
-    "exampleDe": "Der Film war so berührend: Das Publikum hat abwechselnd gelacht und geweint.",
-    "exampleEn": "The movie was so touching: the audience alternately laughed and cried.",
+    "exampleDe": "Bei diesem Film haben wir gelacht und geweint.",
+    "exampleEn": "During this movie we laughed and cried.",
     "anatomy": {
       "ipa": "[ɡəˈlaxt ʊnt ɡəˈvaɪ̯nt]",
       "caseGovernanceNote": "Feste Wendung / Redemittel für Alltag und B1-Prüfung. Struktur: 'beim Film haben wir gelacht und geweint'.",
@@ -35377,22 +35377,22 @@ export const RAW_CARDS_DATA: VocabCard[] = [
       "casePattern": "Feste Wendung im Kontext",
       "registerLabel": "Alltag & Gespräch",
       "formalVariant": {
-        "textDe": "In formellem Kontext: lachen und weinen",
-        "textEn": "In formal context: laughed and cried (experiencing deep emotional range in a film/story)",
-        "contextNote": "B1 Prüfung & Gespräch"
+        "textDe": "Der Film war sehr emotional; viele Zuschauer haben gelacht und geweint.",
+        "textEn": "The film was very emotional; many viewers laughed and cried.",
+        "contextNote": "Standardsprache"
       },
       "informalVariant": {
-        "textDe": "Im Alltag: lachen und weinen",
-        "textEn": "In daily life: laughed and cried (experiencing deep emotional range in a film/story)",
-        "contextNote": "Umgangssprachlich"
+        "textDe": "Ich habe im Kino gelacht und geweint!",
+        "textEn": "I laughed and cried in the cinema!",
+        "contextNote": "Im Alltag unter Freunden"
       },
       "miniDialog": {
         "speakerA": "Person A",
-        "promptDe": "Wie fandest du den Kinofilm gestern?",
-        "promptEn": "What do you say about laughed and cried (experiencing deep emotional range in a film/story)?",
+        "promptDe": "Wie war der Film gestern Abend im Kino?",
+        "promptEn": "How was the movie at the cinema last night?",
         "speakerB": "Person B",
-        "replyDe": "Großartig! Eine wunderbare Komödie mit ernsten Momenten – ich habe gelacht und geweint!",
-        "replyEn": "That is right: laughed and cried (experiencing deep emotional range in a film/story)!"
+        "replyDe": "Super! Ich habe beim Film gelacht und geweint.",
+        "replyEn": "Great! I laughed and cried during the movie."
       }
     }
   },
@@ -35404,9 +35404,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "noun",
     "grammarLabel": "Nomen · Maskulinum",
     "translation": "foreigner · foreign citizen · non-national",
-    "highlightTarget": "ausländischen",
-    "exampleDe": "In Großstädten wie Berlin oder Frankfurt hat fast ein Drittel der Bevölkerung einen ausländischen Pass.",
-    "exampleEn": "In large cities like Berlin or Frankfurt, almost a third of the population holds a foreign passport.",
+    "highlightTarget": "Ausländer",
+    "exampleDe": "In unserem Kurs lernen viele Ausländer Deutsch.",
+    "exampleEn": "In our class many foreigners are learning German.",
     "anatomy": {
       "ipa": "[ˈaʊ̯sˌlɛndɐ]",
       "caseGovernanceNote": "Der Nomen. Agens- und Herkunftsbezeichnungen auf -er sind maskulin (der Ausländer). Weiblich: die Ausländerin. Genitiv Singular: 'des Ausländers', Plural: 'die Ausländer'.",
@@ -35466,8 +35466,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Maskulinum",
     "translation": "grandson · grandchild (Plural: grandchildren)",
     "highlightTarget": "Enkel",
-    "exampleDe": "Die Großeltern schauen sich die alten Familienfotos am liebsten zusammen mit ihren Enkeln an.",
-    "exampleEn": "The grandparents like best to look at the old family photos together with their grandchildren.",
+    "exampleDe": "Oma und Opa besuchen am Sonntag ihre Enkel.",
+    "exampleEn": "Grandma and Grandpa are visiting their grandchildren on Sunday.",
     "anatomy": {
       "ipa": "[ˈɛŋkl̩]",
       "caseGovernanceNote": "Der Nomen. Familienbezeichnungen auf -el: der Enkel (Enkelsohn). Weiblich: die Enkelin (Enkeltochter). Genitiv Singular: 'des Enkels', Plural: 'die Enkel'.",
@@ -35527,8 +35527,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Femininum",
     "translation": "message · news · news broadcast · text message",
     "highlightTarget": "Nachricht",
-    "exampleDe": "Er schickte seiner Familie eine kurze WhatsApp-Nachricht, dass er gut in Berlin angekommen ist.",
-    "exampleEn": "He sent his family a brief WhatsApp message that he arrived safely in Berlin.",
+    "exampleDe": "Ich habe dir eine Nachricht auf dem Handy geschickt.",
+    "exampleEn": "I sent you a message on your phone.",
     "anatomy": {
       "ipa": "[ˈnaːxˌʁɪçt]",
       "caseGovernanceNote": "Die Nomen. Nomen auf -icht sind meist feminin: die Nachricht, die Schicht. Genitiv Singular: 'der Nachricht', Plural: 'die Nachrichten'.",
@@ -35588,8 +35588,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Femininum",
     "translation": "reconciliation · making up · peace-making",
     "highlightTarget": "Versöhnung",
-    "exampleDe": "Am emotionalen Ende des Spielfilms kam es zur bewegenden Versöhnung zwischen Vater und Sohn.",
-    "exampleEn": "At the emotional end of the feature film there was a moving reconciliation between father and son.",
+    "exampleDe": "Am Ende vom Film gibt es eine schöne Versöhnung.",
+    "exampleEn": "At the end of the movie there is a nice reconciliation.",
     "anatomy": {
       "ipa": "[fɛɐ̯ˈzøːnʊŋ]",
       "caseGovernanceNote": "Die Nomen. Endung -ung: immer zu 100 % feminin (die Versöhnung). Genitiv Singular: 'der Versöhnung', Plural: 'die Versöhnungen'.",
@@ -35649,8 +35649,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Maskulinum",
     "translation": "spectator · viewer · audience member",
     "highlightTarget": "Zuschauer",
-    "exampleDe": "Über fünfzehn Millionen Zuschauer verfolgten die Übertragung des Endspiels live am Bildschirm.",
-    "exampleEn": "Over fifteen million viewers followed the live broadcast of the finals on screen.",
+    "exampleDe": "Viele Zuschauer haben das Fußballspiel im Fernsehen gesehen.",
+    "exampleEn": "Many viewers watched the football match on TV.",
     "anatomy": {
       "ipa": "[ˈtsuːˌʃaʊ̯ɐ]",
       "caseGovernanceNote": "Der Nomen. Agens-Nomen auf -er: immer maskulin (der Zuschauer). Weibliche Form: die Zuschauerin. Genitiv Singular: 'des Zuschauers', Plural: 'die Zuschauer'.",
@@ -35711,8 +35711,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Maskulinum",
     "translation": "star (celestial body · film star · rating star)",
     "highlightTarget": "Sterne",
-    "exampleDe": "In der Online-Filmkritik hat der neue Blockbuster von den Zuschauern fünf von fünf Sternen bekommen.",
-    "exampleEn": "In the online film review, the new blockbuster received five out of five stars from viewers.",
+    "exampleDe": "Heute Nacht sieht man am Himmel viele Sterne.",
+    "exampleEn": "Tonight you can see many stars in the sky.",
     "anatomy": {
       "ipa": "[ʃtɛʁn]",
       "caseGovernanceNote": "Der Nomen. Einsilbige Maskulina: der Stern, der Mond, der Tag. Genitiv Singular: 'des Sterns / Sternes', Plural: 'die Sterne'.",
@@ -35772,9 +35772,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "adj",
     "grammarLabel": "Adjektiv",
     "translation": "current · present · up-to-date · latest (FALSE FRIEND: not 'actual'!)",
-    "highlightTarget": "aktuell",
-    "exampleDe": "In den Nachrichten berichten die Journalisten über die aktuellen politischen Ereignisse.",
-    "exampleEn": "In the news journalists report on the latest political events.",
+    "highlightTarget": "aktuellen",
+    "exampleDe": "Im Radio höre ich gern die aktuellen Nachrichten.",
+    "exampleEn": "On the radio I like to listen to the latest news.",
     "anatomy": {
       "ipa": "[akˈtu̯ɛl]",
       "caseGovernanceNote": "Adjektiv mit regelmäßigen Endungen nach bestimmtem, unbestimmtem und ohne Artikel.",
@@ -35834,8 +35834,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Femininum",
     "translation": "plot · storyline (of a book/film) · action · deed",
     "highlightTarget": "Handlung",
-    "exampleDe": "Die Handlung des Kriminalromans ist bis zur letzten Seite voller überraschender Wendungen.",
-    "exampleEn": "The plot of the detective novel is full of surprising twists right up to the last page.",
+    "exampleDe": "Die Handlung von diesem Film ist sehr spannend.",
+    "exampleEn": "The plot of this movie is very exciting.",
     "anatomy": {
       "ipa": "[ˈhandlʊŋ]",
       "caseGovernanceNote": "Die Nomen. Endung -ung: immer zu 100 % feminin (die Handlung). Genitiv Singular: 'der Handlung', Plural: 'die Handlungen'.",
@@ -35896,8 +35896,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Temporales Adverb",
     "translation": "last · lastly · most recently · finally",
     "highlightTarget": "Zuletzt",
-    "exampleDe": "Zuletzt habe ich vor drei Wochen im Kino gesessen.",
-    "exampleEn": "We say: last · lastly · most recently · finally.",
+    "exampleDe": "Zuletzt war ich vor zwei Wochen im Kino.",
+    "exampleEn": "Most recently I went to the cinema two weeks ago.",
     "anatomy": {
       "ipa": "[tsuˈlɛtst]",
       "caseGovernanceNote": "Adverb der Zeit. Bestimmt die Satzstellung (Verb am Ende bei Nebensatz bzw. Inversion bei Adverbien).",
@@ -35919,14 +35919,14 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "connDetails": {
       "connectorClass": "Konjunktionaladverb (Inversion)",
       "verbPositionRule": "Position 1 + Verb + Subjekt (Inversion)",
-      "hauptsatzFirstDe": "Zuletzt habe ich vor drei Wochen im Kino gesessen.",
-      "hauptsatzFirstEn": "We say: last · lastly · most recently · finally.",
-      "nebensatzFirstDe": "Zuletzt es so ist, handeln wir.",
-      "nebensatzFirstEn": "Last · lastly · most recently · finally, we take action.",
+      "hauptsatzFirstDe": "Zuletzt war ich vor zwei Wochen im Kino.",
+      "hauptsatzFirstEn": "Most recently I went to the cinema two weeks ago.",
+      "nebensatzFirstDe": "Wann hast du zuletzt ein gutes Buch gelesen?",
+      "nebensatzFirstEn": "When did you last read a good book?",
       "contrastPair": {
-        "partnerWord": "trotzdem / deshalb",
-        "partnerRule": "verändert die Satzstellung",
-        "partnerExample": "Es ist so; deshalb handeln wir."
+        "partnerWord": "zuerst / danach",
+        "partnerRule": "zeigen die Reihenfolge (Position 1 + Verb + Subjekt)",
+        "partnerExample": "Zuerst essen wir etwas, danach gehen wir ins Kino."
       }
     }
   },
@@ -35939,8 +35939,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Maskulinum",
     "translation": "music style · musical genre (Rock · Pop · Jazz · Klassik)",
     "highlightTarget": "Musikstile",
-    "exampleDe": "Auf dem Musikfestival treten Bands mit völlig unterschiedlichen Musikstilen auf – von Pop bis Heavy Metal.",
-    "exampleEn": "At the music festival, bands with completely different music styles perform – from pop to heavy metal.",
+    "exampleDe": "Pop und Rock sind meine liebsten Musikstile.",
+    "exampleEn": "Pop and rock are my favorite music styles.",
     "anatomy": {
       "ipa": "[muˈziːkˌʃtiːl]",
       "caseGovernanceNote": "Der Nomen. Zusammensetzung mit Stil (der Stil): immer maskulin. Genitiv Singular: 'des Musikstils', Plural: 'die Musikstile'.",
@@ -35998,9 +35998,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "adj",
     "grammarLabel": "Adjektiv",
     "translation": "happy · cheerful · merry · joyful",
-    "highlightTarget": "fröhlich",
-    "exampleDe": "Die Musiker spielten ein mitreißendes, fröhliches Lied, zu dem alle Gäste tanzten.",
-    "exampleEn": "The musicians played an infectious, cheerful song that all the guests danced to.",
+    "highlightTarget": "fröhliches",
+    "exampleDe": "Wir hören im Auto gern ein fröhliches Lied.",
+    "exampleEn": "We like to listen to a cheerful song in the car.",
     "anatomy": {
       "ipa": "[ˈfʁøːlɪç]",
       "caseGovernanceNote": "Adjektiv mit regelmäßigen Endungen nach bestimmtem, unbestimmtem und ohne Artikel.",
@@ -36059,9 +36059,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "noun",
     "grammarLabel": "Nomen · Neutrum",
     "translation": "song · track · chant",
-    "highlightTarget": "Volkslied",
-    "exampleDe": "Dieses alte Volkslied kennt in Deutschland fast jedes Kind auswendig.",
-    "exampleEn": "Almost every child in Germany knows this old folk song by heart.",
+    "highlightTarget": "Lied",
+    "exampleDe": "Dieses Lied höre ich jeden Morgen im Radio.",
+    "exampleEn": "I listen to this song on the radio every morning.",
     "anatomy": {
       "ipa": "[liːt]",
       "caseGovernanceNote": "Das Nomen. Einsilbige Neutra: das Lied, das Bild, das Kind. Plural mit -er: die Lieder. Genitiv Singular: 'des Lieds / Liedes', Plural: 'die Lieder'.",
@@ -36121,8 +36121,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Adjektiv · Adverb",
     "translation": "tidy · neat · orderly · proper · (colloquial) decent · substantial",
     "highlightTarget": "ordentlich",
-    "exampleDe": "Sein Schreibtisch ist immer perfekt aufgeräumt und extrem ordentlich.",
-    "exampleEn": "His desk is always perfectly tidied and extremely orderly.",
+    "exampleDe": "Mein Schreibtisch ist heute sehr ordentlich.",
+    "exampleEn": "My desk is very tidy today.",
     "anatomy": {
       "ipa": "[ˈɔʁdntlɪç]",
       "caseGovernanceNote": "Adjektiv mit regelmäßigen Endungen nach bestimmtem, unbestimmtem und ohne Artikel.",
@@ -36180,9 +36180,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "verb",
     "grammarLabel": "Verb · untrennbar · unregelmäßig",
     "translation": "to enjoy · savor · relish (culture · food · life)",
-    "highlightTarget": "Genieße",
-    "exampleDe": "Genieße deinen Feierabend!",
-    "exampleEn": "Enjoy your evening after work!",
+    "highlightTarget": "genieße",
+    "exampleDe": "Am Wochenende genieße ich die ruhige Zeit zu Hause.",
+    "exampleEn": "On the weekend I enjoy the quiet time at home.",
     "anatomy": {
       "ipa": "[ɡəˈniːsn̩]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat genossen). · Rektion: die Musik / das Leben (Akk) genießen",
@@ -36346,8 +36346,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Verb · untrennbar · unregelmäßig",
     "translation": "to disappear · vanish",
     "highlightTarget": "verschwunden",
-    "exampleDe": "Wo ist denn nur meine Brille verschwunden?",
-    "exampleEn": "Where on earth have my glasses vanished to?",
+    "exampleDe": "Meine Brille ist heute Morgen einfach verschwunden.",
+    "exampleEn": "My glasses simply disappeared this morning.",
     "anatomy": {
       "ipa": "[fɛɐ̯ˈʃvɪndn̩]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'sein' (ist verschwunden). · Rektion: aus / hinter + Dat verschwinden",
@@ -36427,8 +36427,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Verb · regelmäßig",
     "translation": "to work out · go smoothly · succeed (colloquial)",
     "highlightTarget": "geklappt",
-    "exampleDe": "Hat alles wie geplant geklappt?",
-    "exampleEn": "Did everything work out as planned?",
+    "exampleDe": "Hat gestern beim Termin alles gut geklappt?",
+    "exampleEn": "Did everything go well at the appointment yesterday?",
     "anatomy": {
       "ipa": "[ˈklapn̩]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat geklappt). · Rektion: es klappt mit + Dat",
@@ -36508,8 +36508,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Femininum",
     "translation": "operation · handling (of devices) · waitstaff · service (restaurant)",
     "highlightTarget": "Bedienung",
-    "exampleDe": "Die Touch-Bedienung dieses neuen Tablets ist intuitiv und kinderleicht.",
-    "exampleEn": "The touch operation of this new tablet is intuitive and very easy.",
+    "exampleDe": "Die Bedienung von diesem Handy ist sehr einfach.",
+    "exampleEn": "Operating this cell phone is very easy.",
     "anatomy": {
       "ipa": "[bəˈdiːnʊŋ]",
       "caseGovernanceNote": "Die Nomen. Endung -ung: immer zu 100 % feminin (die Bedienung). Genitiv Singular: 'der Bedienung', Plural: 'die Bedienungen'.",
@@ -36569,8 +36569,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Neutrum",
     "translation": "castle · palace · chateau · lock (door · padlock)",
     "highlightTarget": "Schloss",
-    "exampleDe": "König Ludwig II. von Bayern ließ das weltberühmte Schloss Neuschwanstein erbauen.",
-    "exampleEn": "King Ludwig II of Bavaria had the world-famous Neuschwanstein Castle built.",
+    "exampleDe": "Am Wochenende besuchen wir ein altes Schloss in Bayern.",
+    "exampleEn": "On the weekend we are visiting an old castle in Bavaria.",
     "anatomy": {
       "ipa": "[ʃlɔs]",
       "caseGovernanceNote": "Das Nomen. Einsilbige Neutra mit Doppel-s: das Schloss → die Schlösser. Genitiv Singular: 'des Schlosses', Plural: 'die Schlösser'.",
@@ -36632,8 +36632,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Neutrum",
     "translation": "member (of a club · library · band · choir)",
     "highlightTarget": "Mitglied",
-    "exampleDe": "Als Mitglied der Stadtbibliothek kann man unbegrenzt E-Books und Hörbücher online ausleihen.",
-    "exampleEn": "As a member of the municipal library one can borrow unlimited e-books and audiobooks online.",
+    "exampleDe": "Ich bin seit einem Jahr Mitglied in einem Sportverein.",
+    "exampleEn": "I have been a member of a sports club for one year.",
     "anatomy": {
       "ipa": "[ˈmɪtˌɡliːt]",
       "caseGovernanceNote": "Das Nomen. Zusammensetzung mit Glied (das Glied): immer Neutrum (das Mitglied, das Körperglied). Genitiv Singular: 'des Mitglieds / Mitgliedes', Plural: 'die Mitglieder'.",
@@ -36693,8 +36693,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Partizipiales Adjektiv",
     "translation": "completed · concluded · finished · locked (door)",
     "highlightTarget": "abgeschlossen",
-    "exampleDe": "Das Studium ist erfolgreich abgeschlossen, und die Abschlussfeier findet am Freitag statt.",
-    "exampleEn": "The degree is successfully completed, and the graduation ceremony takes place on Friday.",
+    "exampleDe": "Unser Deutschkurs ist jetzt abgeschlossen.",
+    "exampleEn": "Our German course is now finished.",
     "anatomy": {
       "ipa": "[ˈapɡəˌʃlɔsn̩]",
       "caseGovernanceNote": "Adjektiv mit regelmäßigen Endungen nach bestimmtem, unbestimmtem und ohne Artikel.",
@@ -36754,8 +36754,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Adjektiv",
     "translation": "within easy reach · ready to hand · readily available",
     "highlightTarget": "griffbereit",
-    "exampleDe": "Auf Reisen sollte man das Ticket und das Smartphone immer griffbereit in der Tasche haben.",
-    "exampleEn": "When traveling, you should always have your ticket and smartphone ready at hand in your bag.",
+    "exampleDe": "Auf Reisen habe ich mein Ticket immer griffbereit.",
+    "exampleEn": "When traveling I always keep my ticket within easy reach.",
     "anatomy": {
       "ipa": "[ˈɡʁɪfbəˌʁaɪ̯t]",
       "caseGovernanceNote": "Adjektiv mit regelmäßigen Endungen nach bestimmtem, unbestimmtem und ohne Artikel.",
@@ -36815,8 +36815,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Adjektiv · Adverb",
     "translation": "tight · scarce · short · barely · just under",
     "highlightTarget": "knapp",
-    "exampleDe": "Die Zeit vor der Premiere des Theaterstücks war extrem knapp, aber alles wurde rechtzeitig fertig.",
-    "exampleEn": "Time before the theater premiere was extremely tight, but everything was finished on time.",
+    "exampleDe": "Wir müssen los, die Zeit ist sehr knapp.",
+    "exampleEn": "We have to go, time is very tight.",
     "anatomy": {
       "ipa": "[knap]",
       "caseGovernanceNote": "Adjektiv mit regelmäßigen Endungen nach bestimmtem, unbestimmtem und ohne Artikel.",
@@ -36876,8 +36876,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Femininum",
     "translation": "structure · outline · breakdown · table of contents",
     "highlightTarget": "Gliederung",
-    "exampleDe": "Für die Präsentation über deutsche Medienlandschaft erstellte sie eine übersichtliche Gliederung.",
-    "exampleEn": "For the presentation on the German media landscape, she created a well-structured outline.",
+    "exampleDe": "Für meine Präsentation schreibe ich zuerst eine kurze Gliederung.",
+    "exampleEn": "For my presentation I first write a short outline.",
     "anatomy": {
       "ipa": "[ˈɡliːdəʁʊŋ]",
       "caseGovernanceNote": "Die Nomen. Endung -ung: immer zu 100 % feminin (die Gliederung). Genitiv Singular: 'der Gliederung', Plural: 'die Gliederungen'.",
@@ -36936,8 +36936,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Neutrum",
     "translation": "role model · paragon · ideal · example",
     "highlightTarget": "Vorbild",
-    "exampleDe": "Viele junge Schauspieler und Musiker haben berühmte Künstler als großes Vorbild.",
-    "exampleEn": "Many young actors and musicians look up to famous artists as big role models.",
+    "exampleDe": "Meine große Schwester ist ein wichtiges Vorbild für mich.",
+    "exampleEn": "My big sister is an important role model for me.",
     "anatomy": {
       "ipa": "[ˈfoːɐ̯ˌbɪlt]",
       "caseGovernanceNote": "Das Nomen. Zusammensetzung mit Bild (das Bild): immer Neutrum. Genitiv Singular: 'des Vorbilds / Vorbildes', Plural: 'die Vorbilder'.",
@@ -36995,9 +36995,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "verb",
     "grammarLabel": "Verb · regelmäßig",
     "translation": "to cancel · terminate (a subscription/contract) · to quit / fire",
-    "highlightTarget": "kündige",
-    "exampleDe": "Ich möchte mein Zeitungsabonnement zum nächstmöglichen Termin kündigen.",
-    "exampleEn": "I would like to cancel my newspaper subscription at the earliest possible date.",
+    "highlightTarget": "kündigen",
+    "exampleDe": "Ich möchte meinen Vertrag im Fitnessstudio kündigen.",
+    "exampleEn": "I would like to cancel my contract at the gym.",
     "anatomy": {
       "ipa": "[ˈkʏndɪɡn̩]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat gekündigt). · Rektion: einen Vertrag / ein Abo (Akk) kündigen",
@@ -37078,8 +37078,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Maskulinum",
     "translation": "self-timer (camera · smartphone photo)",
     "highlightTarget": "Selbstauslöser",
-    "exampleDe": "Um alle Freunde auf das Erinnerungsfoto vor dem Schloss zu bekommen, stellte er den Selbstauslöser auf zehn Sekunden.",
-    "exampleEn": "To get all friends into the souvenir photo in front of the castle, he set the self-timer to ten seconds.",
+    "exampleDe": "Für das Gruppenfoto benutzen wir den Selbstauslöser am Handy.",
+    "exampleEn": "For the group photo we use the self-timer on the phone.",
     "anatomy": {
       "ipa": "[ˈzɛlpstʔaʊ̯sˌløːzɐ]",
       "caseGovernanceNote": "Der Nomen. Agens-Nomen auf -er: immer maskulin (der Auslöser, der Selbstauslöser). Genitiv Singular: 'des Selbstauslösers', Plural: 'die Selbstauslöser'.",
@@ -37139,8 +37139,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Verb · untrennbar · unregelmäßig",
     "translation": "to be published / released (book · album) · to appear · turn up",
     "highlightTarget": "erscheint",
-    "exampleDe": "Die Zeitung erscheint täglich von Montag bis Samstag.",
-    "exampleEn": "The newspaper is published daily from Monday to Saturday.",
+    "exampleDe": "Die neue Zeitung erscheint jeden Freitag.",
+    "exampleEn": "The new newspaper comes out every Friday.",
     "anatomy": {
       "ipa": "[ɛɐ̯ˈʃaɪ̯nən]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'sein' (ist erschienen). · Rektion: erscheinen",
@@ -37221,8 +37221,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Femininum",
     "translation": "entertainment · amusement · conversation · talk",
     "highlightTarget": "Unterhaltung",
-    "exampleDe": "Das Fernsehen bietet eine bunte Mischung aus Information, Bildung und reiner Unterhaltung.",
-    "exampleEn": "Television offers a colorful mix of information, education, and pure entertainment.",
+    "exampleDe": "Am Abend schaue ich zur Unterhaltung gern einen Film.",
+    "exampleEn": "In the evening I like to watch a movie for entertainment.",
     "anatomy": {
       "ipa": "[ˌʊntɐˈhaltʊŋ]",
       "caseGovernanceNote": "Die Nomen. Endung -ung: immer zu 100 % feminin (die Unterhaltung). Genitiv Singular: 'der Unterhaltung', Plural: 'die Unterhaltungen'.",
@@ -37282,8 +37282,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Femininum",
     "translation": "film adaptation · screen version (of a book/legend)",
     "highlightTarget": "Verfilmung",
-    "exampleDe": "Die Verfilmung des Lebens von König Ludwig II. lockte Hunderttausende Zuschauer in die Kinos.",
-    "exampleEn": "The movie adaptation of the life of King Ludwig II attracted hundreds of thousands of viewers to cinemas.",
+    "exampleDe": "Das Buch ist toll, aber die Verfilmung gefällt mir nicht.",
+    "exampleEn": "The book is great, but I don't like the film adaptation.",
     "anatomy": {
       "ipa": "[fɛɐ̯ˈfɪlmʊŋ]",
       "caseGovernanceNote": "Die Nomen. Endung -ung: immer zu 100 % feminin (die Verfilmung). Genitiv Singular: 'der Verfilmung', Plural: 'die Verfilmungen'.",
@@ -37341,9 +37341,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "noun",
     "grammarLabel": "Eigenname · Kultur · Architektur",
     "translation": "Neuschwanstein (famous 19th-century fairy-tale castle in Bavaria built by Ludwig II)",
-    "highlightTarget": "-",
-    "exampleDe": "Schloss Neuschwanstein im Allgäu diente Walt Disney als direktes Vorbild für das berühmte Aschenputtel-Märchenschloss.",
-    "exampleEn": "Neuschwanstein Castle in the Allgäu served Walt Disney as the direct model for the famous Cinderella fairy-tale castle.",
+    "highlightTarget": "Neuschwanstein",
+    "exampleDe": "Viele Touristen besuchen im Urlaub das Schloss Neuschwanstein.",
+    "exampleEn": "Many tourists visit Neuschwanstein Castle on vacation.",
     "anatomy": {
       "ipa": "[nɔɪ̯ˈʃvaːnʃtaɪ̯n]",
       "caseGovernanceNote": "Das Nomen. Burg- und Schlossnamen auf -stein sind Neutrum (das Schloss Neuschwanstein). Genitiv Singular: 'von Neuschwanstein / Neuschwansteins', Plural: '-'.",
@@ -37402,8 +37402,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Neutrum",
     "translation": "fairy-tale castle",
     "highlightTarget": "Märchenschloss",
-    "exampleDe": "Mit seinen weißen Türmen vor den Alpen sieht Neuschwanstein aus wie ein echtes Märchenschloss.",
-    "exampleEn": "With its white towers against the Alps, Neuschwanstein looks like a real fairy-tale castle.",
+    "exampleDe": "Neuschwanstein sieht aus wie ein echtes Märchenschloss.",
+    "exampleEn": "Neuschwanstein looks like a real fairy-tale castle.",
     "anatomy": {
       "ipa": "[ˈmɛːɐ̯çn̩ˌʃlɔs]",
       "caseGovernanceNote": "Das Nomen. Zusammensetzung mit Schloss (das Schloss): immer Neutrum. Genitiv Singular: 'des Märchenschlosses', Plural: 'die Märchenschlösser'.",
@@ -37462,8 +37462,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Maskulinum (Beruf)",
     "translation": "leading actor · main star · protagonist",
     "highlightTarget": "Hauptdarsteller",
-    "exampleDe": "Der Hauptdarsteller überzeugte die Kritiker mit seiner schauspielerischen Leistung als junger König.",
-    "exampleEn": "The leading actor convinced the critics with his performance as the young king.",
+    "exampleDe": "Der Hauptdarsteller in diesem Film spielt seine Rolle sehr gut.",
+    "exampleEn": "The leading actor in this movie plays his role very well.",
     "anatomy": {
       "ipa": "[ˈhaʊ̯ptdaːɐ̯ˌʃtɛlɐ]",
       "caseGovernanceNote": "Der Nomen. Agens-Nomen auf -er: immer maskulin (der Darsteller). Weiblich: die Hauptdarstellerin. Genitiv Singular: 'des Hauptdarstellers', Plural: 'die Hauptdarsteller'.",
@@ -37521,9 +37521,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "noun",
     "grammarLabel": "Nomen · Femininum",
     "translation": "opera (musical work and opera house)",
-    "highlightTarget": "Opern",
-    "exampleDe": "König Ludwig II. war ein glühender Verehrer der romantischen Opern von Richard Wagner.",
-    "exampleEn": "King Ludwig II was an ardent admirer of the romantic operas of Richard Wagner.",
+    "highlightTarget": "Oper",
+    "exampleDe": "Am Samstag gehen meine Eltern zusammen in die Oper.",
+    "exampleEn": "On Saturday my parents are going to the opera together.",
     "anatomy": {
       "ipa": "[ˈoːpɐ]",
       "caseGovernanceNote": "Die Nomen. Nomen aus dem Italienischen auf -er sind meist feminin: die Oper (ital. opera). Genitiv Singular: 'der Oper', Plural: 'die Opern'.",
@@ -37582,8 +37582,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Maskulinum",
     "translation": "female choir · women's chorus",
     "highlightTarget": "Frauenchor",
-    "exampleDe": "Der Frauenchor sang in der Schlosskapelle wunderschöne traditionelle Lieder.",
-    "exampleEn": "The women's choir sang beautiful traditional songs in the castle chapel.",
+    "exampleDe": "Meine Tante singt jeden Dienstag in einem Frauenchor.",
+    "exampleEn": "My aunt sings in a women's choir every Tuesday.",
     "anatomy": {
       "ipa": "[ˈfʁaʊ̯ənˌkoːɐ̯]",
       "caseGovernanceNote": "Der Nomen. Zusammensetzung mit Chor (der Chor): immer maskulin. Genitiv Singular: 'des Frauenchors / Frauenchores', Plural: 'die Frauenchöre'.",
@@ -37642,9 +37642,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "noun",
     "grammarLabel": "Nomen · Maskulinum",
     "translation": "conversation excerpt · audio clip of dialogue",
-    "highlightTarget": "Gesprächsausschnitte",
-    "exampleDe": "Hören Sie die vier kurzen Gesprächsausschnitte und ordnen Sie die passenden Fotos zu.",
-    "exampleEn": "Listen to the four short dialogue excerpts and match the corresponding photos.",
+    "highlightTarget": "Gesprächsausschnitt",
+    "exampleDe": "Im Kurs hören wir jetzt einen kurzen Gesprächsausschnitt.",
+    "exampleEn": "In the course we are now listening to a short conversation excerpt.",
     "anatomy": {
       "ipa": "[ɡəˈʃpʁɛːçsˌʔaʊ̯sʃnɪt]",
       "caseGovernanceNote": "Der Nomen. Zusammensetzung mit Ausschnitt (der Ausschnitt): maskulin. Genitiv Singular: 'des Gesprächsausschnitts', Plural: 'die Gesprächsausschnitte'.",
@@ -37702,9 +37702,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "phrase",
     "grammarLabel": "Feste Wendung · Zahlungsart",
     "translation": "by bank transfer / bank wire",
-    "highlightTarget": "per Überweisung",
-    "exampleDe": "Sie können die Kinokarten bequem per Überweisung oder Kreditkarte bezahlen.",
-    "exampleEn": "You can conveniently pay for the cinema tickets by bank transfer or credit card.",
+    "highlightTarget": "per Überweisung bezahlen",
+    "exampleDe": "Kann ich die Rechnung auch per Überweisung bezahlen?",
+    "exampleEn": "Can I also pay the bill by bank transfer?",
     "anatomy": {
       "ipa": "[pɛɐ̯ ˌyːbɐˈvaɪ̯zʊŋ]",
       "caseGovernanceNote": "Feste Wendung / Redemittel für Alltag und B1-Prüfung. Struktur: 'bezahlen per Überweisung'.",
@@ -37730,22 +37730,22 @@ export const RAW_CARDS_DATA: VocabCard[] = [
       "casePattern": "Feste Wendung im Kontext",
       "registerLabel": "Alltag & Gespräch",
       "formalVariant": {
-        "textDe": "In formellem Kontext: per Überweisung bezahlen",
-        "textEn": "In formal context: by bank transfer / bank wire",
-        "contextNote": "B1 Prüfung & Gespräch"
+        "textDe": "Können wir die Rechnung per Überweisung bezahlen?",
+        "textEn": "Can we pay the invoice by bank transfer?",
+        "contextNote": "Formell & Geschäftlich"
       },
       "informalVariant": {
-        "textDe": "Im Alltag: per Überweisung bezahlen",
-        "textEn": "In daily life: by bank transfer / bank wire",
-        "contextNote": "Umgangssprachlich"
+        "textDe": "Ich bezahle das Geld einfach per Überweisung.",
+        "textEn": "I will simply pay the money by bank transfer.",
+        "contextNote": "Alltag"
       },
       "miniDialog": {
-        "speakerA": "Person A",
-        "promptDe": "Wie kann ich die Eintrittskarten bezahlen?",
-        "promptEn": "What do you say about by bank transfer / bank wire?",
-        "speakerB": "Person B",
-        "replyDe": "Entweder online mit PayPal oder per Überweisung auf unser Konto.",
-        "replyEn": "That is right: by bank transfer / bank wire!"
+        "speakerA": "Kunde",
+        "promptDe": "Wie kann ich die Tickets bezahlen?",
+        "promptEn": "How can I pay for the tickets?",
+        "speakerB": "Verkäuferin",
+        "replyDe": "Sie können bar oder per Überweisung bezahlen.",
+        "replyEn": "You can pay in cash or by bank transfer."
       }
     }
   },
@@ -37757,9 +37757,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "verb",
     "grammarLabel": "Verb · trennbar · unregelmäßig",
     "translation": "to hand in · drop off · submit (documents/jackets/votes)",
-    "highlightTarget": "geben",
-    "exampleDe": "Bitte geben Sie Ihre Jacken an der Theatergarderobe ab.",
-    "exampleEn": "Please leave your jackets at the theater cloakroom.",
+    "highlightTarget": "abgeben",
+    "exampleDe": "Ich muss meine Hausaufgaben morgen beim Lehrer abgeben.",
+    "exampleEn": "I have to hand in my homework to the teacher tomorrow.",
     "anatomy": {
       "ipa": "[ˈapˌɡeːbn̩]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat abgegeben). · Rektion: etwas (Akk) an der Garderobe / bei + Dat abgeben",
@@ -37841,8 +37841,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Femininum",
     "translation": "speech bubble (in comics · cartoons · textbooks)",
     "highlightTarget": "Sprechblasen",
-    "exampleDe": "In Comics und Sprachlehrbüchern stehen die Dialoge der Figuren in bunten Sprechblasen.",
-    "exampleEn": "In comics and language textbooks, the characters' dialogues appear in colorful speech bubbles.",
+    "exampleDe": "In diesem Comic stehen kurze Sätze in den Sprechblasen.",
+    "exampleEn": "In this comic, short sentences are in the speech bubbles.",
     "anatomy": {
       "ipa": "[ˈʃpʁɛçˌblaːzə]",
       "caseGovernanceNote": "Die Nomen. Zusammensetzung mit Blase (die Blase): immer feminin. Genitiv Singular: 'der Sprechblase', Plural: 'die Sprechblasen'.",
@@ -37900,8 +37900,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Maskulinum (Kurzwort)",
     "translation": "celebrity · VIP (short for Prominenter)",
     "highlightTarget": "Promis",
-    "exampleDe": "Im Klatschmagazin berichten Reporter täglich über das Liebesleben deutscher Promis.",
-    "exampleEn": "In gossip magazines, reporters report daily on the love lives of German celebrities.",
+    "exampleDe": "In dieser Zeitschrift gibt es viele Fotos von Promis.",
+    "exampleEn": "In this magazine there are many photos of celebrities.",
     "anatomy": {
       "ipa": "[ˈpʁoːmi]",
       "caseGovernanceNote": "Der Nomen. Kurzwörter auf -i aus dem Medienbereich sind maskulin/neutral, Plural mit -s: der Promi → die Promis. Genitiv Singular: 'des Promis', Plural: 'die Promis'.",
@@ -37961,8 +37961,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Verb · untrennbar · unregelmäßig",
     "translation": "to oversleep · to miss something by sleeping",
     "highlightTarget": "verschlafen",
-    "exampleDe": "Tut mir leid, mein Wecker war kaputt und ich habe verschlafen.",
-    "exampleEn": "I'm sorry, my alarm was broken and I overslept.",
+    "exampleDe": "Oh nein, ich habe heute Morgen leider verschlafen!",
+    "exampleEn": "Oh no, unfortunately I overslept this morning!",
     "anatomy": {
       "ipa": "[fɛɐ̯ˈʃlaːfn̩]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat verschlafen). · Rektion: verschlafen",
@@ -38043,8 +38043,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Verb · trennbar · unregelmäßig",
     "translation": "to fall asleep · nod off · drift off to sleep",
     "highlightTarget": "einschlafen",
-    "exampleDe": "Ich kann bei dem Straßenlärm einfach nicht einschlafen.",
-    "exampleEn": "I simply cannot fall asleep with that street noise.",
+    "exampleDe": "Ich bin müde und kann heute schnell einschlafen.",
+    "exampleEn": "I am tired and can fall asleep quickly today.",
     "anatomy": {
       "ipa": "[ˈaɪ̯nˌʃlaːfn̩]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'sein' (ist eingeschlafen). · Rektion: leicht / schwer einschlafen",
@@ -38126,8 +38126,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Femininum (Beruf)",
     "translation": "television presenter · TV host · moderator (female)",
     "highlightTarget": "Moderatorin",
-    "exampleDe": "Die bekannte Moderatorin führte charmant durch die festliche Preisverleihung.",
-    "exampleEn": "The well-known presenter guided charmingly through the festive award ceremony.",
+    "exampleDe": "Die Moderatorin stellt den Gästen im Studio viele Fragen.",
+    "exampleEn": "The TV host asks the guests in the studio many questions.",
     "anatomy": {
       "ipa": "[modeʁaˈtoːʁɪn]",
       "caseGovernanceNote": "Die Nomen. Weibliche Berufsbezeichnungen auf -in sind immer feminin (die Moderatorin, die Journalistin). Genitiv Singular: 'der Moderatorin', Plural: 'die Moderatorinnen'.",
@@ -38187,8 +38187,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Adjektiv",
     "translation": "smooth · slick · slippery (ice/roads) · sleek",
     "highlightTarget": "glatt",
-    "exampleDe": "Vorsicht im Winter vor dem Opernhaus: Die Gehwege sind spiegelglatt!",
-    "exampleEn": "Careful in winter in front of the opera house: the sidewalks are like a sheet of ice!",
+    "exampleDe": "Vorsicht, die Straße ist im Winter oft glatt!",
+    "exampleEn": "Careful, the street is often slippery in winter!",
     "anatomy": {
       "ipa": "[ɡlat]",
       "caseGovernanceNote": "Adjektiv mit regelmäßigen Endungen nach bestimmtem, unbestimmtem und ohne Artikel.",
@@ -38247,9 +38247,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "verb",
     "grammarLabel": "Verb · trennbar · unregelmäßig",
     "translation": "to read off · read aloud from a script/screen · to read (a meter/value)",
-    "highlightTarget": "lies",
-    "exampleDe": "Bitte sprich frei und lies nicht jedes Wort vom Zettel ab!",
-    "exampleEn": "Please speak freely and don't read every word off the sheet!",
+    "highlightTarget": "ablesen",
+    "exampleDe": "Beim Vortrag darfst du nicht alles vom Blatt ablesen.",
+    "exampleEn": "During the presentation you must not read everything off the paper.",
     "anatomy": {
       "ipa": "[ˈapˌleːzn̩]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat abgelesen). · Rektion: einen Text / Zähler (Akk) ablesen",
@@ -38330,8 +38330,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Maskulinum",
     "translation": "joke · gag · wit · humor",
     "highlightTarget": "Witze",
-    "exampleDe": "In der Comedy-Show erzählte der Moderator viele lustige Witze über den deutschen Alltag.",
-    "exampleEn": "In the comedy show the host told many funny jokes about German everyday life.",
+    "exampleDe": "Mein Freund erzählt immer sehr lustige Witze.",
+    "exampleEn": "My friend always tells very funny jokes.",
     "anatomy": {
       "ipa": "[vɪts]",
       "caseGovernanceNote": "Der Nomen. Einsilbige Maskulina: der Witz, der Sitz, der Blitz. Genitiv Singular: 'des Witzes', Plural: 'die Witze'.",
@@ -38392,8 +38392,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Verb · trennbar · unregelmäßig",
     "translation": "to drive there · travel there · go there (by vehicle)",
     "highlightTarget": "hinfahren",
-    "exampleDe": "Wie lange dauert es, bis wir dort hinfahren?",
-    "exampleEn": "How long does it take to drive there?",
+    "exampleDe": "Der See ist schön, wollen wir morgen hinfahren?",
+    "exampleEn": "The lake is nice, do we want to drive there tomorrow?",
     "anatomy": {
       "ipa": "[ˈhɪnˌfaːʁən]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'sein' (ist hingefahren). · Rektion: zu + Dat / nach + Dat hinfahren",
@@ -38474,9 +38474,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "verb",
     "grammarLabel": "Verb · trennbar · unregelmäßig",
     "translation": "to proceed · act · take action · to have priority · to go ahead",
-    "highlightTarget": "vor",
-    "exampleDe": "Sicherheit geht immer vor!",
-    "exampleEn": "Safety always comes first!",
+    "highlightTarget": "vorgehen",
+    "exampleDe": "Wir haben ein Problem. Wie sollen wir vorgehen?",
+    "exampleEn": "We have a problem. How should we proceed?",
     "anatomy": {
       "ipa": "[ˈfoːɐ̯ˌɡeːən]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'sein' (ist vorgegangen). · Rektion: wie vorgehen?, etwas (Nom) geht vor",
@@ -38557,9 +38557,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "noun",
     "grammarLabel": "Nomen · Neutrum",
     "translation": "village · small rural community",
-    "highlightTarget": "Bergdorfs",
-    "exampleDe": "Das Schloss liegt malerisch oberhalb eines kleinen bayerischen Bergdorfs.",
-    "exampleEn": "The castle is situated picturesquely above a small Bavarian mountain village.",
+    "highlightTarget": "Dorf",
+    "exampleDe": "Meine Großeltern wohnen in einem kleinen Dorf.",
+    "exampleEn": "My grandparents live in a small village.",
     "anatomy": {
       "ipa": "[dɔʁf]",
       "caseGovernanceNote": "Das Nomen. Einsilbige Neutra: das Dorf, das Land, das Fest. Plural mit Umlaut und -er: die Dörfer. Genitiv Singular: 'des Dorfs / Dorfes', Plural: 'die Dörfer'.",
@@ -38619,8 +38619,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Substantiviertes Adjektiv · Femininum",
     "translation": "celebrity · prominent woman · VIP",
     "highlightTarget": "Prominente",
-    "exampleDe": "Auf der Filmpremiere gaben viele bekannte Prominente den Reportern Interviews.",
-    "exampleEn": "At the film premiere, many famous celebrities gave interviews to reporters.",
+    "exampleDe": "Eine bekannte Prominente ist heute Abend im Fernsehen.",
+    "exampleEn": "A famous celebrity is on television tonight.",
     "anatomy": {
       "ipa": "[pʁomiˈnɛntə]",
       "caseGovernanceNote": "Die Nomen. Substantiviertes Adjektiv: eine Prominente, die Prominente, die Prominenten. Männlich: der Prominente. Genitiv Singular: 'der Prominenten', Plural: 'die Prominenten'.",
@@ -38678,8 +38678,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Femininum",
     "translation": "broadcast · TV/radio program · show · postal consignment",
     "highlightTarget": "Sendung",
-    "exampleDe": "Die 'Sendung mit der Maus' ist eine der beliebtesten und ältesten deutschen Kindersendungen.",
-    "exampleEn": "'Die Sendung mit der Maus' is one of the most popular and oldest German children's shows.",
+    "exampleDe": "Diese Sendung im Fernsehen sehe ich jede Woche.",
+    "exampleEn": "I watch this TV show every week.",
     "anatomy": {
       "ipa": "[ˈzɛndʊŋ]",
       "caseGovernanceNote": "Die Nomen. Endung -ung: immer zu 100 % feminin (die Sendung). Genitiv Singular: 'der Sendung', Plural: 'die Sendungen'.",
@@ -38740,8 +38740,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Verb · regelmäßig",
     "translation": "to shoot / film (a movie) · to turn · rotate · spin",
     "highlightTarget": "gedreht",
-    "exampleDe": "Wo wurde dieser berühmte Film gedreht?",
-    "exampleEn": "Where was this famous movie filmed?",
+    "exampleDe": "Sie haben diesen Film in Berlin gedreht.",
+    "exampleEn": "They filmed this movie in Berlin.",
     "anatomy": {
       "ipa": "[ˈdʁeːən]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat gedreht). · Rektion: einen Film (Akk) drehen, sich um die eigene Achse drehen",
@@ -38823,8 +38823,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Partizipiales Adjektiv",
     "translation": "sold out (tickets · theater · concert · product)",
     "highlightTarget": "ausverkauft",
-    "exampleDe": "Die Premiere der Oper im Nationaltheater war schon Wochen im Voraus restlos ausverkauft.",
-    "exampleEn": "The opera premiere at the National Theater was completely sold out weeks in advance.",
+    "exampleDe": "Die Tickets für das Konzert sind leider ausverkauft.",
+    "exampleEn": "The tickets for the concert are unfortunately sold out.",
     "anatomy": {
       "ipa": "[ˈaʊ̯sfɛɐ̯ˌkaʊ̯ft]",
       "caseGovernanceNote": "Adjektiv mit regelmäßigen Endungen nach bestimmtem, unbestimmtem und ohne Artikel.",
@@ -38883,9 +38883,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "noun",
     "grammarLabel": "Nomen · Femininum",
     "translation": "follow-up question · query · counter-question",
-    "highlightTarget": "Rückfragen",
-    "exampleDe": "Für eventuelle Rückfragen stehe ich Ihnen jederzeit gerne telefonisch zur Verfügung.",
-    "exampleEn": "I am gladly available by phone at any time for any potential questions.",
+    "highlightTarget": "Rückfrage",
+    "exampleDe": "Haben Sie noch eine Rückfrage zu diesem Thema?",
+    "exampleEn": "Do you still have a follow-up question about this topic?",
     "anatomy": {
       "ipa": "[ˈʁʏkˌfʁaːɡə]",
       "caseGovernanceNote": "Die Nomen. Zusammensetzung mit Frage (die Frage): immer feminin. Genitiv Singular: 'der Rückfrage', Plural: 'die Rückfragen'.",
@@ -38944,8 +38944,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Femininum",
     "translation": "leading role · starring role · main part",
     "highlightTarget": "Hauptrolle",
-    "exampleDe": "Sie träumte schon seit der Schauspielschule davon, die Hauptrolle in einem Kinofilm zu spielen.",
-    "exampleEn": "Ever since drama school she had dreamed of playing the lead role in a feature film.",
+    "exampleDe": "Die Schauspielerin spielt die Hauptrolle in dem neuen Film.",
+    "exampleEn": "The actress plays the leading role in the new movie.",
     "anatomy": {
       "ipa": "[ˈhaʊ̯ptˌʁɔlə]",
       "caseGovernanceNote": "Die Nomen. Zusammensetzung mit Rolle (die Rolle): immer feminin. Genitiv Singular: 'der Hauptrolle', Plural: 'die Hauptrollen'.",
@@ -39005,8 +39005,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Femininum",
     "translation": "introduction · primer · initiation · launch",
     "highlightTarget": "Einführung",
-    "exampleDe": "Vor Beginn der Oper gibt der Dramaturg im Foyer eine halbstündige Einführung in das Werk.",
-    "exampleEn": "Before the opera begins, the dramaturg gives a half-hour introduction to the piece in the foyer.",
+    "exampleDe": "Am Montag gibt es eine kurze Einführung in den Kurs.",
+    "exampleEn": "On Monday there is a short introduction to the course.",
     "anatomy": {
       "ipa": "[ˈaɪ̯nˌfyːʁʊŋ]",
       "caseGovernanceNote": "Die Nomen. Endung -ung: immer zu 100 % feminin (die Einführung). Genitiv Singular: 'der Einführung', Plural: 'die Einführungen'.",
@@ -39065,8 +39065,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Verb · trennbar · regelmäßig",
     "translation": "to copy by painting · paint a replica · reproduce a painting",
     "highlightTarget": "abgemalt",
-    "exampleDe": "Sie hat das Gemälde von van Gogh täuschend echt abgemalt.",
-    "exampleEn": "She copied the van Gogh painting deceptively authentically.",
+    "exampleDe": "Im Kunstkurs haben die Kinder ein altes Bild abgemalt.",
+    "exampleEn": "In the art class the children painted a copy of an old picture.",
     "anatomy": {
       "ipa": "[ˈapˌmaːlən]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat abgemalt). · Rektion: ein Bild / eine Vorlage (Akk) abmalen",
@@ -39148,8 +39148,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Adjektiv · Adverb",
     "translation": "exact · precise · accurate · exactly",
     "highlightTarget": "exakt",
-    "exampleDe": "Die historische Verfilmung hält sich exakt an die überlieferten biografischen Quellen.",
-    "exampleEn": "The historic film adaptation adheres exactly to the preserved biographical sources.",
+    "exampleDe": "Die Uhr geht exakt, es ist Punkt acht Uhr.",
+    "exampleEn": "The clock is exact, it is eight o'clock sharp.",
     "anatomy": {
       "ipa": "[ɛkˈzakt]",
       "caseGovernanceNote": "Adjektiv mit regelmäßigen Endungen nach bestimmtem, unbestimmtem und ohne Artikel.",
@@ -39209,8 +39209,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Verb · regelmäßig",
     "translation": "to point (auf + Akk) · to interpret · construe (symbols/signs)",
     "highlightTarget": "deutet",
-    "exampleDe": "Alles deutet darauf hin, dass die Ausstellung ein großer Publikumserfolg wird.",
-    "exampleEn": "Everything indicates that the exhibition will be a great public success.",
+    "exampleDe": "Er deutet mit dem Finger auf das Haus.",
+    "exampleEn": "He points with his finger at the house.",
     "anatomy": {
       "ipa": "[ˈdɔɪ̯tn̩]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat gedeutet). · Rektion: auf + Akk deuten, etwas (Akk) deuten",
@@ -39292,8 +39292,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Modalpartikel · Adverb",
     "translation": "maybe · perhaps · possibly",
     "highlightTarget": "Vielleicht",
-    "exampleDe": "Vielleicht gehen wir am Wochenende zusammen ins Theater.",
-    "exampleEn": "We say: maybe · perhaps · possibly.",
+    "exampleDe": "Vielleicht gehen wir am Wochenende ins Kino.",
+    "exampleEn": "Maybe we will go to the cinema on the weekend.",
     "anatomy": {
       "ipa": "[fiˈlaɪ̯çt]",
       "caseGovernanceNote": "Modaladverb. Bestimmt die Satzstellung (Verb am Ende bei Nebensatz bzw. Inversion bei Adverbien).",
@@ -39315,14 +39315,14 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "connDetails": {
       "connectorClass": "Konjunktionaladverb (Inversion)",
       "verbPositionRule": "Position 1 + Verb + Subjekt (Inversion)",
-      "hauptsatzFirstDe": "Vielleicht gehen wir am Wochenende zusammen ins Theater.",
-      "hauptsatzFirstEn": "We say: maybe · perhaps · possibly.",
-      "nebensatzFirstDe": "Vielleicht es so ist, handeln wir.",
-      "nebensatzFirstEn": "Maybe · perhaps · possibly, we take action.",
+      "hauptsatzFirstDe": "Vielleicht gehen wir am Wochenende ins Kino.",
+      "hauptsatzFirstEn": "Maybe we will go to the cinema on the weekend.",
+      "nebensatzFirstDe": "Wir gehen am Wochenende vielleicht ins Kino.",
+      "nebensatzFirstEn": "We might go to the cinema on the weekend.",
       "contrastPair": {
-        "partnerWord": "trotzdem / deshalb",
-        "partnerRule": "verändert die Satzstellung",
-        "partnerExample": "Es ist so; deshalb handeln wir."
+        "partnerWord": "deshalb / trotzdem",
+        "partnerRule": "ebenfalls Inversion auf Position 1",
+        "partnerExample": "Es regnet; deshalb bleiben wir zu Hause."
       }
     }
   },
@@ -39335,8 +39335,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Lokales Adverb",
     "translation": "above · on top · upstairs · at the top",
     "highlightTarget": "Oben",
-    "exampleDe": "Oben im Bild sieht man den strahlend blauen Himmel.",
-    "exampleEn": "We say: above · on top · upstairs · at the top.",
+    "exampleDe": "Oben auf dem Berg liegt noch viel Schnee.",
+    "exampleEn": "Up on the mountain there is still a lot of snow.",
     "anatomy": {
       "ipa": "[ˈoːbn̩]",
       "caseGovernanceNote": "Adverb des Ortes. Bestimmt die Satzstellung (Verb am Ende bei Nebensatz bzw. Inversion bei Adverbien).",
@@ -39358,14 +39358,14 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "connDetails": {
       "connectorClass": "Konjunktionaladverb (Inversion)",
       "verbPositionRule": "Position 1 + Verb + Subjekt (Inversion)",
-      "hauptsatzFirstDe": "Oben im Bild sieht man den strahlend blauen Himmel.",
-      "hauptsatzFirstEn": "We say: above · on top · upstairs · at the top.",
-      "nebensatzFirstDe": "Oben es so ist, handeln wir.",
-      "nebensatzFirstEn": "Above · on top · upstairs · at the top, we take action.",
+      "hauptsatzFirstDe": "Oben auf dem Berg liegt noch viel Schnee.",
+      "hauptsatzFirstEn": "Up on the mountain there is still a lot of snow.",
+      "nebensatzFirstDe": "Das Schlafzimmer ist oben im ersten Stock.",
+      "nebensatzFirstEn": "The bedroom is upstairs on the first floor.",
       "contrastPair": {
-        "partnerWord": "trotzdem / deshalb",
-        "partnerRule": "verändert die Satzstellung",
-        "partnerExample": "Es ist so; deshalb handeln wir."
+        "partnerWord": "unten",
+        "partnerRule": "Gegenteil (ebenfalls Position 1 + Verb)",
+        "partnerExample": "Unten im Tal ist es schon warm."
       }
     }
   },
@@ -39378,8 +39378,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Lokales Adverb",
     "translation": "below · at the bottom · downstairs",
     "highlightTarget": "Unten",
-    "exampleDe": "Unten links im Bild hat der Künstler seine Signatur gesetzt.",
-    "exampleEn": "We say: below · at the bottom · downstairs.",
+    "exampleDe": "Unten im Bild sieht man ein kleines Haus.",
+    "exampleEn": "At the bottom of the picture you can see a small house.",
     "anatomy": {
       "ipa": "[ˈʊntn̩]",
       "caseGovernanceNote": "Adverb des Ortes. Bestimmt die Satzstellung (Verb am Ende bei Nebensatz bzw. Inversion bei Adverbien).",
@@ -39401,14 +39401,14 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "connDetails": {
       "connectorClass": "Konjunktionaladverb (Inversion)",
       "verbPositionRule": "Position 1 + Verb + Subjekt (Inversion)",
-      "hauptsatzFirstDe": "Unten links im Bild hat der Künstler seine Signatur gesetzt.",
-      "hauptsatzFirstEn": "We say: below · at the bottom · downstairs.",
-      "nebensatzFirstDe": "Unten es so ist, handeln wir.",
-      "nebensatzFirstEn": "Below · at the bottom · downstairs, we take action.",
+      "hauptsatzFirstDe": "Unten im Bild sieht man ein kleines Haus.",
+      "hauptsatzFirstEn": "At the bottom of the picture you can see a small house.",
+      "nebensatzFirstDe": "Die Küche ist unten im Erdgeschoss.",
+      "nebensatzFirstEn": "The kitchen is downstairs on the ground floor.",
       "contrastPair": {
-        "partnerWord": "trotzdem / deshalb",
-        "partnerRule": "verändert die Satzstellung",
-        "partnerExample": "Es ist so; deshalb handeln wir."
+        "partnerWord": "oben",
+        "partnerRule": "Gegenteil (ebenfalls Position 1 + Verb)",
+        "partnerExample": "Oben im Bild scheint die Sonne."
       }
     }
   },
@@ -39421,8 +39421,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Neutrum",
     "translation": "ear (anatomy · listening)",
     "highlightTarget": "Ohren",
-    "exampleDe": "Beim Musikhören mit Kopfhörern sollte man die Ohren durch moderate Lautstärke schonen.",
-    "exampleEn": "When listening to music with headphones one should protect one's ears with moderate volume.",
+    "exampleDe": "Laute Musik ist nicht gut für die Ohren.",
+    "exampleEn": "Loud music is not good for the ears.",
     "anatomy": {
       "ipa": "[oːɐ̯]",
       "caseGovernanceNote": "Das Nomen. Gemischte Deklination: das Ohr → die Ohren (Neutrum mit Plural auf -en!). Genitiv Singular: 'des Ohres / Ohrs', Plural: 'die Ohren'.",
@@ -39483,8 +39483,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Maskulinum",
     "translation": "foreground (in photography · painting · priorities)",
     "highlightTarget": "Vordergrund",
-    "exampleDe": "Im Vordergrund des berühmten Gemäldes steht eine vornehm gekleidete Dame.",
-    "exampleEn": "In the foreground of the famous painting stands an elegantly dressed lady.",
+    "exampleDe": "Im Vordergrund auf dem Foto steht mein Bruder.",
+    "exampleEn": "In the foreground of the photo stands my brother.",
     "anatomy": {
       "ipa": "[ˈfɔʁdɐˌɡʁʊnt]",
       "caseGovernanceNote": "Der Nomen. Zusammensetzung mit Grund (der Grund): maskulin. Genitiv Singular: 'des Vordergrunds', Plural: 'die Vordergründe'.",
@@ -39541,9 +39541,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "noun",
     "grammarLabel": "Nomen · Femininum",
     "translation": "illustration · figure · depiction · image (short: Abb.)",
-    "highlightTarget": "der Abbildung",
-    "exampleDe": "Auf der Abbildung im Lehrbuch sieht man eine Skizze der historischen Filmkamera.",
-    "exampleEn": "On the illustration in the textbook one sees a sketch of the historic movie camera.",
+    "highlightTarget": "Abbildung",
+    "exampleDe": "Auf der Abbildung im Buch sieht man einen Baum.",
+    "exampleEn": "In the illustration in the book you can see a tree.",
     "anatomy": {
       "ipa": "[ˈapˌbɪldʊŋ]",
       "caseGovernanceNote": "Die Nomen. Endung -ung: immer zu 100 % feminin (die Abbildung). Genitiv Singular: 'der Abbildung', Plural: 'die Abbildungen'.",
@@ -39603,8 +39603,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Maskulinum",
     "translation": "cultural etiquette guide · code of conduct for intercultural situations",
     "highlightTarget": "Kulturknigge",
-    "exampleDe": "Ein Kulturknigge erklärt internationalen Besuchern wichtige Verhaltensregeln für den Alltag in Deutschland.",
-    "exampleEn": "A cultural etiquette guide explains important codes of conduct for everyday life in Germany to international visitors.",
+    "exampleDe": "Im Kulturknigge stehen Tipps für die Begrüßung in Deutschland.",
+    "exampleEn": "In the cultural etiquette guide there are tips for greeting people in Germany.",
     "anatomy": {
       "ipa": "[kʊlˈtuːɐ̯ˌknɪɡə]",
       "caseGovernanceNote": "Der Nomen. Benannt nach Freiherr Adolph Knigge (Maskulinum: der Knigge). Genitiv Singular: 'des Kulturknigges', Plural: 'die Kulturknigge'.",
@@ -39662,8 +39662,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Gradadverb · Adjektiv",
     "translation": "approximately · about · roughly · around",
     "highlightTarget": "ungefähr",
-    "exampleDe": "Der Kinofilm dauert ungefähr zwei Stunden.",
-    "exampleEn": "We say: approximately · about · roughly · around.",
+    "exampleDe": "Der Film im Kino dauert ungefähr zwei Stunden.",
+    "exampleEn": "The movie at the cinema lasts about two hours.",
     "anatomy": {
       "ipa": "[ˈʊnɡəˌfeːɐ̯]",
       "caseGovernanceNote": "Adverb. Bestimmt die Satzstellung (Verb am Ende bei Nebensatz bzw. Inversion bei Adverbien).",
@@ -39685,14 +39685,14 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "connDetails": {
       "connectorClass": "Konjunktionaladverb (Inversion)",
       "verbPositionRule": "Position 1 + Verb + Subjekt (Inversion)",
-      "hauptsatzFirstDe": "Der Kinofilm dauert ungefähr zwei Stunden.",
-      "hauptsatzFirstEn": "We say: approximately · about · roughly · around.",
-      "nebensatzFirstDe": "Ungefähr es so ist, handeln wir.",
-      "nebensatzFirstEn": "Approximately · about · roughly · around, we take action.",
+      "hauptsatzFirstDe": "Ungefähr zwanzig Gäste kommen zu meiner Party.",
+      "hauptsatzFirstEn": "About twenty guests are coming to my party.",
+      "nebensatzFirstDe": "Der Film im Kino dauert ungefähr zwei Stunden.",
+      "nebensatzFirstEn": "The movie at the cinema lasts about two hours.",
       "contrastPair": {
-        "partnerWord": "trotzdem / deshalb",
-        "partnerRule": "verändert die Satzstellung",
-        "partnerExample": "Es ist so; deshalb handeln wir."
+        "partnerWord": "genau",
+        "partnerRule": "Gegenteil (exakte Angabe)",
+        "partnerExample": "Der Zug kommt genau um zehn Uhr an."
       }
     }
   },
@@ -39705,8 +39705,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Verb · unregelmäßig",
     "translation": "to apply · be valid · to be considered / count as",
     "highlightTarget": "gilt",
-    "exampleDe": "Diese Benimmregel gilt in vielen europäischen Ländern.",
-    "exampleEn": "This etiquette rule applies in many European countries.",
+    "exampleDe": "Diese Regel gilt in allen Schulen in Deutschland.",
+    "exampleEn": "This rule applies in all schools in Germany.",
     "anatomy": {
       "ipa": "[ˈɡɛltn̩]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat gegolten). · Rektion: für + Akk gelten, als + Nom gelten",
@@ -39787,9 +39787,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "noun",
     "grammarLabel": "Nomen · Femininum",
     "translation": "characteristic · trait · quality · property",
-    "highlightTarget": "Eigenschaften",
-    "exampleDe": "Höflichkeit, Pünktlichkeit und Zuverlässigkeit sind Eigenschaften, die in Deutschland sehr geschätzt werden.",
-    "exampleEn": "Politeness, punctuality, and reliability are traits that are highly valued in Germany.",
+    "highlightTarget": "Eigenschaft",
+    "exampleDe": "Pünktlichkeit ist eine sehr wichtige Eigenschaft bei der Arbeit.",
+    "exampleEn": "Punctuality is a very important quality at work.",
     "anatomy": {
       "ipa": "[ˈaɪ̯ɡn̩ˌʃaft]",
       "caseGovernanceNote": "Die Nomen. Endung -schaft: immer zu 100 % feminin (die Eigenschaft, die Freundschaft). Genitiv Singular: 'der Eigenschaft', Plural: 'die Eigenschaften'.",
@@ -39848,8 +39848,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Verb · untrennbar · unregelmäßig",
     "translation": "to spend · pass (time · vacation · weekend)",
     "highlightTarget": "verbringe",
-    "exampleDe": "Jugendliche verbringen viel Freizeit in sozialen Medien.",
-    "exampleEn": "Young people spend a lot of leisure time on social media.",
+    "exampleDe": "Ich verbringe das Wochenende gern mit meinen Freunden.",
+    "exampleEn": "I like to spend the weekend with my friends.",
     "anatomy": {
       "ipa": "[fɛɐ̯ˈbʁɪŋən]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat verbracht). · Rektion: Zeit (Akk) verbringen (mit + Dat)",
@@ -39930,8 +39930,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Maskulinum",
     "translation": "average · mean",
     "highlightTarget": "Durchschnitt",
-    "exampleDe": "Im Durchschnitt schauen die Bundesbürger täglich über drei Stunden fern.",
-    "exampleEn": "On average, German citizens watch TV for over three hours every day.",
+    "exampleDe": "Im Durchschnitt schlafen Erwachsene sieben Stunden pro Nacht.",
+    "exampleEn": "On average, adults sleep seven hours per night.",
     "anatomy": {
       "ipa": "[ˈdʊʁçˌʃnɪt]",
       "caseGovernanceNote": "Der Nomen. Substantivierung zum Verbstamm von schneiden (der Schnitt): Maskulinum. Genitiv Singular: 'des Durchschnitts', Plural: 'die Durchschnitte'.",
@@ -39991,9 +39991,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "verb",
     "grammarLabel": "Verb · trennbar · reflexiv",
     "translation": "to get upset · agitated · worked up (about)",
-    "highlightTarget": "auf",
-    "exampleDe": "Reg dich bitte nicht auf, wir finden den Weg schon wieder!",
-    "exampleEn": "Please don't get upset, we will definitely find our way back!",
+    "highlightTarget": "aufgeregt",
+    "exampleDe": "Mein Vater hat sich über den Lärm sehr aufgeregt.",
+    "exampleEn": "My father got very upset about the noise.",
     "anatomy": {
       "ipa": "[ˈaʊ̯fˌʁeːɡŋ̩]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat sich aufgeregt). · Rektion: sich (Akk) aufregen über + Akk",
@@ -40075,8 +40075,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Adjektiv",
     "translation": "exciting · thrilling",
     "highlightTarget": "aufregend",
-    "exampleDe": "Der Fallschirmsprung am Wochenende war wirklich wahnsinnig aufregend!",
-    "exampleEn": "The parachute jump at the weekend was really insanely exciting!",
+    "exampleDe": "Mein erster Urlaub allein war wirklich sehr aufregend!",
+    "exampleEn": "My first vacation alone was really very exciting!",
     "anatomy": {
       "ipa": "[ˈaʊ̯fˌʁeːɡn̩t]",
       "caseGovernanceNote": "Adjektiv mit regelmäßigen Endungen nach bestimmtem, unbestimmtem und ohne Artikel.",
@@ -40135,8 +40135,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Femininum",
     "translation": "medal",
     "highlightTarget": "Medaille",
-    "exampleDe": "Die junge Schwimmerin gewann bei den Meisterschaften eine goldene Medaille.",
-    "exampleEn": "The young swimmer won a gold medal at the championships.",
+    "exampleDe": "Die Schwimmerin hat beim Sportfest eine goldene Medaille gewonnen.",
+    "exampleEn": "The swimmer won a gold medal at the sports festival.",
     "anatomy": {
       "ipa": "[meˈdaljə]",
       "caseGovernanceNote": "Die Nomen. Lehnwort aus dem Französischen auf -ille: Femininum (die Medaille). Genitiv Singular: 'der Medaille', Plural: 'die Medaillen'.",
@@ -40194,8 +40194,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Adjektiv",
     "translation": "worth seeing · remarkable",
     "highlightTarget": "sehenswert",
-    "exampleDe": "Die historische Altstadt und das Schloss sind besonders sehenswert.",
-    "exampleEn": "The historic old town and the castle are especially worth seeing.",
+    "exampleDe": "Die Altstadt und das Museum sind wirklich sehenswert.",
+    "exampleEn": "The old town and the museum are really worth seeing.",
     "anatomy": {
       "ipa": "[ˈzeːənsˌveːɐ̯t]",
       "caseGovernanceNote": "Adjektiv mit regelmäßigen Endungen nach bestimmtem, unbestimmtem und ohne Artikel.",
@@ -40255,8 +40255,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Verb · regelmäßig",
     "translation": "to exist",
     "highlightTarget": "existiert",
-    "exampleDe": "Glaubst du, dass Leben auf anderen Planeten existiert?",
-    "exampleEn": "Do you believe that life exists on other planets?",
+    "exampleDe": "Dieses kleine Café existiert schon seit zwanzig Jahren.",
+    "exampleEn": "This small café has already existed for twenty years.",
     "anatomy": {
       "ipa": "[ɛksɪsˈtiːʁən]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat existiert). · Rektion: existieren",
@@ -40336,8 +40336,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Adjektiv",
     "translation": "transparent · see-through · clear",
     "highlightTarget": "durchsichtig",
-    "exampleDe": "Für Geocaching verwendet man am besten eine durchsichtige Dose aus Plastik.",
-    "exampleEn": "For geocaching it is best to use a transparent plastic box.",
+    "exampleDe": "Die kleine Flasche aus Glas ist ganz durchsichtig.",
+    "exampleEn": "The small glass bottle is completely transparent.",
     "anatomy": {
       "ipa": "[ˈdʊʁçˌzɪçtɪç]",
       "caseGovernanceNote": "Adjektiv mit regelmäßigen Endungen nach bestimmtem, unbestimmtem und ohne Artikel.",
@@ -40397,8 +40397,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Femininum",
     "translation": "wool beanie · knitted wool hat",
     "highlightTarget": "Wollmütze",
-    "exampleDe": "Beim Wandern im kalten Herbstwind setze ich immer eine warme Wollmütze auf.",
-    "exampleEn": "When hiking in the cold autumn wind I always put on a warm wool hat.",
+    "exampleDe": "Im Winter trage ich draußen immer eine warme Wollmütze.",
+    "exampleEn": "In winter I always wear a warm wool hat outside.",
     "anatomy": {
       "ipa": "[ˈvɔlˌmʏtsə]",
       "caseGovernanceNote": "Die Nomen. Endung auf -e (die Mütze): typisch feminin. Genitiv Singular: 'der Wollmütze', Plural: 'die Wollmützen'.",
@@ -40456,9 +40456,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "verb",
     "grammarLabel": "Verb · untrennbar · unregelmäßig",
     "translation": "to win · gain",
-    "highlightTarget": "gewinne",
-    "exampleDe": "Beim Sport geht es nicht nur darum zu gewinnen, sondern auch Spaß zu haben.",
-    "exampleEn": "In sports it is not just about winning, but also having fun.",
+    "highlightTarget": "gewinnen",
+    "exampleDe": "Unsere Mannschaft möchte das Fußballspiel heute unbedingt gewinnen.",
+    "exampleEn": "Our team definitely wants to win the soccer game today.",
     "anatomy": {
       "ipa": "[ɡəˈvɪnən]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat gewonnen). · Rektion: etwas (Akk) gewinnen",
@@ -40537,9 +40537,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "verb",
     "grammarLabel": "Verb · unregelmäßig",
     "translation": "to ride (a horse)",
-    "highlightTarget": "Reiten",
-    "exampleDe": "Reiten ist ein anstrengender, aber wunderschöner Freizeitsport.",
-    "exampleEn": "Horseback riding is strenuous, but a wonderful recreational sport.",
+    "highlightTarget": "reiten",
+    "exampleDe": "Meine Tochter möchte am Wochenende gern auf einem Pferd reiten.",
+    "exampleEn": "My daughter would like to ride a horse on the weekend.",
     "anatomy": {
       "ipa": "[ˈʁaɪ̯tn̩]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'sein' (ist geritten). · Rektion: reiten (auf + Dat / über + Akk)",
@@ -40619,9 +40619,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "verb",
     "grammarLabel": "Verb · regelmäßig",
     "translation": "to dive · scuba dive · submerge",
-    "highlightTarget": "Tauchkurs",
-    "exampleDe": "Möchtest du einen Tauchkurs machen und die Unterwasserwelt erkunden?",
-    "exampleEn": "Would you like to take a diving course and explore the underwater world?",
+    "highlightTarget": "tauchen",
+    "exampleDe": "Im Urlaub am Meer möchte ich zum ersten Mal tauchen.",
+    "exampleEn": "On vacation by the sea I would like to dive for the first time.",
     "anatomy": {
       "ipa": "[ˈtaʊ̯xn̩]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'sein' (ist getaucht). · Rektion: tauchen (nach + Dat / in + Akk)",
@@ -40702,9 +40702,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "noun",
     "grammarLabel": "Nomen · Maskulinum",
     "translation": "parachute",
-    "highlightTarget": "Fallschirms",
-    "exampleDe": "Zum 30. Geburtstag hat sie einen Fallschirmsprung aus 4000 Metern Höhe gemacht.",
-    "exampleEn": "For her 30th birthday she did a parachute jump from an altitude of 4,000 meters.",
+    "highlightTarget": "Fallschirm",
+    "exampleDe": "Ein Sportler springt mit einem Fallschirm aus dem Flugzeug.",
+    "exampleEn": "An athlete jumps out of the airplane with a parachute.",
     "anatomy": {
       "ipa": "[ˈfalˌʃɪʁm]",
       "caseGovernanceNote": "Der Nomen. Kompositum mit 'der Schirm': Maskulinum (der Fallschirm, der Regenschirm, der Sonnenschirm). Genitiv Singular: 'des Fallschirms', Plural: 'die Fallschirme'.",
@@ -40764,9 +40764,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "verb",
     "grammarLabel": "Verb · unregelmäßig",
     "translation": "to jump · leap · bounce",
-    "highlightTarget": "gesprungen",
-    "exampleDe": "Bist du schon einmal mit einem Fallschirm aus dem Flugzeug gesprungen?",
-    "exampleEn": "Have you ever jumped out of an airplane with a parachute?",
+    "highlightTarget": "springen",
+    "exampleDe": "Die Kinder springen im Schwimmbad fröhlich ins Wasser.",
+    "exampleEn": "The children jump happily into the water at the swimming pool.",
     "anatomy": {
       "ipa": "[ˈʃpʁɪŋən]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'sein' (ist gesprungen). · Rektion: springen (über + Akk / von + Dat / in + Akk)",
@@ -40847,8 +40847,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Maskulinum",
     "translation": "object · item · physical article",
     "highlightTarget": "Gegenstände",
-    "exampleDe": "Beim Geocaching tauscht man oft kleine Gegenstände im Behälter aus.",
-    "exampleEn": "In geocaching one often swaps small items in the container.",
+    "exampleDe": "In meiner Tasche sind viele kleine Gegenstände.",
+    "exampleEn": "In my bag there are many small items.",
     "anatomy": {
       "ipa": "[ˈɡeːɡn̩ˌʃtant]",
       "caseGovernanceNote": "Der Nomen. Substantiv auf -stand: Maskulinum (der Gegenstand, der Zustand, der Abstand). Genitiv Singular: 'des Gegenstands', Plural: 'die Gegenstände'.",
@@ -40907,8 +40907,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Femininum",
     "translation": "cap · beanie · hat",
     "highlightTarget": "Mütze",
-    "exampleDe": "Zieh dir eine warme Jacke und eine Mütze an, draußen ist es eiskalt!",
-    "exampleEn": "Put on a warm jacket and a hat, it is freezing outside!",
+    "exampleDe": "Es ist kalt, setz bitte deine Mütze auf!",
+    "exampleEn": "It is cold, please put your hat on!",
     "anatomy": {
       "ipa": "[ˈmʏtsə]",
       "caseGovernanceNote": "Die Nomen. Endung auf -e bei Kleidungsstücken meist feminin: die Mütze, die Hose, die Jacke. Genitiv Singular: 'der Mütze', Plural: 'die Mützen'.",
@@ -40966,8 +40966,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Redewendung · Umgangssprache",
     "translation": "something so great · such an amazing thing",
     "highlightTarget": "so was Tolles",
-    "exampleDe": "Ich habe beim Geocaching so was Tolles im Wald entdeckt!",
-    "exampleEn": "I discovered something so great in the woods while geocaching!",
+    "exampleDe": "Ich habe noch nie so was Tolles gesehen!",
+    "exampleEn": "I have never seen something so great!",
     "anatomy": {
       "ipa": "[zoː vas ˈtɔləs]",
       "caseGovernanceNote": "Feste Wendung / Redemittel für Alltag und B1-Prüfung. Struktur: 'so was + nominalisiertes Adjektiv (Tolles, Schönes, Verrücktes)'.",
@@ -40993,22 +40993,22 @@ export const RAW_CARDS_DATA: VocabCard[] = [
       "casePattern": "Feste Wendung im Kontext",
       "registerLabel": "Alltag & Gespräch",
       "formalVariant": {
-        "textDe": "In formellem Kontext: so was Tolles",
-        "textEn": "In formal context: something so great · such an amazing thing",
-        "contextNote": "B1 Prüfung & Gespräch"
+        "textDe": "So etwas Tolles habe ich lange nicht erlebt.",
+        "textEn": "I haven't experienced something so great in a long time.",
+        "contextNote": "Etwas formeller"
       },
       "informalVariant": {
-        "textDe": "Im Alltag: so was Tolles",
-        "textEn": "In daily life: something so great · such an amazing thing",
-        "contextNote": "Umgangssprachlich"
+        "textDe": "Ich habe noch nie so was Tolles gesehen!",
+        "textEn": "I have never seen something so great!",
+        "contextNote": "Alltag & Umgangssprache"
       },
       "miniDialog": {
-        "speakerA": "Person A",
-        "promptDe": "Did you hear about her marathon victory?",
-        "promptEn": "What do you say about something so great · such an amazing thing?",
-        "speakerB": "Person B",
-        "replyDe": "Yes, incredible! I haven't experienced something so great in a long time.",
-        "replyEn": "That is right: something so great · such an amazing thing!"
+        "speakerA": "Lisa",
+        "promptDe": "Wie war dein Urlaub in den Bergen?",
+        "promptEn": "How was your vacation in the mountains?",
+        "speakerB": "Tim",
+        "replyDe": "Super! Ich habe so was Tolles noch nie gemacht.",
+        "replyEn": "Great! I have never done something so amazing."
       }
     }
   },
@@ -41020,9 +41020,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "verb",
     "grammarLabel": "Verb · untrennbar · unregelmäßig",
     "translation": "to lose (game · object · orientation)",
-    "highlightTarget": "verliere",
-    "exampleDe": "Beim Sport muss man lernen, fair zu gewinnen und mit Würde zu verlieren.",
-    "exampleEn": "In sports one must learn to win fairly and lose with dignity.",
+    "highlightTarget": "verloren",
+    "exampleDe": "Ich habe gestern im Bus meinen Schlüssel verloren.",
+    "exampleEn": "I lost my key on the bus yesterday.",
     "anatomy": {
       "ipa": "[fɛɐ̯ˈliːʁən]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat verloren). · Rektion: etwas / gegen jemanden verlieren",
@@ -41102,8 +41102,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Neutrum",
     "translation": "goal (sports) · gate · portal",
     "highlightTarget": "Tor",
-    "exampleDe": "In der 90. Minute hat der Stürmer das entscheidende Tor geschossen!",
-    "exampleEn": "In the 90th minute the striker scored the decisive goal!",
+    "exampleDe": "Unsere Mannschaft hat heute ein schönes Tor geschossen.",
+    "exampleEn": "Our team scored a nice goal today.",
     "anatomy": {
       "ipa": "[toːɐ̯]",
       "caseGovernanceNote": "Das Nomen. Einsilbiges Neutrum (das Tor, das Boot, das Feld). Genitiv Singular: 'des Tors / des Tores', Plural: 'die Tore'.",
@@ -41162,9 +41162,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "verb",
     "grammarLabel": "Verb · untrennbar · reflexiv · unregelmäßig",
     "translation": "to behave · conduct oneself",
-    "highlightTarget": "dich",
-    "exampleDe": "Benimm dich bitte anständig, wenn wir die Großeltern besuchen!",
-    "exampleEn": "Please behave decently when we visit the grandparents!",
+    "highlightTarget": "benehmen",
+    "exampleDe": "Die Kinder benehmen sich bei den Großeltern immer sehr gut.",
+    "exampleEn": "The children always behave very well at their grandparents' house.",
     "anatomy": {
       "ipa": "[bəˈneːmən]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat sich benommen). · Rektion: sich gut / schlecht benehmen",
@@ -41244,8 +41244,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Femininum",
     "translation": "distinction · differentiation",
     "highlightTarget": "Unterscheidung",
-    "exampleDe": "Beim Pilzesammeln im Wald ist die genaue Unterscheidung zwischen giftigen und essbaren Arten lebenswichtig.",
-    "exampleEn": "When picking mushrooms in the woods, the exact distinction between poisonous and edible species is vital.",
+    "exampleDe": "Die Unterscheidung zwischen den beiden Wörtern ist nicht schwer.",
+    "exampleEn": "The distinction between the two words is not difficult.",
     "anatomy": {
       "ipa": "[ˌʊntɐˈʃaɪ̯dʊŋ]",
       "caseGovernanceNote": "Die Nomen. Endung -ung: immer zu 100 % feminin (die Unterscheidung). Genitiv Singular: 'der Unterscheidung', Plural: 'die Unterscheidungen'.",
@@ -41302,9 +41302,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "verb",
     "grammarLabel": "Verb · trennbar · unregelmäßig",
     "translation": "to suggest · propose",
-    "highlightTarget": "schlage vor",
-    "exampleDe": "Ich schlage vor, dass wir uns um 10 Uhr am Eingang treffen.",
-    "exampleEn": "I suggest that we meet at 10 o'clock at the entrance.",
+    "highlightTarget": "vorschlagen",
+    "exampleDe": "Kannst du ein gutes Restaurant für heute vorschlagen?",
+    "exampleEn": "Can you suggest a good restaurant for today?",
     "anatomy": {
       "ipa": "[ˈfoːɐ̯ˌʃlaːɡn̩]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat vorgeschlagen). · Rektion: jemandem (Dat) etwas (Akk) vorschlagen",
@@ -41384,9 +41384,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "verb",
     "grammarLabel": "Verb · reflexiv · regelmäßig",
     "translation": "to move · get exercise",
-    "highlightTarget": "Bewegung",
-    "exampleDe": "Regelmäßige Bewegung an der frischen Luft stärkt das Immunsystem.",
-    "exampleEn": "Regular exercise in the fresh air strengthens the immune system.",
+    "highlightTarget": "bewegen",
+    "exampleDe": "Am Wochenende möchte ich mich beim Sport bewegen.",
+    "exampleEn": "On the weekend I want to get some exercise through sports.",
     "anatomy": {
       "ipa": "[bəˈveːɡŋ̩]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat sich bewegt). · Rektion: sich (Akk) bewegen",
@@ -41466,9 +41466,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "verb",
     "grammarLabel": "Verb · regelmäßig",
     "translation": "to climb · scramble",
-    "highlightTarget": "Klettern",
-    "exampleDe": "Klettern erfordert viel Kraft, Konzentration und Gleichgewichtssinn.",
-    "exampleEn": "Climbing requires a lot of strength, concentration, and sense of balance.",
+    "highlightTarget": "klettern",
+    "exampleDe": "Am Samstag gehen wir zusammen in der Halle klettern.",
+    "exampleEn": "On Saturday we are going climbing together in the gym.",
     "anatomy": {
       "ipa": "[ˈklɛtɐn]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'sein' (ist geklettert). · Rektion: klettern auf + Akk / über + Akk",
@@ -41548,9 +41548,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "verb",
     "grammarLabel": "Verb · regelmäßig",
     "translation": "to balance · balance oneself",
-    "highlightTarget": "balanciere",
-    "exampleDe": "Beim Klettern muss man oft über schmale Kanten balancieren.",
-    "exampleEn": "When climbing one often has to balance across narrow ledges.",
+    "highlightTarget": "balancieren",
+    "exampleDe": "Das Kind kann schon gut auf einem Bein balancieren.",
+    "exampleEn": "The child can already balance well on one leg.",
     "anatomy": {
       "ipa": "balɑ̃ˈsiːʁən · balanˈsiːʁən",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'sein' (ist balanciert). · Rektion: balancieren über + Akk / auf + Dat",
@@ -41631,8 +41631,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Femininum",
     "translation": "overview · survey · vantage view",
     "highlightTarget": "Übersicht",
-    "exampleDe": "Von dem Berggipfel hat man eine fantastische Übersicht über das ganze Tal.",
-    "exampleEn": "From the mountain summit one has a fantastic view / overview over the entire valley.",
+    "exampleDe": "Diese Liste gibt mir eine gute Übersicht über die Preise.",
+    "exampleEn": "This list gives me a good overview of the prices.",
     "anatomy": {
       "ipa": "[ˈyːbɐˌzɪçt]",
       "caseGovernanceNote": "Die Nomen. Substantivierung mit -sicht: Femininum (die Sicht, die Übersicht, die Ansicht, die Aussicht). Genitiv Singular: 'der Übersicht', Plural: 'die Übersichten'.",
@@ -41692,9 +41692,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "verb",
     "grammarLabel": "Verb · regelmäßig",
     "translation": "to send · dispatch",
-    "highlightTarget": "schicke",
-    "exampleDe": "Kannst du mir die Route für die Fahrradtour per E-Mail schicken?",
-    "exampleEn": "Can you send me the route for the bike tour by email?",
+    "highlightTarget": "schicken",
+    "exampleDe": "Kannst du mir bitte die Fotos per E-Mail schicken?",
+    "exampleEn": "Can you please send me the photos by email?",
     "anatomy": {
       "ipa": "[ˈʃɪkn̩]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat geschickt). · Rektion: jemandem (Dat) etwas (Akk) schicken",
@@ -41775,8 +41775,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Maskulinum",
     "translation": "treasure · darling · sweetheart",
     "highlightTarget": "Schatz",
-    "exampleDe": "Beim modernen Geocaching ist der 'Schatz' meist eine kleine, wasserdichte Dose.",
-    "exampleEn": "In modern geocaching the 'treasure' is usually a small, waterproof container.",
+    "exampleDe": "Im Buch suchen die Kinder im Wald einen alten Schatz.",
+    "exampleEn": "In the book the children look for an old treasure in the forest.",
     "anatomy": {
       "ipa": "[ʃats]",
       "caseGovernanceNote": "Der Nomen. Einsilbiges Maskulinum mit Plural-Umlaut: der Schatz -> die Schätze. Genitiv Singular: 'des Schatzes', Plural: 'die Schätze'.",
@@ -41835,8 +41835,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Maskulinum",
     "translation": "paragraph (text) · heel (shoe) · sales volume",
     "highlightTarget": "Absatz",
-    "exampleDe": "Lies bitte den zweiten Absatz in der Spielanleitung laut vor.",
-    "exampleEn": "Please read the second paragraph in the game instructions out loud.",
+    "exampleDe": "Lies bitte den ersten Absatz im Text noch einmal.",
+    "exampleEn": "Please read the first paragraph in the text one more time.",
     "anatomy": {
       "ipa": "[ˈapˌzats]",
       "caseGovernanceNote": "Der Nomen. Ableitung zum Verbstamm von setzen (der Satz): Maskulinum (der Absatz, der Satz, der Ansatz). Genitiv Singular: 'des Absatzes', Plural: 'die Absätze'.",
@@ -41897,8 +41897,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Femininum",
     "translation": "treasure hunt · scavenger hunt",
     "highlightTarget": "Schatzsuche",
-    "exampleDe": "Geocaching nennt man auch die moderne elektronische Schatzsuche mit GPS.",
-    "exampleEn": "Geocaching is also called the modern electronic treasure hunt with GPS.",
+    "exampleDe": "Für den Kindergeburtstag machen wir im Park eine Schatzsuche.",
+    "exampleEn": "For the children's birthday party we are doing a treasure hunt in the park.",
     "anatomy": {
       "ipa": "[ˈʃatsˌzuːxə]",
       "caseGovernanceNote": "Die Nomen. Grundwort 'die Suche': immer feminin (die Suche, die Schatzsuche, die Wohnunssuche). Genitiv Singular: 'der Schatzsuche', Plural: 'die Schatzsuchen'.",
@@ -41957,9 +41957,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "verb",
     "grammarLabel": "Verb · untrennbar · regelmäßig",
     "translation": "to hide · conceal",
-    "highlightTarget": "Versteckspiel",
-    "exampleDe": "Versteckspiel (hide and seek) ist eines der beliebtesten Kinderspiele.",
-    "exampleEn": "Hide-and-seek is one of the most popular children's games.",
+    "highlightTarget": "versteckt",
+    "exampleDe": "Wo hast du mein Geburtstagsgeschenk versteckt?",
+    "exampleEn": "Where did you hide my birthday present?",
     "anatomy": {
       "ipa": "[fɛɐ̯ˈʃtɛkn̩]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat versteckt). · Rektion: etwas (Akk) vor jemandem verstecken / sich verstecken",
@@ -42039,9 +42039,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "adj",
     "grammarLabel": "Adjektiv",
     "translation": "so-called",
-    "highlightTarget": "sogenannt",
-    "exampleDe": "Beim Geocaching sucht man sogenannte Caches, also kleine Behälter mit Logbuch.",
-    "exampleEn": "In geocaching one searches for so-called caches, meaning small containers with a logbook.",
+    "highlightTarget": "sogenannten",
+    "exampleDe": "Wir lernen heute im Kurs die sogenannten Modalverben.",
+    "exampleEn": "Today in the course we are learning the so-called modal verbs.",
     "anatomy": {
       "ipa": "[ˈzoːɡəˌnant]",
       "caseGovernanceNote": "Adjektiv mit regelmäßigen Endungen nach bestimmtem, unbestimmtem und ohne Artikel.",
@@ -42099,9 +42099,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "verb",
     "grammarLabel": "Verb · regelmäßig",
     "translation": "to place · put vertically · set",
-    "highlightTarget": "Stellen",
-    "exampleDe": "Stellen Sie sich bitte in einer Reihe auf!",
-    "exampleEn": "Please line up in a single file!",
+    "highlightTarget": "stelle",
+    "exampleDe": "Ich stelle die frischen Blumen auf den Tisch.",
+    "exampleEn": "I put the fresh flowers on the table.",
     "anatomy": {
       "ipa": "[ˈʃtɛln̩]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat gestellt). · Rektion: etwas (Akk) auf/an/in + Akk stellen",
@@ -42183,8 +42183,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Neutrum",
     "translation": "hiding place · cache · hideout",
     "highlightTarget": "Versteck",
-    "exampleDe": "Das Versteck der Geocache-Dose war in einer Felsspalte am Berg.",
-    "exampleEn": "The hiding place of the geocache container was in a crevice on the mountain.",
+    "exampleDe": "Niemand findet mein kleines Versteck hinter dem Schrank.",
+    "exampleEn": "Nobody finds my little hiding place behind the wardrobe.",
     "anatomy": {
       "ipa": "[fɛɐ̯ˈʃtɛk]",
       "caseGovernanceNote": "Das Nomen. Präfix ver- mit Verbstamm meist Neutrum (das Versteck, das Verhör, das Verbot). Genitiv Singular: 'des Verstecks', Plural: 'die Verstecke'.",
@@ -42243,8 +42243,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Verb · regelmäßig",
     "translation": "to grasp · seize · to hold/contain capacity",
     "highlightTarget": "fasst",
-    "exampleDe": "Das neue Fußballstadion fasst mehr als 50.000 Zuschauer.",
-    "exampleEn": "The new soccer stadium holds more than 50,000 spectators.",
+    "exampleDe": "Das kleine Kino fasst nur fünfzig Gäste.",
+    "exampleEn": "The small cinema holds only fifty guests.",
     "anatomy": {
       "ipa": "[ˈfasn̩]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat gefasst). · Rektion: etwas (Akk) fassen",
@@ -42326,8 +42326,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Maskulinum",
     "translation": "container · receptacle · bin",
     "highlightTarget": "Behälter",
-    "exampleDe": "Der Behälter für den Geocache muss absolut wasserdicht sein.",
-    "exampleEn": "The container for the geocache must be absolutely watertight.",
+    "exampleDe": "Das Essen kommt in einen kleinen Behälter für die Arbeit.",
+    "exampleEn": "The food goes into a small container for work.",
     "anatomy": {
       "ipa": "[bəˈhɛltɐ]",
       "caseGovernanceNote": "Der Nomen. Geräte und Behälter auf -er: fast immer Maskulinum (der Behälter, der Wecker, der Schalter). Genitiv Singular: 'des Behälters', Plural: 'die Behälter'.",
@@ -42386,8 +42386,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Maskulinum",
     "translation": "safe · vault · strongbox",
     "highlightTarget": "Tresor",
-    "exampleDe": "Im Hotelzimmer sollte man seinen Reisepass und teuren Schmuck immer im Tresor aufbewahren.",
-    "exampleEn": "In the hotel room one should always keep one's passport and expensive jewelry in the safe.",
+    "exampleDe": "Im Hotel liegt mein Reisepass sicher im Tresor.",
+    "exampleEn": "In the hotel my passport lies safely in the safe.",
     "anatomy": {
       "ipa": "[tʁeˈzoːɐ̯]",
       "caseGovernanceNote": "Der Nomen. Fremdwort aus dem Griechischen/Französischen: Maskulinum (der Tresor). Genitiv Singular: 'des Tresors', Plural: 'die Tresore'.",
@@ -42444,8 +42444,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Maskulinum",
     "translation": "content · contents (of a box · book · movie)",
     "highlightTarget": "Inhalt",
-    "exampleDe": "Der Finder nimmt einen Gegenstand heraus und ersetzt ihn durch neuen Inhalt.",
-    "exampleEn": "The finder takes an item out and replaces it with new contents.",
+    "exampleDe": "Der Inhalt von diesem Buch ist wirklich sehr spannend.",
+    "exampleEn": "The content of this book is really very exciting.",
     "anatomy": {
       "ipa": "[ˈɪnˌhalt]",
       "caseGovernanceNote": "Der Nomen. Substantiv auf -halt (halten): Maskulinum (der Inhalt, der Unterhalt, der Gehalt bei Eigenschaften). Genitiv Singular: 'des Inhalts', Plural: 'die Inhalte'.",
@@ -42504,9 +42504,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "verb",
     "grammarLabel": "Verb · regelmäßig",
     "translation": "to protect · shield · guard",
-    "highlightTarget": "schütze",
-    "exampleDe": "Wir müssen die Natur und bedrohte Tierarten in den Bergen schützen.",
-    "exampleEn": "We must protect nature and endangered animal species in the mountains.",
+    "highlightTarget": "schützen",
+    "exampleDe": "Eine gute Sonnenbrille kann deine Augen im Sommer schützen.",
+    "exampleEn": "Good sunglasses can protect your eyes in summer.",
     "anatomy": {
       "ipa": "[ˈʃʏtsn̩]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat geschützt). · Rektion: jemanden / etwas schützen vor + Dat",
@@ -42587,8 +42587,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Verb · trennbar · unregelmäßig",
     "translation": "to break · get broken · malfunction",
     "highlightTarget": "kaputtgehen",
-    "exampleDe": "Verwende keine dünnen Dosen, die bei Kälte leicht kaputtgehen.",
-    "exampleEn": "Do not use flimsy boxes that easily break in the cold.",
+    "exampleDe": "Pass auf, das Glas kann sehr leicht kaputtgehen!",
+    "exampleEn": "Watch out, the glass can break very easily!",
     "anatomy": {
       "ipa": "[kaˈpʊtˌɡeːən]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'sein' (ist kaputtgegangen). · Rektion: kaputtgehen",
@@ -42669,9 +42669,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "adj",
     "grammarLabel": "Adjektiv",
     "translation": "stable · sturdy · robust",
-    "highlightTarget": "stabil",
-    "exampleDe": "Für Bergtouren braucht man feste, stabile Wanderschuhe.",
-    "exampleEn": "For mountain tours one needs firm, sturdy hiking boots.",
+    "highlightTarget": "stabile",
+    "exampleDe": "Für den Urlaub in den Bergen brauche ich stabile Schuhe.",
+    "exampleEn": "For the vacation in the mountains I need sturdy shoes.",
     "anatomy": {
       "ipa": "[ʃtaˈbiːl]",
       "caseGovernanceNote": "Adjektiv mit regelmäßigen Endungen nach bestimmtem, unbestimmtem und ohne Artikel.",
@@ -42730,9 +42730,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "noun",
     "grammarLabel": "Nomen · Femininum",
     "translation": "plastic box · plastic tin",
-    "highlightTarget": "Plastik",
-    "exampleDe": "Für den Geocache eignet sich eine wasserdichte Dose aus Plastik am besten.",
-    "exampleEn": "A waterproof plastic container is best suited for the geocache.",
+    "highlightTarget": "Plastikdose",
+    "exampleDe": "Ich nehme mein Mittagessen in einer Plastikdose mit.",
+    "exampleEn": "I take my lunch along in a plastic box.",
     "anatomy": {
       "ipa": "[ˈplastɪkˌdoːzə]",
       "caseGovernanceNote": "Die Nomen. Grundwort 'die Dose': Femininum (die Dose, die Plastikdose, die Keksdose). Genitiv Singular: 'der Plastikdose', Plural: 'die Plastikdosen'.",
@@ -42790,8 +42790,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Verb · trennbar · unregelmäßig",
     "translation": "to take out · remove (from inside towards the speaker)",
     "highlightTarget": "herausnehmen",
-    "exampleDe": "Du darfst einen Gegenstand herausnehmen, musst aber einen gleichwertigen hineinlegen.",
-    "exampleEn": "You may take one item out, but you must put an equivalent one inside.",
+    "exampleDe": "Du kannst dir gern einen Apfel aus dem Korb herausnehmen.",
+    "exampleEn": "You are welcome to take an apple out of the basket.",
     "anatomy": {
       "ipa": "[hɛˈʁaʊ̯sˌneːmən]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat herausgenommen). · Rektion: etwas (Akk) aus + Dat herausnehmen",
@@ -42873,8 +42873,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Verb · trennbar · regelmäßig",
     "translation": "to put in · lay inside",
     "highlightTarget": "hineinlegen",
-    "exampleDe": "Bitte den Behälter nach dem Fund wieder an denselben Ort hineinlegen.",
-    "exampleEn": "Please lay the container back into the very same place after finding it.",
+    "exampleDe": "Ich möchte die sauberen Hemden in den Schrank hineinlegen.",
+    "exampleEn": "I want to put the clean shirts into the wardrobe.",
     "anatomy": {
       "ipa": "[hɪˈnaɪ̯nˌleːɡŋ̩]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat hineingelegt). · Rektion: etwas (Akk) in + Akk hineinlegen",
@@ -42955,9 +42955,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "verb",
     "grammarLabel": "Verb · unregelmäßig",
     "translation": "to dig",
-    "highlightTarget": "grabe",
-    "exampleDe": "Regel beim Geocaching: Niemals Löcher in den Waldboden graben!",
-    "exampleEn": "Rule in geocaching: Never dig holes into the forest soil!",
+    "highlightTarget": "graben",
+    "exampleDe": "Im Garten wollen wir ein kleines Loch graben.",
+    "exampleEn": "In the garden we want to dig a small hole.",
     "anatomy": {
       "ipa": "[ˈɡʁaːbn̩]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat gegraben). · Rektion: graben (nach + Dat)",
@@ -43038,8 +43038,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Neutrum",
     "translation": "hole (in the ground · wall · clothes)",
     "highlightTarget": "Loch",
-    "exampleDe": "Das Eichhörnchen versteckt Nüsse in einem Loch im alten Baumstamm.",
-    "exampleEn": "The squirrel hides nuts in a hole in the old tree trunk.",
+    "exampleDe": "Mein Pullover hat leider ein kleines Loch.",
+    "exampleEn": "My sweater unfortunately has a small hole.",
     "anatomy": {
       "ipa": "[lɔx]",
       "caseGovernanceNote": "Das Nomen. Einsilbiges Neutrum mit Plural auf -er und Umlaut (das Loch -> die Löcher, das Buch -> die Bücher). Genitiv Singular: 'des Lochs / des Loches', Plural: 'die Löcher'.",
@@ -43098,8 +43098,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Femininum",
     "translation": "earth · soil · dirt · the planet Earth",
     "highlightTarget": "Erde",
-    "exampleDe": "Nach dem Regen riecht die feuchte Erde im Nadelwald herrlich frisch.",
-    "exampleEn": "After the rain the moist soil in the pine forest smells wonderfully fresh.",
+    "exampleDe": "Im Frühling pflanzen wir neue Blumen in die Erde.",
+    "exampleEn": "In spring we plant new flowers into the soil.",
     "anatomy": {
       "ipa": "[ˈeːɐ̯də]",
       "caseGovernanceNote": "Die Nomen. Endung auf -e bei Naturphänomenen oft feminin: die Erde, die Sonne, die Wolke. Genitiv Singular: 'der Erde', Plural: 'die Erden (selten)'.",
@@ -43157,9 +43157,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "noun",
     "grammarLabel": "Nomen · Maskulinum",
     "translation": "tree",
-    "highlightTarget": "Bäume",
-    "exampleDe": "In den alten Bäumen am Waldrand nisten viele seltene Vogelarten.",
-    "exampleEn": "In the old trees at the edge of the forest many rare bird species nest.",
+    "highlightTarget": "Baum",
+    "exampleDe": "Vor unserem Haus steht ein sehr großer Baum.",
+    "exampleEn": "In front of our house stands a very big tree.",
     "anatomy": {
       "ipa": "[baʊ̯m]",
       "caseGovernanceNote": "Der Nomen. Einsilbiges Maskulinum mit Plural-Umlaut: der Baum -> die Bäume (Dativ Plural: den Bäumen). Genitiv Singular: 'des Baums / des Baumes', Plural: 'die Bäume'.",
@@ -43219,8 +43219,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Redewendung · Abkürzung",
     "translation": "and so on · and so forth · etc.",
     "highlightTarget": "und so weiter",
-    "exampleDe": "Im Wald sahen wir Rehe, Füchse, Eichhörnchen und so weiter.",
-    "exampleEn": "In the woods we saw deer, foxes, squirrels, and so forth.",
+    "exampleDe": "Ich kaufe heute Äpfel, Brot, Käse und so weiter.",
+    "exampleEn": "Today I am buying apples, bread, cheese, and so on.",
     "anatomy": {
       "ipa": "[ʊnt zoː ˈvaɪ̯tɐ]",
       "caseGovernanceNote": "Feste Wendung / Redemittel für Alltag und B1-Prüfung. Struktur: 'Liste + und so weiter (usw.)'.",
@@ -43246,22 +43246,22 @@ export const RAW_CARDS_DATA: VocabCard[] = [
       "casePattern": "Feste Wendung im Kontext",
       "registerLabel": "Alltag & Gespräch",
       "formalVariant": {
-        "textDe": "In formellem Kontext: und so weiter",
-        "textEn": "In formal context: and so on · and so forth · etc.",
-        "contextNote": "B1 Prüfung & Gespräch"
+        "textDe": "Wir brauchen Stifte, Papier, Ordner und so weiter.",
+        "textEn": "We need pens, paper, folders, and so on.",
+        "contextNote": "Büro & Alltag"
       },
       "informalVariant": {
-        "textDe": "Im Alltag: und so weiter",
-        "textEn": "In daily life: and so on · and so forth · etc.",
-        "contextNote": "Umgangssprachlich"
+        "textDe": "Im Urlaub gehen wir schwimmen, wandern und so weiter.",
+        "textEn": "On vacation we go swimming, hiking, and so on.",
+        "contextNote": "Alltag & Freizeit"
       },
       "miniDialog": {
-        "speakerA": "Person A",
-        "promptDe": "What are you packing for the hike?",
-        "promptEn": "What do you say about and so on · and so forth · etc.?",
-        "speakerB": "Person B",
-        "replyDe": "Water bottle, rain protection, flashlight, and so on.",
-        "replyEn": "That is right: and so on · and so forth · etc.!"
+        "speakerA": "Anna",
+        "promptDe": "Was nimmst du für den Ausflug mit?",
+        "promptEn": "What are you taking along for the trip?",
+        "speakerB": "Max",
+        "replyDe": "Wasser, eine Jacke, ein Buch und so weiter.",
+        "replyEn": "Water, a jacket, a book, and so on."
       }
     }
   },
@@ -43274,8 +43274,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Neutrum",
     "translation": "terrain · grounds · premises · countryside",
     "highlightTarget": "Gelände",
-    "exampleDe": "In den Bergen ist das steinige Gelände oft rutschig und gefährlich.",
-    "exampleEn": "In the mountains the rocky terrain is often slippery and dangerous.",
+    "exampleDe": "Das Gelände hinter unserem Hotel ist sehr groß.",
+    "exampleEn": "The grounds behind our hotel are very big.",
     "anatomy": {
       "ipa": "[ɡəˈlɛndə]",
       "caseGovernanceNote": "Das Nomen. Präfix Ge- mit Kollektivbedeutung: meist Neutrum (das Gelände, das Gebirge, das Gebäude). Genitiv Singular: 'des Geländes', Plural: 'die Gelände'.",
@@ -43334,8 +43334,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Verb · regelmäßig",
     "translation": "to build · construct",
     "highlightTarget": "gebaut",
-    "exampleDe": "Aus Stöcken und Moos haben wir ein sicheres Versteck gebaut.",
-    "exampleEn": "We built a safe hiding spot from sticks and moss.",
+    "exampleDe": "Die Kinder haben im Garten ein kleines Haus gebaut.",
+    "exampleEn": "The children built a small house in the garden.",
     "anatomy": {
       "ipa": "[ˈbaʊ̯ən]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat gebaut). · Rektion: etwas (Akk) bauen",
@@ -43417,8 +43417,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Femininum",
     "translation": "special feature · peculiarity · characteristic",
     "highlightTarget": "Besonderheit",
-    "exampleDe": "Eine Besonderheit dieses Naturparks sind die warmen Quellen und seltenen Orchideen.",
-    "exampleEn": "A special feature of this natural park are the warm springs and rare orchids.",
+    "exampleDe": "Eine Besonderheit in dieser Stadt ist das alte Schloss.",
+    "exampleEn": "A special feature in this city is the old castle.",
     "anatomy": {
       "ipa": "[bəˈzɔndɐhaɪ̯t]",
       "caseGovernanceNote": "Die Nomen. Endung -heit: immer zu 100 % feminin (die Besonderheit, die Freiheit, die Schönheit). Genitiv Singular: 'der Besonderheit', Plural: 'die Besonderheiten'.",
@@ -43476,8 +43476,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Femininum",
     "translation": "island · isle",
     "highlightTarget": "Insel",
-    "exampleDe": "Rügen ist die größte und wohl bekannteste Insel Deutschlands.",
-    "exampleEn": "Rügen is the largest and arguably most famous island of Germany.",
+    "exampleDe": "Im Sommer fahren wir auf eine schöne Insel.",
+    "exampleEn": "In the summer we are going to a beautiful island.",
     "anatomy": {
       "ipa": "[ˈɪnzl̩]",
       "caseGovernanceNote": "Die Nomen. Naturraum auf -el: feminin (die Insel, die Koppel). Genitiv Singular: 'der Insel', Plural: 'die Inseln'.",
@@ -43536,8 +43536,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Neutrum",
     "translation": "sea · ocean",
     "highlightTarget": "Meer",
-    "exampleDe": "Viele Familien in Deutschland verbringen ihre Sommerferien gerne am Meer.",
-    "exampleEn": "Many families in Germany like to spend their summer vacation by the sea.",
+    "exampleDe": "Im Urlaub schwimme ich jeden Tag im Meer.",
+    "exampleEn": "On vacation I swim in the sea every day.",
     "anatomy": {
       "ipa": "[meːɐ̯]",
       "caseGovernanceNote": "Das Nomen. Einsilbiges Neutrum (das Meer, das Land, das Eis). Genitiv Singular: 'des Meeres', Plural: 'die Meere'.",
@@ -43597,8 +43597,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Femininum",
     "translation": "surface · area · surface area",
     "highlightTarget": "Fläche",
-    "exampleDe": "Der Bodensee hat eine riesige Fläche von über 530 Quadratkilometern.",
-    "exampleEn": "Lake Constance has a huge surface area of over 530 square kilometers.",
+    "exampleDe": "Unser Wohnzimmer hat eine Fläche von zwanzig Quadratmetern.",
+    "exampleEn": "Our living room has an area of twenty square meters.",
     "anatomy": {
       "ipa": "[ˈflɛçə]",
       "caseGovernanceNote": "Die Nomen. Endung auf -e bei geografischen und geometrischen Begriffen: meist feminin (die Fläche, die Ebene). Genitiv Singular: 'der Fläche', Plural: 'die Flächen'.",
@@ -43657,8 +43657,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Verb · regelmäßig",
     "translation": "to swing · rock · sway",
     "highlightTarget": "schaukelt",
-    "exampleDe": "Auf dem Spielplatz schaukelt sie am liebsten ganz hoch in den Himmel.",
-    "exampleEn": "At the playground she loves swinging high up into the sky.",
+    "exampleDe": "Meine kleine Schwester schaukelt sehr gern im Park.",
+    "exampleEn": "My little sister really likes to swing in the park.",
     "anatomy": {
       "ipa": "[ˈʃaʊ̯kln̩]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat/ist geschaukelt). · Rektion: schaukeln (auf + Dat)",
@@ -43738,8 +43738,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Femininum",
     "translation": "air · breeze",
     "highlightTarget": "Luft",
-    "exampleDe": "In den Bergen ist die Luft wunderbar sauber, kühl und erfrischend.",
-    "exampleEn": "In the mountains the air is wonderfully clean, cool, and refreshing.",
+    "exampleDe": "In den Bergen ist die Luft sehr frisch.",
+    "exampleEn": "In the mountains the air is very fresh.",
     "anatomy": {
       "ipa": "[lʊft]",
       "caseGovernanceNote": "Die Nomen. Einsilbiges Femininum (die Luft, die Kraft, die Nacht). Genitiv Singular: 'der Luft', Plural: 'die Lüfte (selten)'.",
@@ -43800,8 +43800,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Neutrum",
     "translation": "bank · shore (of a river or lake)",
     "highlightTarget": "Ufer",
-    "exampleDe": "Wir saßen abends gemütlich am Ufer des Rheins und sahen den Schiffen zu.",
-    "exampleEn": "In the evening we sat comfortably on the banks of the Rhine and watched the ships.",
+    "exampleDe": "Wir sitzen am Abend oft am Ufer vom See.",
+    "exampleEn": "In the evening we often sit on the shore of the lake.",
     "anatomy": {
       "ipa": "[ˈuːfɐ]",
       "caseGovernanceNote": "Das Nomen. Naturbezeichnung auf -er: Neutrum (das Ufer, das Gewässer). Genitiv Singular: 'des Ufers', Plural: 'die Ufer'.",
@@ -43860,8 +43860,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Adjektiv",
     "translation": "brilliant · ingenious · awesome",
     "highlightTarget": "genial",
-    "exampleDe": "Das ist ja eine absolut geniale Idee für unser Wochenendprogramm!",
-    "exampleEn": "That is an absolutely brilliant idea for our weekend program!",
+    "exampleDe": "Deine Idee für die Party ist wirklich genial!",
+    "exampleEn": "Your idea for the party is really brilliant!",
     "anatomy": {
       "ipa": "[ɡeˈni̯aːl]",
       "caseGovernanceNote": "Adjektiv mit regelmäßigen Endungen nach bestimmtem, unbestimmtem und ohne Artikel.",
@@ -43919,9 +43919,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "verb",
     "grammarLabel": "Verb · reflexiv · regelmäßig",
     "translation": "to reflect · mirror",
-    "highlightTarget": "spiegelt",
-    "exampleDe": "Im klaren Wasser spiegelt sich der blaue Sommerhimmel.",
-    "exampleEn": "In the clear water the blue summer sky is reflected.",
+    "highlightTarget": "spiegeln",
+    "exampleDe": "Die Bäume spiegeln sich im ruhigen Wasser.",
+    "exampleEn": "The trees are reflected in the calm water.",
     "anatomy": {
       "ipa": "[ˈʃpiːɡl̩n]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat gespiegelt). · Rektion: sich in + Dat spiegeln",
@@ -44001,8 +44001,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Verb · reflexiv · untrennbar · regelmäßig",
     "translation": "to consider · ponder · think over",
     "highlightTarget": "überlegen",
-    "exampleDe": "Lass mich kurz überlegen, dann gebe ich dir Bescheid.",
-    "exampleEn": "Let me think for a moment, then I will let you know.",
+    "exampleDe": "Lass mich kurz überlegen, was ich kaufen möchte.",
+    "exampleEn": "Let me think for a moment about what I want to buy.",
     "anatomy": {
       "ipa": "[yːbɐˈleːɡŋ̩]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat überlegt). · Rektion: sich (Dat) etwas (Akk) überlegen",
@@ -44082,8 +44082,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Femininum",
     "translation": "altitude above sea level · elevation",
     "highlightTarget": "Seehöhe",
-    "exampleDe": "Das idyllische Bergdorf liegt auf einer Seehöhe von 1.200 Metern.",
-    "exampleEn": "The idyllic mountain village is situated at an altitude of 1,200 meters above sea level.",
+    "exampleDe": "Das kleine Dorf liegt auf 1.200 Metern Seehöhe.",
+    "exampleEn": "The small village is at 1,200 meters above sea level.",
     "anatomy": {
       "ipa": "[ˈzeːˌhøːə]",
       "caseGovernanceNote": "Die Nomen. Grundwort 'die Höhe': immer feminin (die Höhe, die Seehöhe, die Berghöhe). Genitiv Singular: 'der Seehöhe', Plural: 'die Seehöhen'.",
@@ -44143,8 +44143,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Adjektiv",
     "translation": "distant · away · remote",
     "highlightTarget": "entfernt",
-    "exampleDe": "Der nächste Badesee ist nur fünfzehn Kilometer von unserem Ferienhaus entfernt.",
-    "exampleEn": "The nearest swimming lake is only fifteen kilometers away from our holiday home.",
+    "exampleDe": "Der Bahnhof ist nur zehn Minuten von hier entfernt.",
+    "exampleEn": "The train station is only ten minutes away from here.",
     "anatomy": {
       "ipa": "[ɛntˈfɛʁnt]",
       "caseGovernanceNote": "Adjektiv mit regelmäßigen Endungen nach bestimmtem, unbestimmtem und ohne Artikel.",
@@ -44203,8 +44203,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Verb · untrennbar · reflexiv · regelmäßig",
     "translation": "to complain (about sth to sb)",
     "highlightTarget": "beschweren",
-    "exampleDe": "Ich möchte mich über den unhöflichen Service im Café beschweren.",
-    "exampleEn": "I would like to complain about the rude service in the café.",
+    "exampleDe": "Ich muss mich leider über das kalte Essen beschweren.",
+    "exampleEn": "Unfortunately, I have to complain about the cold food.",
     "anatomy": {
       "ipa": "[bəˈʃveːʁən]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat sich beschwert). · Rektion: sich bei + Dat über + Akk beschweren",
@@ -44284,8 +44284,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Adjektiv",
     "translation": "quiet · soft · silent",
     "highlightTarget": "leise",
-    "exampleDe": "Seid bitte leise, die Kinder schlafen schon im Nebenzimmer!",
-    "exampleEn": "Please be quiet, the children are already asleep in the next room!",
+    "exampleDe": "Sei bitte leise, das Baby schläft schon!",
+    "exampleEn": "Please be quiet, the baby is already sleeping!",
     "anatomy": {
       "ipa": "[ˈlaɪ̯zə]",
       "caseGovernanceNote": "Adjektiv mit regelmäßigen Endungen nach bestimmtem, unbestimmtem und ohne Artikel.",
@@ -44343,8 +44343,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Adverb · Zeit",
     "translation": "so far · until now · up to now",
     "highlightTarget": "Bisher",
-    "exampleDe": "Bisher haben wir beim Geocaching jeden einzelnen Cache im Wald gefunden.",
-    "exampleEn": "So far we have found every single cache in the forest while geocaching.",
+    "exampleDe": "Bisher habe ich in Berlin noch keine Wohnung gefunden.",
+    "exampleEn": "So far I haven't found an apartment in Berlin yet.",
     "anatomy": {
       "ipa": "[bɪsˈheːɐ̯]",
       "caseGovernanceNote": "Temporaladverb. Bestimmt die Satzstellung (Verb am Ende bei Nebensatz bzw. Inversion bei Adverbien).",
@@ -44366,14 +44366,14 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "connDetails": {
       "connectorClass": "Konjunktionaladverb (Inversion)",
       "verbPositionRule": "Position 1 + Verb + Subjekt (Inversion)",
-      "hauptsatzFirstDe": "Bisher haben wir beim Geocaching jeden einzelnen Cache im Wald gefunden.",
-      "hauptsatzFirstEn": "So far we have found every single cache in the forest while geocaching.",
-      "nebensatzFirstDe": "Bisher es so ist, handeln wir.",
-      "nebensatzFirstEn": "So far · until now · up to now, we take action.",
+      "hauptsatzFirstDe": "Bisher habe ich in Berlin noch keine Wohnung gefunden.",
+      "hauptsatzFirstEn": "So far I haven't found an apartment in Berlin yet.",
+      "nebensatzFirstDe": "Ich habe bisher nur einen Kaffee getrunken.",
+      "nebensatzFirstEn": "So far I have only drunk one coffee.",
       "contrastPair": {
-        "partnerWord": "trotzdem / deshalb",
-        "partnerRule": "verändert die Satzstellung",
-        "partnerExample": "Es ist so; deshalb handeln wir."
+        "partnerWord": "deshalb",
+        "partnerRule": "Position 1 + Verb + Subjekt (Inversion)",
+        "partnerExample": "Bisher hat es geregnet; deshalb bleiben wir zu Hause."
       }
     }
   },
@@ -44385,9 +44385,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "verb",
     "grammarLabel": "Verb · regelmäßig",
     "translation": "to bark (of a dog)",
-    "highlightTarget": "belle",
-    "exampleDe": "Hunde, die bellen, beißen nicht.",
-    "exampleEn": "Barking dogs seldom bite (German proverb).",
+    "highlightTarget": "bellt",
+    "exampleDe": "Der Hund von meinem Nachbarn bellt sehr laut.",
+    "exampleEn": "My neighbor's dog barks very loudly.",
     "anatomy": {
       "ipa": "[ˈbɛln̩]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat gebellt). · Rektion: bellen (jemanden anbellen)",
@@ -44467,8 +44467,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Verb · trennbar · regelmäßig",
     "translation": "to park · put down (bicycle · luggage) · to turn off (water · motor)",
     "highlightTarget": "abstellen",
-    "exampleDe": "Fahrräder bitte nur an den dafür vorgesehenen Ständern abstellen!",
-    "exampleEn": "Please park bicycles only at the racks provided!",
+    "exampleDe": "Du kannst dein Fahrrad direkt vor dem Haus abstellen.",
+    "exampleEn": "You can park your bicycle right in front of the house.",
     "anatomy": {
       "ipa": "[ˈapˌʃtɛln̩]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat abgestellt). · Rektion: etwas (Akk) abstellen",
@@ -44549,9 +44549,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "noun",
     "grammarLabel": "Nomen · Maskulinum",
     "translation": "entrance · entry · front door",
-    "highlightTarget": "Haupteingang",
-    "exampleDe": "Wir treffen uns um 9 Uhr direkt am Haupteingang des Stadions.",
-    "exampleEn": "We'll meet at 9 o'clock directly at the main entrance of the stadium.",
+    "highlightTarget": "Eingang",
+    "exampleDe": "Wir warten um neun Uhr am Eingang vom Kino.",
+    "exampleEn": "We are waiting at nine o'clock at the entrance of the cinema.",
     "anatomy": {
       "ipa": "[ˈaɪ̯nˌɡaŋ]",
       "caseGovernanceNote": "Der Nomen. Substantivierung zum Verbstamm von gehen (der Gang): Maskulinum (der Eingang, der Ausgang, der Übergang). Genitiv Singular: 'des Eingangs', Plural: 'die Eingänge'.",
@@ -44610,9 +44610,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "verb",
     "grammarLabel": "Verb · trennbar · regelmäßig",
     "translation": "to check in (at a hotel · flight)",
-    "highlightTarget": "Check",
-    "exampleDe": "Die Check-in-Zeit im Ferienresort beginnt täglich ab 15 Uhr.",
-    "exampleEn": "The check-in time at the holiday resort begins daily from 3 p.m.",
+    "highlightTarget": "einchecken",
+    "exampleDe": "Wir können ab 15 Uhr im Hotel einchecken.",
+    "exampleEn": "We can check in at the hotel from 3 p.m.",
     "anatomy": {
       "ipa": "[ˈaɪ̯nˌtʃɛkn̩]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat/ist eingecheckt). · Rektion: (im Hotel / am Flughafen) einchecken",
@@ -44693,8 +44693,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Verb · trennbar · unregelmäßig",
     "translation": "to accept · take delivery of (a parcel) · to assume",
     "highlightTarget": "annehmen",
-    "exampleDe": "Könntest du bitte mein Paket vom Postboten annehmen?",
-    "exampleEn": "Could you please accept my parcel from the delivery person?",
+    "exampleDe": "Kannst du bitte mein Paket für mich annehmen?",
+    "exampleEn": "Can you please accept my package for me?",
     "anatomy": {
       "ipa": "[ˈanˌneːmən]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat angenommen). · Rektion: etwas (Akk) annehmen",
@@ -44775,9 +44775,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "verb",
     "grammarLabel": "Verb · trennbar · regelmäßig",
     "translation": "to empty · clear out (dishwasher · car · wardrobe)",
-    "highlightTarget": "ausgeräumt",
-    "exampleDe": "Vor der Abreise muss die Ferienwohnung ordentlich aufgeräumt und der Kühlschrank ausgeräumt werden.",
-    "exampleEn": "Before departure the holiday apartment must be tidied up properly and the fridge emptied.",
+    "highlightTarget": "ausräumen",
+    "exampleDe": "Ich muss noch schnell die Spülmaschine ausräumen.",
+    "exampleEn": "I still have to quickly empty the dishwasher.",
     "anatomy": {
       "ipa": "[ˈaʊ̯sˌʁɔɪ̯mən]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat ausgeräumt). · Rektion: etwas (Akk) ausräumen",
@@ -44859,8 +44859,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Redewendung · Nomen-Verb-Verbindung",
     "translation": "to empty the mailbox",
     "highlightTarget": "den Briefkasten leeren",
-    "exampleDe": "Könnten Sie bitte alle zwei Tage den Briefkasten leeren, damit er nicht überquillt?",
-    "exampleEn": "Could you please empty the mailbox every two days so that it doesn't overflow?",
+    "exampleDe": "Kannst du bitte jeden Tag den Briefkasten leeren?",
+    "exampleEn": "Can you please empty the mailbox every day?",
     "anatomy": {
       "ipa": "[deːn ˈbʁiːfˌkastn̩ ˈleːʁən]",
       "caseGovernanceNote": "Feste Wendung / Redemittel für Alltag und B1-Prüfung. Struktur: 'den Briefkasten leeren (hat geleert)'.",
@@ -44886,22 +44886,22 @@ export const RAW_CARDS_DATA: VocabCard[] = [
       "casePattern": "Feste Wendung im Kontext",
       "registerLabel": "Alltag & Gespräch",
       "formalVariant": {
-        "textDe": "In formellem Kontext: den Briefkasten leeren",
-        "textEn": "In formal context: to empty the mailbox",
-        "contextNote": "B1 Prüfung & Gespräch"
+        "textDe": "Können Sie bitte meinen Briefkasten leeren?",
+        "textEn": "Could you please empty my mailbox?",
+        "contextNote": "Höflich (Sie)"
       },
       "informalVariant": {
-        "textDe": "Im Alltag: den Briefkasten leeren",
-        "textEn": "In daily life: to empty the mailbox",
-        "contextNote": "Umgangssprachlich"
+        "textDe": "Kannst du bitte den Briefkasten leeren?",
+        "textEn": "Can you please empty the mailbox?",
+        "contextNote": "Alltag (du)"
       },
       "miniDialog": {
         "speakerA": "Person A",
-        "promptDe": "I'm heading to Italy for two weeks starting tomorrow.",
-        "promptEn": "What do you say about to empty the mailbox?",
+        "promptDe": "Ich fahre morgen für zwei Wochen in den Urlaub.",
+        "promptEn": "I am going on vacation for two weeks starting tomorrow.",
         "speakerB": "Person B",
-        "replyDe": "Have a great vacation! Should I empty your mailbox while you're away?",
-        "replyEn": "That is right: to empty the mailbox!"
+        "replyDe": "Schönen Urlaub! Soll ich in der Zeit den Briefkasten leeren?",
+        "replyEn": "Have a nice vacation! Should I empty the mailbox during that time?"
       }
     }
   },
@@ -44914,8 +44914,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Verb · regelmäßig",
     "translation": "to feed (animals · pets · baby)",
     "highlightTarget": "füttern",
-    "exampleDe": "Bitte die Enten im Park nicht mit trockenem Brot füttern!",
-    "exampleEn": "Please do not feed the ducks in the park with dry bread!",
+    "exampleDe": "Wir dürfen die Enten im Park nicht füttern.",
+    "exampleEn": "We are not allowed to feed the ducks in the park.",
     "anatomy": {
       "ipa": "[ˈfʏtɐn]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat gefüttert). · Rektion: ein Tier (Akk) füttern (mit + Dat)",
@@ -44995,8 +44995,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Maskulinum",
     "translation": "screwdriver (technical term)",
     "highlightTarget": "Schraubendreher",
-    "exampleDe": "Um den Batteriedeckel der Taschenlampe zu öffnen, brauche ich einen kleinen Schraubendreher.",
-    "exampleEn": "To open the battery lid of the flashlight, I need a small screwdriver.",
+    "exampleDe": "Für diesen Schrank brauche ich einen kleinen Schraubendreher.",
+    "exampleEn": "For this cupboard I need a small screwdriver.",
     "anatomy": {
       "ipa": "[ˈʃʁaʊ̯bn̩ˌdʁeːɐ]",
       "caseGovernanceNote": "Der Nomen. Gerätebezeichnung auf -er: Maskulinum (der Schraubendreher, der Bohrer, der Hammer). Genitiv Singular: 'des Schraubendrehers', Plural: 'die Schraubendreher'.",
@@ -45054,9 +45054,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "verb",
     "grammarLabel": "Verb · trennbar · reflexiv",
     "translation": "to register · sign in / sign up (opp: sich abmelden)",
-    "highlightTarget": "dich",
-    "exampleDe": "Vergiss nicht, dich nach dem Training auf der Webseite wieder abzumelden.",
-    "exampleEn": "Don't forget to log out of the website again after training.",
+    "highlightTarget": "anmelden",
+    "exampleDe": "Ich möchte mich für den Deutschkurs anmelden.",
+    "exampleEn": "I want to register for the German course.",
     "anatomy": {
       "ipa": "[zɪç ˈanˌmɛldn̩]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat sich angemeldet). · Rektion: sich anmelden für + Akk / bei + Dat",
@@ -45139,8 +45139,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Verb · untrennbar · reflexiv · regelmäßig",
     "translation": "to say goodbye · take leave (of sb)",
     "highlightTarget": "verabschieden",
-    "exampleDe": "Wir müssen uns leider schon verabschieden, denn unser Zug fährt gleich.",
-    "exampleEn": "Unfortunately we already have to say goodbye, because our train is leaving shortly.",
+    "exampleDe": "Ich muss mich jetzt leider von euch verabschieden.",
+    "exampleEn": "Unfortunately, I have to say goodbye to you now.",
     "anatomy": {
       "ipa": "[fɛɐ̯ˈʔapˌʃiːdn̩]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat sich verabschiedet). · Rektion: sich verabschieden von + Dat",
@@ -45220,8 +45220,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Verb · regelmäßig",
     "translation": "to be missing · lack · to miss (emotionally)",
     "highlightTarget": "fehlst",
-    "exampleDe": "Du fehlst mir sehr!",
-    "exampleEn": "I miss you very much! (You are missing to me).",
+    "exampleDe": "Du fehlst mir wirklich sehr, komm bald zurück!",
+    "exampleEn": "I really miss you a lot, come back soon!",
     "anatomy": {
       "ipa": "[ˈfeːlən]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat gefehlt). · Rektion: jemandem (Dat) fehlen",
@@ -45302,8 +45302,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Verb · untrennbar · reflexiv · unregelmäßig",
     "translation": "to converse · chat · talk · to entertain oneself",
     "highlightTarget": "unterhalten",
-    "exampleDe": "Sie unterhalten sich gerne auf Deutsch über Freizeit und Reisen.",
-    "exampleEn": "They like to converse in German about leisure time and travel.",
+    "exampleDe": "Wir unterhalten uns im Café über den Urlaub.",
+    "exampleEn": "We chat in the café about the vacation.",
     "anatomy": {
       "ipa": "[ˌʊntɐˈhaltn̩]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat sich unterhalten). · Rektion: sich mit + Dat über + Akk unterhalten",
@@ -45384,8 +45384,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Verb · untrennbar · reflexiv · regelmäßig",
     "translation": "to get lost · lose one's way · go astray",
     "highlightTarget": "verirren",
-    "exampleDe": "Keine Panik, dank des GPS-Geräts können wir uns nicht verirren.",
-    "exampleEn": "No panic, thanks to the GPS device we cannot get lost.",
+    "exampleDe": "Ohne Karte können wir uns im Wald leicht verirren.",
+    "exampleEn": "Without a map we can easily get lost in the forest.",
     "anatomy": {
       "ipa": "[fɛɐ̯ˈʔɪʁən]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat sich verirrt). · Rektion: sich im Wald / in der Stadt verirren",
@@ -45466,8 +45466,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Maskulinum (n-Deklination)",
     "translation": "fellow student (male)",
     "highlightTarget": "Mitstudenten",
-    "exampleDe": "Am Wochenende treffe ich mich mit meinen Mitstudenten zum Volleyballspielen im Park.",
-    "exampleEn": "At the weekend I meet up with my fellow students to play volleyball in the park.",
+    "exampleDe": "Ich lerne heute Abend mit meinem Mitstudenten zusammen.",
+    "exampleEn": "I am studying together with my fellow student tonight.",
     "anatomy": {
       "ipa": "[ˈmɪtʃtuˌdɛnt]",
       "caseGovernanceNote": "Der Nomen. N-Deklination (Maskulina auf -ent): der Mitstudent, des/dem/den Mitstudenten, die Mitstudenten. Genitiv Singular: 'des Mitstudenten', Plural: 'die Mitstudenten'.",
@@ -45527,8 +45527,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Adjektiv · Partizip",
     "translation": "allowed · permitted",
     "highlightTarget": "erlaubt",
-    "exampleDe": "In diesem Naturschutzgebiet ist das Campen und Feuermachen streng verboten, aber das Wandern auf den Wegen ist erlaubt.",
-    "exampleEn": "In this nature reserve camping and making fires is strictly forbidden, but hiking on the trails is permitted.",
+    "exampleDe": "Ist das Fotografieren hier im Museum eigentlich erlaubt?",
+    "exampleEn": "Is taking photos actually allowed here in the museum?",
     "anatomy": {
       "ipa": "[ɛɐ̯ˈlaʊ̯pt]",
       "caseGovernanceNote": "Adjektiv mit regelmäßigen Endungen nach bestimmtem, unbestimmtem und ohne Artikel.",
@@ -45587,8 +45587,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Neutrum",
     "translation": "feed · food (for animals) · lining (clothing)",
     "highlightTarget": "Futter",
-    "exampleDe": "Vergiss bitte nicht, frisches Wasser und Futter in den Napf der Katze zu füllen.",
-    "exampleEn": "Please don't forget to put fresh water and food into the cat's bowl.",
+    "exampleDe": "Ich kaufe im Supermarkt frisches Futter für meinen Hund.",
+    "exampleEn": "I am buying fresh food for my dog at the supermarket.",
     "anatomy": {
       "ipa": "[ˈfʏtɐ]",
       "caseGovernanceNote": "Das Nomen. Masse- und Stoffbezeichnung auf -er: Neutrum (das Futter, das Wasser, das Kupfer). Genitiv Singular: 'des Futters', Plural: 'die Futter (selten)'.",
@@ -45647,8 +45647,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Adjektiv",
     "translation": "loyal · faithful · devoted",
     "highlightTarget": "treu",
-    "exampleDe": "Der Hund gilt seit Jahrtausenden als der treueste Begleiter und Freund des Menschen.",
-    "exampleEn": "The dog has been considered man's most loyal companion and friend for thousands of years.",
+    "exampleDe": "Mein Hund ist immer sehr lieb und treu.",
+    "exampleEn": "My dog is always very sweet and loyal.",
     "anatomy": {
       "ipa": "[tʁɔɪ̯]",
       "caseGovernanceNote": "Adjektiv mit regelmäßigen Endungen nach bestimmtem, unbestimmtem und ohne Artikel.",
@@ -45707,8 +45707,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Maskulinum",
     "translation": "stone · rock · pebble",
     "highlightTarget": "Stein",
-    "exampleDe": "Unter einem dicken Stein am Fuße der Eiche war die Geocache-Dose versteckt.",
-    "exampleEn": "Under a heavy stone at the foot of the oak tree the geocache box was hidden.",
+    "exampleDe": "Auf dem Weg liegt ein sehr großer Stein.",
+    "exampleEn": "There is a very big stone lying on the path.",
     "anatomy": {
       "ipa": "[ʃtaɪ̯n]",
       "caseGovernanceNote": "Der Nomen. Einsilbiges Maskulinum (der Stein, der Fels, der Berg). Genitiv Singular: 'des Steins / des Steines', Plural: 'die Steine'.",
@@ -45767,8 +45767,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Verb · regelmäßig",
     "translation": "to press · push (a button) · to squeeze · hug",
     "highlightTarget": "Drücken",
-    "exampleDe": "Drücken Sie bitte die Klingel neben dem Hauseingang.",
-    "exampleEn": "Please press the bell next to the house entrance.",
+    "exampleDe": "Drücken Sie bitte auf den grünen Knopf!",
+    "exampleEn": "Please press the green button!",
     "anatomy": {
       "ipa": "[ˈdʁʏkn̩]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat gedrückt). · Rektion: auf + Akk drücken / jemanden drücken",
@@ -45849,8 +45849,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Neutrum (Diminutiv)",
     "translation": "ground squirrel · chipmunk",
     "highlightTarget": "Erdhörnchen",
-    "exampleDe": "Beim Wandern im Gebirge sahen wir ein neugieriges Erdhörnchen zwischen den Felsen.",
-    "exampleEn": "While hiking in the mountains we saw a curious ground squirrel between the rocks.",
+    "exampleDe": "Im Park haben wir heute ein kleines Erdhörnchen gesehen.",
+    "exampleEn": "In the park today we saw a little ground squirrel.",
     "anatomy": {
       "ipa": "[ˈeːɐ̯tˌhœʁnçən]",
       "caseGovernanceNote": "Das Nomen. Alle Diminutive auf -chen sind immer zu 100 % Neutrum (das Erdhörnchen, das Eichhörnchen, das Kaninchen). Genitiv Singular: 'des Erdhörnchens', Plural: 'die Erdhörnchen'.",
@@ -45907,9 +45907,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "verb",
     "grammarLabel": "Verb · trennbar · regelmäßig",
     "translation": "to look inside · peer into",
-    "highlightTarget": "hinein",
-    "exampleDe": "Schau doch mal kurz in den Briefkasten hinein, ob Post für mich da ist.",
-    "exampleEn": "Just take a quick look into the mailbox to see if there is mail for me.",
+    "highlightTarget": "hineinschauen",
+    "exampleDe": "Wir können kurz in das neue Geschäft hineinschauen.",
+    "exampleEn": "We can take a quick look inside the new shop.",
     "anatomy": {
       "ipa": "[hɪˈnaɪ̯nˌʃaʊ̯ən]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat hineingeschaut). · Rektion: in + Akk hineinschauen",
@@ -45990,9 +45990,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "adj",
     "grammarLabel": "Adjektiv",
     "translation": "different · varying · diverse",
-    "highlightTarget": "unterschiedlich",
-    "exampleDe": "In unserer Wandergruppe haben alle Teilnehmer ganz unterschiedliche Hobbys und Interessen.",
-    "exampleEn": "In our hiking group all participants have completely different hobbies and interests.",
+    "highlightTarget": "unterschiedliche",
+    "exampleDe": "Meine Freunde und ich haben ganz unterschiedliche Hobbys.",
+    "exampleEn": "My friends and I have completely different hobbies.",
     "anatomy": {
       "ipa": "[ˈʊntɐˌʃiːtlɪç]",
       "caseGovernanceNote": "Adjektiv mit regelmäßigen Endungen nach bestimmtem, unbestimmtem und ohne Artikel.",
@@ -46052,9 +46052,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "verb",
     "grammarLabel": "Verb · untrennbar · regelmäßig",
     "translation": "to cross (a street · river · border)",
-    "highlightTarget": "Überqueren",
-    "exampleDe": "Überqueren Sie die Straße bitte nur am Zebrastreifen!",
-    "exampleEn": "Please only cross the street at the pedestrian zebra crossing!",
+    "highlightTarget": "überqueren",
+    "exampleDe": "Wir überqueren die Straße immer an der Ampel.",
+    "exampleEn": "We always cross the street at the traffic light.",
     "anatomy": {
       "ipa": "[yːbɐˈkveːʁən]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat überquert). · Rektion: etwas (Akk) überqueren",
@@ -46135,8 +46135,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Neutrum",
     "translation": "final · final match / game (sports)",
     "highlightTarget": "Endspiel",
-    "exampleDe": "Millionen begeisterte Fußballfans verfolgten das dramatische Endspiel live im Fernsehen.",
-    "exampleEn": "Millions of enthusiastic soccer fans followed the dramatic final live on television.",
+    "exampleDe": "Am Sonntag sehen wir zusammen das Endspiel im Fernsehen.",
+    "exampleEn": "On Sunday we are watching the final on TV together.",
     "anatomy": {
       "ipa": "[ˈɛntˌʃpiːl]",
       "caseGovernanceNote": "Das Nomen. Kompositum mit 'das Spiel': Neutrum (das Endspiel, das Fußballspiel, das Halbfinale). Genitiv Singular: 'des Endspiels', Plural: 'die Endspiele'.",
@@ -46196,8 +46196,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Maskulinum (Eigenname)",
     "translation": "Black Forest (mountain range in southwest Germany)",
     "highlightTarget": "Schwarzwald",
-    "exampleDe": "Der Schwarzwald in Baden-Württemberg ist berühmt für dichte Tannenwälder, Kuckucksuhren und die leckere Kirschtorte.",
-    "exampleEn": "The Black Forest in Baden-Württemberg is famous for dense fir forests, cuckoo clocks, and delicious cherry torte.",
+    "exampleDe": "Im Urlaub fahren wir dieses Jahr in den Schwarzwald.",
+    "exampleEn": "On vacation this year we are going to the Black Forest.",
     "anatomy": {
       "ipa": "[ˈʃvaʁtsvalt]",
       "caseGovernanceNote": "Der Nomen. Zusammensetzung mit 'der Wald': Maskulinum mit bestimmtem Artikel (der Schwarzwald, der Thüringer Wald, der Bayerische Wald). Genitiv Singular: 'des Schwarzwalds / des Schwarzwaldes', Plural: '– (Singularetantum)'.",
@@ -46256,8 +46256,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Verb · unregelmäßig",
     "translation": "to shine (sun · light) · to seem · appear",
     "highlightTarget": "scheint",
-    "exampleDe": "Er scheint heute sehr müde von der langen Wanderung zu sein.",
-    "exampleEn": "He seems to be very tired today from the long hike.",
+    "exampleDe": "Heute scheint die Sonne und der Himmel ist blau.",
+    "exampleEn": "Today the sun is shining and the sky is blue.",
     "anatomy": {
       "ipa": "[ˈʃaɪ̯nən]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat geschienen). · Rektion: die Sonne scheint / scheinen zu + Infinitiv",
@@ -46338,8 +46338,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Verb · regelmäßig",
     "translation": "to seem · appear · to have an effect (medicine · nature)",
     "highlightTarget": "wirkst",
-    "exampleDe": "Du wirkst heute so entspannt und glücklich nach dem Sport!",
-    "exampleEn": "You seem so relaxed and happy today after sports!",
+    "exampleDe": "Du wirkst heute nach dem Urlaub sehr glücklich.",
+    "exampleEn": "You seem very happy today after the vacation.",
     "anatomy": {
       "ipa": "[ˈvɪʁkn̩]",
       "caseGovernanceNote": "Hilfsverb im Perfekt: 'haben' (hat gewirkt). · Rektion: wirken auf + Akk / wie + Nom",
@@ -46419,9 +46419,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "noun",
     "grammarLabel": "Nomen · Neutrum",
     "translation": "ball gown · evening dress",
-    "highlightTarget": "Ballkleider",
-    "exampleDe": "Für den festlichen Wiener Opernball kauften sich viele Damen wunderschöne Ballkleider.",
-    "exampleEn": "For the festive Vienna Opera Ball many ladies bought gorgeous ball gowns.",
+    "highlightTarget": "Ballkleid",
+    "exampleDe": "Für das Fest hat sie ein schönes Ballkleid gekauft.",
+    "exampleEn": "She bought a beautiful ball gown for the party.",
     "anatomy": {
       "ipa": "[ˈbalˌklaɪ̯t]",
       "caseGovernanceNote": "Das Nomen. Grundwort 'das Kleid': Neutrum (das Kleid, das Ballkleid, das Sommerkleid). Genitiv Singular: 'des Ballkleids / des Ballkleides', Plural: 'die Ballkleider'.",
@@ -46480,9 +46480,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "phrase",
     "grammarLabel": "Redemittel · Sinneswahrnehmung",
     "translation": "that smells ... (good/bad/delicious)",
-    "highlightTarget": "riecht",
-    "exampleDe": "Mmmh, das riecht aber lecker!",
-    "exampleEn": "Mmmh, that smells delicious!",
+    "highlightTarget": "das riecht",
+    "exampleDe": "Mmmh, das riecht wirklich sehr lecker!",
+    "exampleEn": "Mmmh, that smells really delicious!",
     "anatomy": {
       "ipa": "[das ʁiːçt]",
       "caseGovernanceNote": "Feste Wendung / Redemittel für Alltag und B1-Prüfung. Struktur: 'Das riecht + Adjektiv / nach + Dativ'.",
@@ -46510,22 +46510,22 @@ export const RAW_CARDS_DATA: VocabCard[] = [
       "casePattern": "Feste Wendung im Kontext",
       "registerLabel": "Alltag & Gespräch",
       "formalVariant": {
-        "textDe": "In formellem Kontext: das riecht ...",
-        "textEn": "In formal context: that smells ... (good/bad/delicious)",
-        "contextNote": "B1 Prüfung & Gespräch"
+        "textDe": "Das riecht wirklich ausgezeichnet!",
+        "textEn": "That smells truly excellent!",
+        "contextNote": "Höflich"
       },
       "informalVariant": {
-        "textDe": "Im Alltag: das riecht ...",
-        "textEn": "In daily life: that smells ... (good/bad/delicious)",
-        "contextNote": "Umgangssprachlich"
+        "textDe": "Mmmh, das riecht aber lecker!",
+        "textEn": "Mmmh, that smells delicious!",
+        "contextNote": "Alltag"
       },
       "miniDialog": {
         "speakerA": "Person A",
-        "promptDe": "Was kochst du denn da Feines?",
-        "promptEn": "What do you say about that smells ... (good/bad/delicious)?",
+        "promptDe": "Was kochst du heute Abend?",
+        "promptEn": "What are you cooking tonight?",
         "speakerB": "Person B",
-        "replyDe": "Eine Kürbissuppe. Probier mal – das riecht schon super!",
-        "replyEn": "That is right: that smells ... (good/bad/delicious)!"
+        "replyDe": "Eine Tomatensuppe. Riech mal – das riecht schon super!",
+        "replyEn": "A tomato soup. Smell this – it already smells great!"
       }
     }
   },
@@ -46539,7 +46539,7 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "translation": "real · genuine · really / totally (intensifier)",
     "highlightTarget": "echt",
     "exampleDe": "Das war ein echt schöner Abend mit dir!",
-    "exampleEn": "That was a really wonderful evening with you!",
+    "exampleEn": "That was a really nice evening with you!",
     "anatomy": {
       "ipa": "[ɛçt]",
       "caseGovernanceNote": "Adjektiv mit regelmäßigen Endungen nach bestimmtem, unbestimmtem und ohne Artikel.",
@@ -46598,8 +46598,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Adjektiv · prädikativ",
     "translation": "doesn't matter · all the same · whatever",
     "highlightTarget": "egal",
-    "exampleDe": "Es ist mir völlig egal, ob wir Pizza oder Pasta essen.",
-    "exampleEn": "I do not care at all whether we eat pizza or pasta.",
+    "exampleDe": "Mir ist es egal, was wir heute essen.",
+    "exampleEn": "I don't care what we eat today.",
     "anatomy": {
       "ipa": "[eˈɡaːl]",
       "caseGovernanceNote": "Adjektiv mit regelmäßigen Endungen nach bestimmtem, unbestimmtem und ohne Artikel.",
@@ -46659,8 +46659,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Temporaladverb",
     "translation": "mostly · usually · most of the time",
     "highlightTarget": "meistens",
-    "exampleDe": "Unter der Woche koche ich meistens selbst.",
-    "exampleEn": "During the week, I usually cook for myself.",
+    "exampleDe": "Am Abend koche ich meistens selbst zu Hause.",
+    "exampleEn": "In the evening I usually cook at home myself.",
     "anatomy": {
       "ipa": "[ˈmaɪ̯stn̩s]",
       "caseGovernanceNote": "Adjektiv mit regelmäßigen Endungen nach bestimmtem, unbestimmtem und ohne Artikel.",
@@ -46720,8 +46720,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Fokuspartikel · Modalpartikel",
     "translation": "at all · generally · (with negation) not at all",
     "highlightTarget": "überhaupt",
-    "exampleDe": "Ich habe heute überhaupt keine Zeit für Fernsehen.",
-    "exampleEn": "I have no time at all today for television.",
+    "exampleDe": "Ich habe heute überhaupt keine Zeit zum Einkaufen.",
+    "exampleEn": "I have no time at all for shopping today.",
     "anatomy": {
       "ipa": "[yːbɐˈhaʊ̯pt]",
       "caseGovernanceNote": "Adjektiv mit regelmäßigen Endungen nach bestimmtem, unbestimmtem und ohne Artikel.",
@@ -46780,8 +46780,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Indefinitpronomen · Umgangssprache",
     "translation": "something · anything (informal for irgendetwas)",
     "highlightTarget": "irgendwas",
-    "exampleDe": "Hast du irgendwas Leckeres im Kühlschrank?",
-    "exampleEn": "Do you have anything tasty in the fridge?",
+    "exampleDe": "Hast du noch irgendwas Leckeres im Kühlschrank?",
+    "exampleEn": "Do you have anything tasty left in the fridge?",
     "anatomy": {
       "ipa": "[ˈɪʁɡəntvas]",
       "caseGovernanceNote": "Feste Wendung / Redemittel für Alltag und B1-Prüfung. Struktur: 'irgendwas + Verb / Adjektiv'.",
@@ -46809,22 +46809,22 @@ export const RAW_CARDS_DATA: VocabCard[] = [
       "casePattern": "Feste Wendung im Kontext",
       "registerLabel": "Alltag & Gespräch",
       "formalVariant": {
-        "textDe": "In formellem Kontext: irgendwas",
-        "textEn": "In formal context: something · anything (informal for irgendetwas)",
-        "contextNote": "B1 Prüfung & Gespräch"
+        "textDe": "Haben Sie noch irgendetwas zu trinken?",
+        "textEn": "Do you still have anything to drink?",
+        "contextNote": "Höflich / Standard"
       },
       "informalVariant": {
-        "textDe": "Im Alltag: irgendwas",
-        "textEn": "In daily life: something · anything (informal for irgendetwas)",
+        "textDe": "Hast du noch irgendwas Leckeres im Kühlschrank?",
+        "textEn": "Do you have anything tasty left in the fridge?",
         "contextNote": "Umgangssprachlich"
       },
       "miniDialog": {
         "speakerA": "Person A",
         "promptDe": "Brauchst du noch irgendwas aus dem Supermarkt?",
-        "promptEn": "What do you say about something · anything (informal for irgendetwas)?",
+        "promptEn": "Do you still need anything from the supermarket?",
         "speakerB": "Person B",
         "replyDe": "Ja, bitte bring mir etwas Milch mit!",
-        "replyEn": "That is right: something · anything (informal for irgendetwas)!"
+        "replyEn": "Yes, please bring me some milk!"
       }
     }
   },
@@ -46837,8 +46837,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Lokaladverb · Indefinit",
     "translation": "somewhere · anywhere",
     "highlightTarget": "irgendwo",
-    "exampleDe": "Ich habe meine Schlüssel irgendwo in der Wohnung verlegt.",
-    "exampleEn": "I misplaced my keys somewhere in the apartment.",
+    "exampleDe": "Meine Schlüssel liegen bestimmt irgendwo auf dem Tisch.",
+    "exampleEn": "My keys are definitely lying somewhere on the table.",
     "anatomy": {
       "ipa": "[ˈɪʁɡəntvoː]",
       "caseGovernanceNote": "Adjektiv mit regelmäßigen Endungen nach bestimmtem, unbestimmtem und ohne Artikel.",
@@ -46898,7 +46898,7 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "translation": "absolutely · definitely · at all costs",
     "highlightTarget": "unbedingt",
     "exampleDe": "Du musst diesen Film unbedingt im Kino sehen!",
-    "exampleEn": "You absolutely must see this movie in the cinema!",
+    "exampleEn": "You definitely have to see this movie in the cinema!",
     "anatomy": {
       "ipa": "[ˈʊnbəˌdɪŋt]",
       "caseGovernanceNote": "Adjektiv mit regelmäßigen Endungen nach bestimmtem, unbestimmtem und ohne Artikel.",
@@ -46956,9 +46956,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "conn",
     "grammarLabel": "Konnektor · Konjunktionaladverb",
     "translation": "besides · moreover · in addition · furthermore",
-    "highlightTarget": "außerdem",
-    "exampleDe": "Die Wohnung ist sehr schön und außerdem ziemlich günstig.",
-    "exampleEn": "The apartment is very nice and, moreover, quite affordable.",
+    "highlightTarget": "Außerdem",
+    "exampleDe": "Das Café ist schön. Außerdem ist der Kaffee sehr gut.",
+    "exampleEn": "The café is nice. Besides, the coffee is very good.",
     "anatomy": {
       "ipa": "[ˈaʊ̯sɐˌdeːm]",
       "caseGovernanceNote": "Konjunktionaladverb (Hauptsatz). Bestimmt die Satzstellung (Verb am Ende bei Nebensatz bzw. Inversion bei Adverbien).",
@@ -46982,14 +46982,14 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "connDetails": {
       "connectorClass": "Konjunktionaladverb (Inversion)",
       "verbPositionRule": "Position 1 + Verb + Subjekt (Inversion)",
-      "hauptsatzFirstDe": "Die Wohnung ist sehr schön und außerdem ziemlich günstig.",
-      "hauptsatzFirstEn": "The apartment is very nice and, moreover, quite affordable.",
-      "nebensatzFirstDe": "Außerdem es so ist, handeln wir.",
-      "nebensatzFirstEn": "Besides · moreover · in addition · furthermore, we take action.",
+      "hauptsatzFirstDe": "Das Café ist schön. Außerdem ist der Kaffee sehr gut.",
+      "hauptsatzFirstEn": "The café is nice. Besides, the coffee is very good.",
+      "nebensatzFirstDe": "Ich kaufe Brot und außerdem brauche ich noch Milch.",
+      "nebensatzFirstEn": "I am buying bread, and besides, I still need milk.",
       "contrastPair": {
-        "partnerWord": "trotzdem / deshalb",
-        "partnerRule": "verändert die Satzstellung",
-        "partnerExample": "Es ist so; deshalb handeln wir."
+        "partnerWord": "deshalb",
+        "partnerRule": "außerdem (Zusatz) vs. deshalb (Grund/Folge)",
+        "partnerExample": "Ich habe Hunger; deshalb koche ich jetzt."
       }
     }
   },
@@ -47002,8 +47002,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Indefinitpronomen · Zahladjektiv",
     "translation": "both · the two",
     "highlightTarget": "beide",
-    "exampleDe": "Wir haben beide Optionen geprüft und beiden zugestimmt.",
-    "exampleEn": "We examined both options and agreed to both.",
+    "exampleDe": "Ich habe zwei Jacken und beide sind sehr warm.",
+    "exampleEn": "I have two jackets and both are very warm.",
     "anatomy": {
       "ipa": "[ˈbaɪ̯də]",
       "caseGovernanceNote": "Adjektiv mit regelmäßigen Endungen nach bestimmtem, unbestimmtem und ohne Artikel.",
@@ -47061,8 +47061,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Adjektiv",
     "translation": "recommended · worth recommending",
     "highlightTarget": "empfehlenswert",
-    "exampleDe": "Das Restaurant am Marktplatz ist wirklich sehr empfehlenswert.",
-    "exampleEn": "The restaurant at the market square is truly highly recommended.",
+    "exampleDe": "Das kleine Café am Park ist wirklich empfehlenswert.",
+    "exampleEn": "The little café by the park is really worth recommending.",
     "anatomy": {
       "ipa": "[ɛmˈpfeːlənsˌveːɐ̯t]",
       "caseGovernanceNote": "Adjektiv mit regelmäßigen Endungen nach bestimmtem, unbestimmtem und ohne Artikel.",
@@ -47121,8 +47121,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Reziprokpronomen",
     "translation": "each other · one another",
     "highlightTarget": "einander",
-    "exampleDe": "Sie helfen einander bei den Hausaufgaben.",
-    "exampleEn": "They help each other with homework.",
+    "exampleDe": "Meine Freunde und ich helfen einander sehr oft.",
+    "exampleEn": "My friends and I help each other very often.",
     "anatomy": {
       "ipa": "[aɪ̯ˈnandɐ]",
       "caseGovernanceNote": "Feste Wendung / Redemittel für Alltag und B1-Prüfung. Struktur: 'Verb + einander / Präposition + einander'.",
@@ -47150,22 +47150,22 @@ export const RAW_CARDS_DATA: VocabCard[] = [
       "casePattern": "Feste Wendung im Kontext",
       "registerLabel": "Alltag & Gespräch",
       "formalVariant": {
-        "textDe": "In formellem Kontext: einander",
-        "textEn": "In formal context: each other · one another",
-        "contextNote": "B1 Prüfung & Gespräch"
+        "textDe": "Die Kollegen helfen einander bei der Arbeit.",
+        "textEn": "The colleagues help each other at work.",
+        "contextNote": "Standard"
       },
       "informalVariant": {
-        "textDe": "Im Alltag: einander",
-        "textEn": "In daily life: each other · one another",
-        "contextNote": "Umgangssprachlich"
+        "textDe": "Wir helfen einander bei den Hausaufgaben.",
+        "textEn": "We help each other with the homework.",
+        "contextNote": "Alltag"
       },
       "miniDialog": {
         "speakerA": "Person A",
         "promptDe": "Kennt ihr euch eigentlich schon lange?",
-        "promptEn": "What do you say about each other · one another?",
+        "promptEn": "Have you known each other for a long time?",
         "speakerB": "Person B",
-        "replyDe": "Ja, wir kennen einander seit der Schulzeit.",
-        "replyEn": "That is right: each other · one another!"
+        "replyDe": "Ja, wir kennen einander seit der Schule.",
+        "replyEn": "Yes, we have known each other since school."
       }
     }
   },
@@ -47178,8 +47178,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Konnektoren-Paar · Konditional",
     "translation": "if / when ... then (conditional clause)",
     "highlightTarget": "Wenn",
-    "exampleDe": "Wenn du die Prüfung bestehst, dann feiern wir zusammen!",
-    "exampleEn": "If you pass the exam, then we will celebrate together!",
+    "exampleDe": "Wenn das Wetter schön ist, dann gehen wir spazieren.",
+    "exampleEn": "If the weather is nice, then we will go for a walk.",
     "anatomy": {
       "ipa": "[vɛn ... dan]",
       "caseGovernanceNote": "Konditionale Subjunktion. Bestimmt die Satzstellung (Verb am Ende bei Nebensatz bzw. Inversion bei Adverbien).",
@@ -47203,14 +47203,14 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "connDetails": {
       "connectorClass": "Konjunktionaladverb (Inversion)",
       "verbPositionRule": "Position 1 + Verb + Subjekt (Inversion)",
-      "hauptsatzFirstDe": "Wenn du die Prüfung bestehst, dann feiern wir zusammen!",
-      "hauptsatzFirstEn": "If you pass the exam, then we will celebrate together!",
-      "nebensatzFirstDe": "Wenn ... (dann) es so ist, handeln wir.",
-      "nebensatzFirstEn": "If / when ... then (conditional clause), we take action.",
+      "hauptsatzFirstDe": "Wir gehen spazieren, wenn das Wetter schön ist.",
+      "hauptsatzFirstEn": "We will go for a walk if the weather is nice.",
+      "nebensatzFirstDe": "Wenn das Wetter schön ist, dann gehen wir spazieren.",
+      "nebensatzFirstEn": "If the weather is nice, then we will go for a walk.",
       "contrastPair": {
-        "partnerWord": "trotzdem / deshalb",
-        "partnerRule": "verändert die Satzstellung",
-        "partnerExample": "Es ist so; deshalb handeln wir."
+        "partnerWord": "deshalb",
+        "partnerRule": "wenn (Bedingung, Nebensatz) vs. deshalb (Folge, Hauptsatz)",
+        "partnerExample": "Das Wetter ist schön; deshalb gehen wir spazieren."
       }
     }
   },
@@ -47222,9 +47222,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "adj",
     "grammarLabel": "Nomen · Adverb · Orientierung",
     "translation": "north and south",
-    "highlightTarget": "Süden",
-    "exampleDe": "Hamburg liegt im Norden und München liegt im Süden.",
-    "exampleEn": "Hamburg is in the north and Munich is in the south.",
+    "highlightTarget": "nördlich",
+    "exampleDe": "Der große See liegt nördlich von unserer Stadt.",
+    "exampleEn": "The big lake is located north of our city.",
     "anatomy": {
       "ipa": "[nɔʁt ʊnt zyːt]",
       "caseGovernanceNote": "Adjektiv mit regelmäßigen Endungen nach bestimmtem, unbestimmtem und ohne Artikel.",
@@ -47283,7 +47283,7 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "phrase",
     "grammarLabel": "Ausruf · Redemittel",
     "translation": "What bad luck! / Such bad luck!",
-    "highlightTarget": "So ein Pech",
+    "highlightTarget": "So ein Pech!",
     "exampleDe": "So ein Pech! Der Zug ist gerade abgefahren.",
     "exampleEn": "What bad luck! The train just left.",
     "anatomy": {
@@ -47313,22 +47313,22 @@ export const RAW_CARDS_DATA: VocabCard[] = [
       "casePattern": "Feste Wendung im Kontext",
       "registerLabel": "Alltag & Gespräch",
       "formalVariant": {
-        "textDe": "In formellem Kontext: So ein Pech!",
-        "textEn": "In formal context: What bad luck! / Such bad luck!",
-        "contextNote": "B1 Prüfung & Gespräch"
+        "textDe": "Oh, das ist wirklich Pech!",
+        "textEn": "Oh, that is really bad luck!",
+        "contextNote": "Standard"
       },
       "informalVariant": {
-        "textDe": "Im Alltag: So ein Pech!",
-        "textEn": "In daily life: What bad luck! / Such bad luck!",
+        "textDe": "So ein Pech! Der Bus ist weg.",
+        "textEn": "What bad luck! The bus is gone.",
         "contextNote": "Umgangssprachlich"
       },
       "miniDialog": {
         "speakerA": "Person A",
-        "promptDe": "Ich habe meinen Geldbeutel im Bus vergessen.",
-        "promptEn": "What do you say about What bad luck! / Such bad luck!?",
+        "promptDe": "Ich habe meinen Schlüssel zu Hause vergessen.",
+        "promptEn": "I forgot my key at home.",
         "speakerB": "Person B",
-        "replyDe": "Oh nein, so ein Pech! Hast du schon bei der Hotline angerufen?",
-        "replyEn": "That is right: What bad luck! / Such bad luck!!"
+        "replyDe": "Oh nein, so ein Pech! Kannst du deine Nachbarin fragen?",
+        "replyEn": "Oh no, what bad luck! Can you ask your neighbor?"
       }
     }
   },
@@ -47340,9 +47340,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "phrase",
     "grammarLabel": "Temporalphrase",
     "translation": "next time",
-    "highlightTarget": "Mal",
-    "exampleDe": "Nächstes Mal klappt es bestimmt!",
-    "exampleEn": "Next time it will definitely work out!",
+    "highlightTarget": "Beim nächsten Mal",
+    "exampleDe": "Beim nächsten Mal machen wir das viel besser!",
+    "exampleEn": "Next time we will do it much better!",
     "anatomy": {
       "ipa": "[baɪ̯m ˈnɛːçstn̩ maːl]",
       "caseGovernanceNote": "Feste Wendung / Redemittel für Alltag und B1-Prüfung. Struktur: 'beim nächsten Mal + Verb'.",
@@ -47370,22 +47370,22 @@ export const RAW_CARDS_DATA: VocabCard[] = [
       "casePattern": "Feste Wendung im Kontext",
       "registerLabel": "Alltag & Gespräch",
       "formalVariant": {
-        "textDe": "In formellem Kontext: beim nächsten Mal",
-        "textEn": "In formal context: next time",
-        "contextNote": "B1 Prüfung & Gespräch"
+        "textDe": "Beim nächsten Mal klappt es sicher.",
+        "textEn": "Next time it will surely work.",
+        "contextNote": "Standard"
       },
       "informalVariant": {
-        "textDe": "Im Alltag: beim nächsten Mal",
-        "textEn": "In daily life: next time",
-        "contextNote": "Umgangssprachlich"
+        "textDe": "Beim nächsten Mal gewinnen wir!",
+        "textEn": "Next time we will win!",
+        "contextNote": "Alltag"
       },
       "miniDialog": {
         "speakerA": "Person A",
-        "promptDe": "Schade, wir haben das Spiel knapp verloren.",
-        "promptEn": "What do you say about next time?",
+        "promptDe": "Schade, wir haben das Spiel leider verloren.",
+        "promptEn": "Too bad, we unfortunately lost the game.",
         "speakerB": "Person B",
-        "replyDe": "Kopf hoch! Beim nächsten Mal gewinnen wir.",
-        "replyEn": "That is right: next time!"
+        "replyDe": "Kein Problem! Beim nächsten Mal gewinnen wir.",
+        "replyEn": "No problem! Next time we will win."
       }
     }
   },
@@ -47398,8 +47398,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Konnektoren-Differenzierung",
     "translation": "denn (because - pos. 0) vs. dann (then - pos. 1 with inversion)",
     "highlightTarget": "denn",
-    "exampleDe": "Ich lerne fleißig, denn morgen ist die Prüfung; dann habe ich Ferien.",
-    "exampleEn": "I study hard because tomorrow is the exam; then I have vacation.",
+    "exampleDe": "Ich esse schnell, denn ich habe Hunger; dann gehe ich los.",
+    "exampleEn": "I am eating quickly because I am hungry; then I am heading out.",
     "anatomy": {
       "ipa": "[dɛn ... dan]",
       "caseGovernanceNote": "Konjunktion (denn) vs. Adverb (dann). Bestimmt die Satzstellung (Verb am Ende bei Nebensatz bzw. Inversion bei Adverbien).",
@@ -47424,14 +47424,14 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "connDetails": {
       "connectorClass": "Konjunktionaladverb (Inversion)",
       "verbPositionRule": "Position 1 + Verb + Subjekt (Inversion)",
-      "hauptsatzFirstDe": "Ich lerne fleißig, denn morgen ist die Prüfung; dann habe ich Ferien.",
-      "hauptsatzFirstEn": "I study hard because tomorrow is the exam; then I have vacation.",
-      "nebensatzFirstDe": "Denn vs. dann es so ist, handeln wir.",
-      "nebensatzFirstEn": "Denn (because - pos. 0) vs. dann (then - pos. 1 with inversion), we take action.",
+      "hauptsatzFirstDe": "Ich esse schnell, denn ich habe großen Hunger.",
+      "hauptsatzFirstEn": "I am eating quickly because I am very hungry.",
+      "nebensatzFirstDe": "Zuerst esse ich etwas, dann gehe ich einkaufen.",
+      "nebensatzFirstEn": "First I eat something, then I go shopping.",
       "contrastPair": {
-        "partnerWord": "trotzdem / deshalb",
-        "partnerRule": "verändert die Satzstellung",
-        "partnerExample": "Es ist so; deshalb handeln wir."
+        "partnerWord": "dann",
+        "partnerRule": "denn = Grund (Pos. 0), dann = Zeitfolge (Pos. 1)",
+        "partnerExample": "Ich gehe nicht mit, denn ich arbeite; dann schlafe ich."
       }
     }
   },
@@ -47444,8 +47444,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Lokal- · Modaladverb",
     "translation": "one after another · in a row · consecutively",
     "highlightTarget": "hintereinander",
-    "exampleDe": "Er hat drei Kaffees direkt hintereinander getrunken.",
-    "exampleEn": "He drank three coffees directly in a row.",
+    "exampleDe": "Ich habe heute drei Tassen Kaffee hintereinander getrunken.",
+    "exampleEn": "I drank three cups of coffee in a row today.",
     "anatomy": {
       "ipa": "[hɪntɐʔaɪ̯ˈnandɐ]",
       "caseGovernanceNote": "Adjektiv mit regelmäßigen Endungen nach bestimmtem, unbestimmtem und ohne Artikel.",
@@ -47504,9 +47504,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "phrase",
     "grammarLabel": "Wendung · Redemittel",
     "translation": "I can easily manage it! / No problem at all!",
-    "highlightTarget": "schaffe",
-    "exampleDe": "Keine Panik, das schaffe ich locker!",
-    "exampleEn": "No panic, I can do that easily!",
+    "highlightTarget": "schaffe ich locker",
+    "exampleDe": "Keine Sorge, die Prüfung schaffe ich locker!",
+    "exampleEn": "No worries, I will easily pass the exam!",
     "anatomy": {
       "ipa": "[ˈʃafə ɛs ˈlɔkɐ]",
       "caseGovernanceNote": "Feste Wendung / Redemittel für Alltag und B1-Prüfung. Struktur: '[Subjekt] schafft das locker'.",
@@ -47534,22 +47534,22 @@ export const RAW_CARDS_DATA: VocabCard[] = [
       "casePattern": "Feste Wendung im Kontext",
       "registerLabel": "Alltag & Gespräch",
       "formalVariant": {
-        "textDe": "In formellem Kontext: Schaffe es locker!",
-        "textEn": "In formal context: I can easily manage it! / No problem at all!",
-        "contextNote": "B1 Prüfung & Gespräch"
+        "textDe": "Das schaffe ich problemlos bis morgen.",
+        "textEn": "I can easily manage that by tomorrow.",
+        "contextNote": "Standard"
       },
       "informalVariant": {
-        "textDe": "Im Alltag: Schaffe es locker!",
-        "textEn": "In daily life: I can easily manage it! / No problem at all!",
+        "textDe": "Keine Panik, das schaffe ich locker!",
+        "textEn": "Don't panic, I can easily manage that!",
         "contextNote": "Umgangssprachlich"
       },
       "miniDialog": {
         "speakerA": "Person A",
-        "promptDe": "Der Zug fährt in zehn Minuten ab. Erreichst du ihn noch?",
-        "promptEn": "What do you say about I can easily manage it! / No problem at all!?",
+        "promptDe": "Der Zug fährt in zehn Minuten. Schaffen wir das?",
+        "promptEn": "The train leaves in ten minutes. Will we make it?",
         "speakerB": "Person B",
-        "replyDe": "Klar, ich renne zum Gleis – das schaffe ich locker!",
-        "replyEn": "That is right: I can easily manage it! / No problem at all!!"
+        "replyDe": "Klar, der Bahnhof ist nah – das schaffen wir locker!",
+        "replyEn": "Sure, the station is close – we will easily make it!"
       }
     }
   },
@@ -47562,8 +47562,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Prädikative Verbindung",
     "translation": "to be full / crowded (train · bus · room)",
     "highlightTarget": "voll",
-    "exampleDe": "Die Straßenbahn war heute Morgen brechend voll.",
-    "exampleEn": "The tram was bursting full this morning.",
+    "exampleDe": "Der Bus ist am Morgen immer sehr voll.",
+    "exampleEn": "The bus is always very crowded in the morning.",
     "anatomy": {
       "ipa": "[fɔl zaɪ̯n]",
       "caseGovernanceNote": "Feste Wendung / Redemittel für Alltag und B1-Prüfung. Struktur: 'etwas / jemand ist voll (+ von / mit)'.",
@@ -47591,22 +47591,22 @@ export const RAW_CARDS_DATA: VocabCard[] = [
       "casePattern": "Feste Wendung im Kontext",
       "registerLabel": "Alltag & Gespräch",
       "formalVariant": {
-        "textDe": "In formellem Kontext: voll sein",
-        "textEn": "In formal context: to be full / crowded (train · bus · room)",
-        "contextNote": "B1 Prüfung & Gespräch"
+        "textDe": "Der Zug ist heute leider sehr voll.",
+        "textEn": "The train is unfortunately very full today.",
+        "contextNote": "Standard"
       },
       "informalVariant": {
-        "textDe": "Im Alltag: voll sein",
-        "textEn": "In daily life: to be full / crowded (train · bus · room)",
+        "textDe": "Im Café ist es total voll.",
+        "textEn": "It is totally crowded in the café.",
         "contextNote": "Umgangssprachlich"
       },
       "miniDialog": {
         "speakerA": "Person A",
-        "promptDe": "Wollen wir mit dem Regionalexpress fahren?",
-        "promptEn": "What do you say about to be full / crowded (train · bus · room)?",
+        "promptDe": "Wollen wir mit dem Bus fahren?",
+        "promptEn": "Do we want to take the bus?",
         "speakerB": "Person B",
-        "replyDe": "Lieber nicht, der ist um diese Uhrzeit immer total voll.",
-        "replyEn": "That is right: to be full / crowded (train · bus · room)!"
+        "replyDe": "Lieber nicht, der ist um acht Uhr immer voll.",
+        "replyEn": "Better not, it is always crowded at eight o'clock."
       }
     }
   },
@@ -47619,8 +47619,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Partizipiales Adjektiv",
     "translation": "occupied · taken · busy (seat · line · toilet)",
     "highlightTarget": "besetzt",
-    "exampleDe": "Entschuldigung, ist dieser Platz hier noch frei oder schon besetzt?",
-    "exampleEn": "Excuse me, is this seat still free or already taken?",
+    "exampleDe": "Entschuldigung, ist dieser Platz noch frei oder besetzt?",
+    "exampleEn": "Excuse me, is this seat still free or taken?",
     "anatomy": {
       "ipa": "[bəˈzɛtst]",
       "caseGovernanceNote": "Adjektiv mit regelmäßigen Endungen nach bestimmtem, unbestimmtem und ohne Artikel.",
@@ -47680,8 +47680,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Ausruf · Redemittel",
     "translation": "what a mess! / what chaos!",
     "highlightTarget": "so ein Chaos!",
-    "exampleDe": "Am Bahnhof ging gar nichts mehr – so ein Chaos!",
-    "exampleEn": "Nothing worked at the station anymore – what chaos!",
+    "exampleDe": "In meinem Zimmer ist alles unordentlich – so ein Chaos!",
+    "exampleEn": "Everything in my room is messy – what chaos!",
     "anatomy": {
       "ipa": "[zoː aɪ̯n ˈkaːɔs]",
       "caseGovernanceNote": "Feste Wendung / Redemittel für Alltag und B1-Prüfung. Struktur: 'So ein Chaos (+ an / auf / in ...)'.",
@@ -47708,22 +47708,22 @@ export const RAW_CARDS_DATA: VocabCard[] = [
       "casePattern": "Feste Wendung im Kontext",
       "registerLabel": "Alltag & Gespräch",
       "formalVariant": {
-        "textDe": "In formellem Kontext: so ein Chaos!",
-        "textEn": "In formal context: what a mess! / what chaos!",
-        "contextNote": "B1 Prüfung & Gespräch"
+        "textDe": "Am Bahnhof ist heute ein großes Chaos.",
+        "textEn": "There is big chaos at the train station today.",
+        "contextNote": "Standard"
       },
       "informalVariant": {
-        "textDe": "Im Alltag: so ein Chaos!",
-        "textEn": "In daily life: what a mess! / what chaos!",
+        "textDe": "Auf meinem Schreibtisch liegt alles herum – so ein Chaos!",
+        "textEn": "Everything is lying around on my desk – what chaos!",
         "contextNote": "Umgangssprachlich"
       },
       "miniDialog": {
         "speakerA": "Person A",
-        "promptDe": "Warum kommst du erst jetzt an?",
-        "promptEn": "What do you say about what a mess! / what chaos!?",
+        "promptDe": "Warum kommst du erst jetzt?",
+        "promptEn": "Why are you only arriving now?",
         "speakerB": "Person B",
-        "replyDe": "Auf der Autobahn war ein schwerer Unfall – so ein Chaos!",
-        "replyEn": "That is right: what a mess! / what chaos!!"
+        "replyDe": "Auf der Straße sind so viele Autos – so ein Chaos!",
+        "replyEn": "There are so many cars on the street – what chaos!"
       }
     }
   },
@@ -47736,8 +47736,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Adjektiv · Adverb",
     "translation": "on time · in time · timely",
     "highlightTarget": "rechtzeitig",
-    "exampleDe": "Wir sind glücklicherweise noch rechtzeitig vor Abfahrt am Gleis angekommen.",
-    "exampleEn": "Fortunately, we arrived at the track in time before departure.",
+    "exampleDe": "Wir sind zum Glück rechtzeitig am Bahnhof angekommen.",
+    "exampleEn": "Luckily, we arrived at the train station in time.",
     "anatomy": {
       "ipa": "[ˈʁɛçtˌtsaɪ̯tɪç]",
       "caseGovernanceNote": "Adjektiv mit regelmäßigen Endungen nach bestimmtem, unbestimmtem und ohne Artikel.",
@@ -47796,8 +47796,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Zirkumposition · Wegbeschreibung",
     "translation": "past (something) · walking / driving past",
     "highlightTarget": "vorbei",
-    "exampleDe": "Gehen Sie am Rathaus vorbei und biegen Sie danach rechts ab.",
-    "exampleEn": "Walk past the town hall and turn right after that.",
+    "exampleDe": "Gehen Sie am Café vorbei und dann links.",
+    "exampleEn": "Walk past the café and then left.",
     "anatomy": {
       "ipa": "[an ... foːɐ̯ˈbaɪ̯]",
       "caseGovernanceNote": "Feste Richtungsangabe. Verlangt festen Kasus in zeitlichen oder örtlichen Angaben.",
@@ -47868,22 +47868,22 @@ export const RAW_CARDS_DATA: VocabCard[] = [
       "casePattern": "Feste Wendung im Kontext",
       "registerLabel": "Alltag & Gespräch",
       "formalVariant": {
-        "textDe": "In formellem Kontext: es lohnt sich",
-        "textEn": "In formal context: it is worth it · it pays off",
-        "contextNote": "B1 Prüfung & Gespräch"
+        "textDe": "Ein Besuch im Museum lohnt sich wirklich.",
+        "textEn": "A visit to the museum is really worth it.",
+        "contextNote": "Standard"
       },
       "informalVariant": {
-        "textDe": "Im Alltag: es lohnt sich",
-        "textEn": "In daily life: it is worth it · it pays off",
+        "textDe": "Kauf das Ticket – es lohnt sich total!",
+        "textEn": "Buy the ticket – it is totally worth it!",
         "contextNote": "Umgangssprachlich"
       },
       "miniDialog": {
         "speakerA": "Person A",
-        "promptDe": "Soll ich das Museum in Magdeburg besuchen?",
-        "promptEn": "What do you say about it is worth it · it pays off?",
+        "promptDe": "Soll ich das neue Museum besuchen?",
+        "promptEn": "Should I visit the new museum?",
         "speakerB": "Person B",
-        "replyDe": "Auf jeden Fall! Die Ausstellung lohnt sich wirklich.",
-        "replyEn": "That is right: it is worth it · it pays off!"
+        "replyDe": "Ja, unbedingt! Das Museum lohnt sich wirklich.",
+        "replyEn": "Yes, definitely! The museum is really worth it."
       }
     }
   },
@@ -47896,8 +47896,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Doppelkonjunktion",
     "translation": "either ... or (two-part connector)",
     "highlightTarget": "Entweder",
-    "exampleDe": "Du musst dich entscheiden: Entweder du kommst mit, oder du bleibst hier.",
-    "exampleEn": "You have to decide: either you come along, or you stay here.",
+    "exampleDe": "Entweder fahren wir ans Meer oder in die Berge.",
+    "exampleEn": "Either we go to the sea or to the mountains.",
     "anatomy": {
       "ipa": "[ˈɛntveːdɐ ... ˈoːdɐ]",
       "caseGovernanceNote": "Mehrteiliger Konnektor. Bestimmt die Satzstellung (Verb am Ende bei Nebensatz bzw. Inversion bei Adverbien).",
@@ -47921,14 +47921,14 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "connDetails": {
       "connectorClass": "Konjunktionaladverb (Inversion)",
       "verbPositionRule": "Position 1 + Verb + Subjekt (Inversion)",
-      "hauptsatzFirstDe": "Du musst dich entscheiden: Entweder du kommst mit, oder du bleibst hier.",
-      "hauptsatzFirstEn": "You have to decide: either you come along, or you stay here.",
-      "nebensatzFirstDe": "Entweder ... oder es so ist, handeln wir.",
-      "nebensatzFirstEn": "Either ... or (two-part connector), we take action.",
+      "hauptsatzFirstDe": "Entweder fahren wir ans Meer oder in die Berge.",
+      "hauptsatzFirstEn": "Either we go to the sea or to the mountains.",
+      "nebensatzFirstDe": "Entweder wir gehen ins Kino, oder wir bleiben zu Hause.",
+      "nebensatzFirstEn": "Either we go to the cinema, or we stay at home.",
       "contrastPair": {
-        "partnerWord": "trotzdem / deshalb",
-        "partnerRule": "verändert die Satzstellung",
-        "partnerExample": "Es ist so; deshalb handeln wir."
+        "partnerWord": "sowohl ... als auch",
+        "partnerRule": "entweder ... oder (Wahl) vs. nicht nur ... sondern auch",
+        "partnerExample": "Wir trinken entweder Tee oder Kaffee."
       }
     }
   },
@@ -47940,9 +47940,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "adj",
     "grammarLabel": "Lokaladverbien-Paar",
     "translation": "front and back · in front and behind",
-    "highlightTarget": "hinten",
-    "exampleDe": "Im Bus kann man vorne beim Fahrer einsteigen oder hinten aussteigen.",
-    "exampleEn": "In the bus, one can get in at the front by the driver or get out at the back.",
+    "highlightTarget": "vorne und hinten",
+    "exampleDe": "Der Bus hat Türen vorne und hinten.",
+    "exampleEn": "The bus has doors at the front and back.",
     "anatomy": {
       "ipa": "[ˈfɔʁnə ʊnt ˈhɪntn̩]",
       "caseGovernanceNote": "Adjektiv mit regelmäßigen Endungen nach bestimmtem, unbestimmtem und ohne Artikel.",
@@ -48003,7 +48003,7 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "translation": "not so easy at all · quite difficult",
     "highlightTarget": "gar nicht so einfach",
     "exampleDe": "Deutsche Grammatik ist gar nicht so einfach!",
-    "exampleEn": "German grammar is not easy at all!",
+    "exampleEn": "German grammar is not so easy at all!",
     "anatomy": {
       "ipa": "[ɡaːɐ̯ nɪçt zoː ˈaɪ̯nfax]",
       "caseGovernanceNote": "Feste Wendung / Redemittel für Alltag und B1-Prüfung. Struktur: 'Das ist gar nicht so einfach (+ zu + Infinitiv)'.",
@@ -48031,22 +48031,22 @@ export const RAW_CARDS_DATA: VocabCard[] = [
       "casePattern": "Feste Wendung im Kontext",
       "registerLabel": "Alltag & Gespräch",
       "formalVariant": {
-        "textDe": "In formellem Kontext: gar nicht so einfach",
-        "textEn": "In formal context: not so easy at all · quite difficult",
-        "contextNote": "B1 Prüfung & Gespräch"
+        "textDe": "Diese Aufgabe ist gar nicht so einfach.",
+        "textEn": "This task is not so easy at all.",
+        "contextNote": "Standard"
       },
       "informalVariant": {
-        "textDe": "Im Alltag: gar nicht so einfach",
-        "textEn": "In daily life: not so easy at all · quite difficult",
+        "textDe": "Kochen ist manchmal gar nicht so einfach!",
+        "textEn": "Cooking is sometimes not so easy at all!",
         "contextNote": "Umgangssprachlich"
       },
       "miniDialog": {
         "speakerA": "Person A",
-        "promptDe": "Hast du die Adjektivendungen schon alle verstanden?",
-        "promptEn": "What do you say about not so easy at all · quite difficult?",
+        "promptDe": "Kannst du schon gut Deutsch sprechen?",
+        "promptEn": "Can you already speak German well?",
         "speakerB": "Person B",
-        "replyDe": "Ehrlich gesagt nein, das ist gar nicht so einfach.",
-        "replyEn": "That is right: not so easy at all · quite difficult!"
+        "replyDe": "Ich übe jeden Tag, aber es ist gar nicht so einfach.",
+        "replyEn": "I practice every day, but it is not so easy at all."
       }
     }
   },
@@ -48059,8 +48059,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Modalpartikel · Adverb",
     "translation": "anyway · anyhow · in any case (matter of fact)",
     "highlightTarget": "sowieso",
-    "exampleDe": "Du musst mich nicht fahren, ich gehe sowieso zu Fuß.",
-    "exampleEn": "You do not need to drive me, I am walking anyway.",
+    "exampleDe": "Ich gehe heute sowieso in den Supermarkt.",
+    "exampleEn": "I am going to the supermarket today anyway.",
     "anatomy": {
       "ipa": "[zoːviˈzoː]",
       "caseGovernanceNote": "Adjektiv mit regelmäßigen Endungen nach bestimmtem, unbestimmtem und ohne Artikel.",
@@ -48119,8 +48119,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Konnektor · Konjunktionaladverb",
     "translation": "therefore · that is why",
     "highlightTarget": "deshalb",
-    "exampleDe": "Der Zug hatte Verspätung, deshalb habe ich den Anschluss verpasst.",
-    "exampleEn": "The train was delayed, that is why I missed the connection.",
+    "exampleDe": "Ich bin krank, deshalb bleibe ich heute im Bett.",
+    "exampleEn": "I am sick, that is why I am staying in bed today.",
     "anatomy": {
       "ipa": "[dɛsˈhalp]",
       "caseGovernanceNote": "Konjunktionaladverb (Hauptsatz). Bestimmt die Satzstellung (Verb am Ende bei Nebensatz bzw. Inversion bei Adverbien).",
@@ -48147,14 +48147,14 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "connDetails": {
       "connectorClass": "Konjunktionaladverb (Inversion)",
       "verbPositionRule": "Position 1 + Verb + Subjekt (Inversion)",
-      "hauptsatzFirstDe": "Der Zug hatte Verspätung, deshalb habe ich den Anschluss verpasst.",
-      "hauptsatzFirstEn": "The train was delayed, that is why I missed the connection.",
-      "nebensatzFirstDe": "Deshalb es so ist, handeln wir.",
-      "nebensatzFirstEn": "Therefore · that is why, we take action.",
+      "hauptsatzFirstDe": "Ich bin krank, deshalb bleibe ich heute im Bett.",
+      "hauptsatzFirstEn": "I am sick, that is why I am staying in bed today.",
+      "nebensatzFirstDe": "Es regnet stark; deshalb nehmen wir den Bus.",
+      "nebensatzFirstEn": "It is raining heavily; therefore we are taking the bus.",
       "contrastPair": {
-        "partnerWord": "trotzdem / deshalb",
-        "partnerRule": "verändert die Satzstellung",
-        "partnerExample": "Es ist so; deshalb handeln wir."
+        "partnerWord": "weil",
+        "partnerRule": "deshalb (Verb auf Pos. 2) vs. weil (Verb am Ende)",
+        "partnerExample": "Ich bleibe im Bett, weil ich krank bin."
       }
     }
   },
@@ -48167,8 +48167,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Modaladverb · Zustand",
     "translation": "confused · muddled · mixed up",
     "highlightTarget": "durcheinander",
-    "exampleDe": "Vor der mündlichen Prüfung war ich total durcheinander.",
-    "exampleEn": "Before the oral exam, I was totally confused/muddled.",
+    "exampleDe": "Vor der Prüfung bin ich oft ein bisschen durcheinander.",
+    "exampleEn": "Before the exam I am often a bit confused.",
     "anatomy": {
       "ipa": "[dʊʁçʔaɪ̯ˈnandɐ]",
       "caseGovernanceNote": "Adjektiv mit regelmäßigen Endungen nach bestimmtem, unbestimmtem und ohne Artikel.",
@@ -48227,8 +48227,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Gradadverb · Mengenangabe",
     "translation": "at least (numbers/amounts)",
     "highlightTarget": "mindestens",
-    "exampleDe": "Man sollte täglich mindestens zwei Liter Wasser trinken.",
-    "exampleEn": "One should drink at least two liters of water daily.",
+    "exampleDe": "Wir müssen jeden Tag mindestens zwei Liter Wasser trinken.",
+    "exampleEn": "We have to drink at least two liters of water every day.",
     "anatomy": {
       "ipa": "[ˈmɪndəstn̩s]",
       "caseGovernanceNote": "Adjektiv mit regelmäßigen Endungen nach bestimmtem, unbestimmtem und ohne Artikel.",
@@ -48288,8 +48288,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Konnektor · Konzessiv",
     "translation": "nevertheless · nonetheless · still",
     "highlightTarget": "trotzdem",
-    "exampleDe": "Er hatte wenig geschlafen, trotzdem war er im Unterricht sehr aufmerksam.",
-    "exampleEn": "He had slept little, nevertheless he was very attentive in class.",
+    "exampleDe": "Es regnet, trotzdem gehe ich jetzt spazieren.",
+    "exampleEn": "It is raining, nevertheless I am going for a walk now.",
     "anatomy": {
       "ipa": "[ˈtʁɔtsdəm]",
       "caseGovernanceNote": "Konzessives Konjunktionaladverb. Bestimmt die Satzstellung (Verb am Ende bei Nebensatz bzw. Inversion bei Adverbien).",
@@ -48315,14 +48315,14 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "connDetails": {
       "connectorClass": "Konjunktionaladverb (Inversion)",
       "verbPositionRule": "Position 1 + Verb + Subjekt (Inversion)",
-      "hauptsatzFirstDe": "Er hatte wenig geschlafen, trotzdem war er im Unterricht sehr aufmerksam.",
-      "hauptsatzFirstEn": "He had slept little, nevertheless he was very attentive in class.",
-      "nebensatzFirstDe": "Trotzdem es so ist, handeln wir.",
-      "nebensatzFirstEn": "Nevertheless · nonetheless · still, we take action.",
+      "hauptsatzFirstDe": "Es regnet, trotzdem gehe ich jetzt spazieren.",
+      "hauptsatzFirstEn": "It is raining, nevertheless I am going for a walk now.",
+      "nebensatzFirstDe": "Ich bin müde; trotzdem lerne ich noch Deutsch.",
+      "nebensatzFirstEn": "I am tired; nevertheless I am still studying German.",
       "contrastPair": {
-        "partnerWord": "trotzdem / deshalb",
-        "partnerRule": "verändert die Satzstellung",
-        "partnerExample": "Es ist so; deshalb handeln wir."
+        "partnerWord": "obwohl",
+        "partnerRule": "trotzdem (Verb auf Pos. 2) vs. obwohl (Verb am Ende)",
+        "partnerExample": "Ich gehe spazieren, obwohl es regnet."
       }
     }
   },
@@ -48336,7 +48336,7 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "translation": "fair · just · equitable",
     "highlightTarget": "gerecht",
     "exampleDe": "Der Lehrer hat die Noten sehr gerecht verteilt.",
-    "exampleEn": "The teacher distributed the grades very fairly.",
+    "exampleEn": "The teacher gave out the grades very fairly.",
     "anatomy": {
       "ipa": "[ɡəˈʁɛçt]",
       "caseGovernanceNote": "Adjektiv mit regelmäßigen Endungen nach bestimmtem, unbestimmtem und ohne Artikel.",
@@ -48396,8 +48396,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Fokuspartikel · Pronomen",
     "translation": "self · oneself · even (intensifier)",
     "highlightTarget": "selbst",
-    "exampleDe": "Ich habe den Kuchen für die Party ganz alleine selbst gebacken.",
-    "exampleEn": "I baked the cake for the party completely by myself.",
+    "exampleDe": "Ich habe den Kuchen für die Party selbst gebacken.",
+    "exampleEn": "I baked the cake for the party myself.",
     "anatomy": {
       "ipa": "[zɛlpst]",
       "caseGovernanceNote": "Adjektiv mit regelmäßigen Endungen nach bestimmtem, unbestimmtem und ohne Artikel.",
@@ -48457,7 +48457,7 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "translation": "unbedingt (by all means · must) vs. bestimmt (certainly · surely)",
     "highlightTarget": "unbedingt",
     "exampleDe": "Ich will unbedingt nach Berlin fahren.",
-    "exampleEn": "I want to go to Berlin at all costs.",
+    "exampleEn": "I definitely want to go to Berlin.",
     "anatomy": {
       "ipa": "[ˈʊnbəˌdɪŋt ʊnt bəˈʃtɪmt]",
       "caseGovernanceNote": "Feste Wendung / Redemittel für Alltag und B1-Prüfung. Struktur: 'Wille (unbedingt) vs. Wahrscheinlichkeit (bestimmt)'.",
@@ -48485,22 +48485,22 @@ export const RAW_CARDS_DATA: VocabCard[] = [
       "casePattern": "Feste Wendung im Kontext",
       "registerLabel": "Alltag & Gespräch",
       "formalVariant": {
-        "textDe": "In formellem Kontext: unbedingt vs. bestimmt",
-        "textEn": "In formal context: unbedingt (by all means · must) vs. bestimmt (certainly · surely)",
-        "contextNote": "B1 Prüfung & Gespräch"
+        "textDe": "Ich möchte diesen Film unbedingt sehen.",
+        "textEn": "I definitely want to see this movie.",
+        "contextNote": "Wunsch / Wille"
       },
       "informalVariant": {
-        "textDe": "Im Alltag: unbedingt vs. bestimmt",
-        "textEn": "In daily life: unbedingt (by all means · must) vs. bestimmt (certainly · surely)",
-        "contextNote": "Umgangssprachlich"
+        "textDe": "Das Wetter wird morgen bestimmt schön.",
+        "textEn": "The weather will certainly be nice tomorrow.",
+        "contextNote": "Vermutung"
       },
       "miniDialog": {
         "speakerA": "Person A",
-        "promptDe": "Kommst du morgen zur Feier?",
-        "promptEn": "What do you say about unbedingt (by all means · must) vs. bestimmt (certainly · surely)?",
+        "promptDe": "Kommst du morgen zu meiner Party?",
+        "promptEn": "Are you coming to my party tomorrow?",
         "speakerB": "Person B",
-        "replyDe": "Ich versuche es unbedingt, und bestimmt schaffe ich es bis 20 Uhr.",
-        "replyEn": "That is right: unbedingt (by all means · must) vs. bestimmt (certainly · surely)!"
+        "replyDe": "Ja, ich komme bestimmt! Ich will dich unbedingt sehen.",
+        "replyEn": "Yes, I will certainly come! I definitely want to see you."
       }
     }
   },
@@ -48513,8 +48513,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Modalpartikel · Adverb",
     "translation": "probably · presumably · well",
     "highlightTarget": "wohl",
-    "exampleDe": "Er kommt heute wohl nicht mehr, es ist schon nach 22 Uhr.",
-    "exampleEn": "He probably won't come anymore today, it is already past 10 PM.",
+    "exampleDe": "Er kommt heute wohl nicht, es ist schon spät.",
+    "exampleEn": "He probably isn't coming today, it is already late.",
     "anatomy": {
       "ipa": "[voːl]",
       "caseGovernanceNote": "Adjektiv mit regelmäßigen Endungen nach bestimmtem, unbestimmtem und ohne Artikel.",
@@ -48573,8 +48573,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Redemittel · Ermutigung",
     "translation": "Keep it up! / Keep going like that!",
     "highlightTarget": "mach weiter so!",
-    "exampleDe": "Super Fortschritte beim Deutschlernen, mach weiter so!",
-    "exampleEn": "Great progress learning German, keep it up!",
+    "exampleDe": "Du sprichst schon sehr gut Deutsch, mach weiter so!",
+    "exampleEn": "You already speak German very well, keep it up!",
     "anatomy": {
       "ipa": "[max ˈvaɪ̯tɐ zoː]",
       "caseGovernanceNote": "Feste Wendung / Redemittel für Alltag und B1-Prüfung. Struktur: 'Mach / Macht / Machen Sie weiter so!'.",
@@ -48602,22 +48602,22 @@ export const RAW_CARDS_DATA: VocabCard[] = [
       "casePattern": "Feste Wendung im Kontext",
       "registerLabel": "Alltag & Gespräch",
       "formalVariant": {
-        "textDe": "In formellem Kontext: Mach weiter so!",
-        "textEn": "In formal context: Keep it up! / Keep going like that!",
-        "contextNote": "B1 Prüfung & Gespräch"
+        "textDe": "Ihre Arbeit ist sehr gut, machen Sie weiter so!",
+        "textEn": "Your work is very good, keep it up!",
+        "contextNote": "Höflich (Sie)"
       },
       "informalVariant": {
-        "textDe": "Im Alltag: Mach weiter so!",
-        "textEn": "In daily life: Keep it up! / Keep going like that!",
-        "contextNote": "Umgangssprachlich"
+        "textDe": "Super, mach weiter so!",
+        "textEn": "Great, keep it up!",
+        "contextNote": "Alltag (du)"
       },
       "miniDialog": {
         "speakerA": "Person A",
-        "promptDe": "Ich habe heute schon 50 Vokabeln gelernt und wiederholt.",
-        "promptEn": "What do you say about Keep it up! / Keep going like that!?",
+        "promptDe": "Ich habe heute zwanzig neue Wörter gelernt.",
+        "promptEn": "I learned twenty new words today.",
         "speakerB": "Person B",
-        "replyDe": "Klasse, mach genau so weiter!",
-        "replyEn": "That is right: Keep it up! / Keep going like that!!"
+        "replyDe": "Klasse, mach weiter so!",
+        "replyEn": "Awesome, keep it up!"
       }
     }
   },
@@ -48631,7 +48631,7 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "translation": "very well · certainly · indeed (contrary to assertion)",
     "highlightTarget": "sehr wohl",
     "exampleDe": "Ich weiß das sehr wohl!",
-    "exampleEn": "I know that perfectly well!",
+    "exampleEn": "I know that very well!",
     "anatomy": {
       "ipa": "[zeːɐ̯ voːl]",
       "caseGovernanceNote": "Feste Wendung / Redemittel für Alltag und B1-Prüfung. Struktur: 'Subjekt + weiß / kann das sehr wohl'.",
@@ -48659,22 +48659,22 @@ export const RAW_CARDS_DATA: VocabCard[] = [
       "casePattern": "Feste Wendung im Kontext",
       "registerLabel": "Alltag & Gespräch",
       "formalVariant": {
-        "textDe": "In formellem Kontext: sehr wohl",
-        "textEn": "In formal context: very well · certainly · indeed (contrary to assertion)",
-        "contextNote": "B1 Prüfung & Gespräch"
+        "textDe": "Ich weiß das sehr wohl.",
+        "textEn": "I know that very well.",
+        "contextNote": "Standard"
       },
       "informalVariant": {
-        "textDe": "Im Alltag: sehr wohl",
-        "textEn": "In daily life: very well · certainly · indeed (contrary to assertion)",
-        "contextNote": "Umgangssprachlich"
+        "textDe": "Doch, ich kann das sehr wohl!",
+        "textEn": "Yes I can, I know how to do that very well!",
+        "contextNote": "Alltag"
       },
       "miniDialog": {
         "speakerA": "Person A",
-        "promptDe": "Du weißt doch gar nicht, wie anstrengend das war.",
-        "promptEn": "What do you say about very well · certainly · indeed (contrary to assertion)?",
+        "promptDe": "Du weißt doch gar nicht, wie schwer das ist.",
+        "promptEn": "You don't even know how hard that is.",
         "speakerB": "Person B",
         "replyDe": "Doch, ich weiß das sehr wohl!",
-        "replyEn": "That is right: very well · certainly · indeed (contrary to assertion)!"
+        "replyEn": "Yes I do, I know that very well!"
       }
     }
   },
@@ -48687,8 +48687,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Gradadverb · Negationspartikel",
     "translation": "hardly · barely · scarcely",
     "highlightTarget": "kaum",
-    "exampleDe": "Wegen des starken Nebels konnte man kaum etwas sehen.",
-    "exampleEn": "Because of the thick fog, one could hardly see anything.",
+    "exampleDe": "Im dunklen Zimmer kann ich kaum etwas sehen.",
+    "exampleEn": "In the dark room I can hardly see anything.",
     "anatomy": {
       "ipa": "[kaʊ̯m]",
       "caseGovernanceNote": "Adjektiv mit regelmäßigen Endungen nach bestimmtem, unbestimmtem und ohne Artikel.",
@@ -48748,8 +48748,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Indefinitpronomen-Trio",
     "translation": "someone (jemand) / nobody (niemand) / everything (alles)",
     "highlightTarget": "jemand",
-    "exampleDe": "Ist da jemand?",
-    "exampleEn": "Is someone there?",
+    "exampleDe": "Hat jemand meine Tasche im Café gesehen?",
+    "exampleEn": "Did someone see my bag in the café?",
     "anatomy": {
       "ipa": "[ˈjeːmant / ˈniːmant / ˈaləs]",
       "caseGovernanceNote": "Feste Wendung / Redemittel für Alltag und B1-Prüfung. Struktur: 'Indefinite Mengenangaben für Personen und Dinge'.",
@@ -48779,22 +48779,22 @@ export const RAW_CARDS_DATA: VocabCard[] = [
       "casePattern": "Feste Wendung im Kontext",
       "registerLabel": "Alltag & Gespräch",
       "formalVariant": {
-        "textDe": "In formellem Kontext: jemand / niemand / alles",
-        "textEn": "In formal context: someone (jemand) / nobody (niemand) / everything (alles)",
-        "contextNote": "B1 Prüfung & Gespräch"
+        "textDe": "Hat jemand meinen Schirm gesehen?",
+        "textEn": "Has anyone seen my umbrella?",
+        "contextNote": "Standard"
       },
       "informalVariant": {
-        "textDe": "Im Alltag: jemand / niemand / alles",
-        "textEn": "In daily life: someone (jemand) / nobody (niemand) / everything (alles)",
-        "contextNote": "Umgangssprachlich"
+        "textDe": "Hier ist niemand, aber alles ist noch da.",
+        "textEn": "Nobody is here, but everything is still there.",
+        "contextNote": "Alltag"
       },
       "miniDialog": {
         "speakerA": "Person A",
         "promptDe": "Hat jemand meine Jacke gesehen?",
-        "promptEn": "What do you say about someone (jemand) / nobody (niemand) / everything (alles)?",
+        "promptEn": "Has anyone seen my jacket?",
         "speakerB": "Person B",
         "replyDe": "Nein, hier hat niemand eine Jacke gesehen, aber alles andere liegt noch da.",
-        "replyEn": "That is right: someone (jemand) / nobody (niemand) / everything (alles)!"
+        "replyEn": "No, nobody here saw a jacket, but everything else is still lying there."
       }
     }
   },
@@ -48807,8 +48807,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Konnektor · Korrektiv",
     "translation": "but rather · but instead (after negative)",
     "highlightTarget": "sondern",
-    "exampleDe": "Wir fahren im Urlaub nicht ans Meer, sondern in die Berge.",
-    "exampleEn": "We are not going to the sea on vacation, but rather into the mountains.",
+    "exampleDe": "Wir trinken keinen Tee, sondern heißen Kaffee.",
+    "exampleEn": "We are not drinking tea, but rather hot coffee.",
     "anatomy": {
       "ipa": "[ˈzɔndɐn]",
       "caseGovernanceNote": "Beiordnende Konjunktion (Position 0). Bestimmt die Satzstellung (Verb am Ende bei Nebensatz bzw. Inversion bei Adverbien).",
@@ -48831,14 +48831,14 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "connDetails": {
       "connectorClass": "Konjunktionaladverb (Inversion)",
       "verbPositionRule": "Position 1 + Verb + Subjekt (Inversion)",
-      "hauptsatzFirstDe": "Wir fahren im Urlaub nicht ans Meer, sondern in die Berge.",
-      "hauptsatzFirstEn": "We are not going to the sea on vacation, but rather into the mountains.",
-      "nebensatzFirstDe": "Sondern es so ist, handeln wir.",
-      "nebensatzFirstEn": "But rather · but instead (after negative), we take action.",
+      "hauptsatzFirstDe": "Wir trinken keinen Tee, sondern heißen Kaffee.",
+      "hauptsatzFirstEn": "We are not drinking tea, but rather hot coffee.",
+      "nebensatzFirstDe": "Er wohnt nicht in Berlin, sondern in München.",
+      "nebensatzFirstEn": "He does not live in Berlin, but rather in Munich.",
       "contrastPair": {
-        "partnerWord": "trotzdem / deshalb",
-        "partnerRule": "verändert die Satzstellung",
-        "partnerExample": "Es ist so; deshalb handeln wir."
+        "partnerWord": "aber",
+        "partnerRule": "sondern (Korrektur nach Verneinung) vs. aber (Einschränkung)",
+        "partnerExample": "Der Kaffee ist teuer, aber er schmeckt gut."
       }
     }
   },
@@ -48851,8 +48851,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Modaladverb · Adjektiv",
     "translation": "alone · by oneself · solely",
     "highlightTarget": "allein",
-    "exampleDe": "Er wohnt seit zwei Jahren ganz allein in einer kleinen Wohnung.",
-    "exampleEn": "He has been living completely alone in a small apartment for two years.",
+    "exampleDe": "Mein Bruder wohnt jetzt allein in einer Wohnung.",
+    "exampleEn": "My brother lives alone in an apartment now.",
     "anatomy": {
       "ipa": "[aˈlaɪ̯n]",
       "caseGovernanceNote": "Adjektiv mit regelmäßigen Endungen nach bestimmtem, unbestimmtem und ohne Artikel.",
@@ -48912,8 +48912,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Adjektiv · Adverb",
     "translation": "mutual · reciprocal · mutually",
     "highlightTarget": "gegenseitig",
-    "exampleDe": "In einer guten Beziehung unterstützt man sich gegenseitig.",
-    "exampleEn": "In a good relationship, one supports each other mutually.",
+    "exampleDe": "Gute Freunde helfen sich immer gegenseitig.",
+    "exampleEn": "Good friends always help each other.",
     "anatomy": {
       "ipa": "[ˈɡeːɡn̩ˌzaɪ̯tɪç]",
       "caseGovernanceNote": "Adjektiv mit regelmäßigen Endungen nach bestimmtem, unbestimmtem und ohne Artikel.",
@@ -48971,8 +48971,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Mengen- · Temporalphrase",
     "translation": "a few times · several times",
     "highlightTarget": "ein paar Mal",
-    "exampleDe": "Ich habe ihn schon ein paar Mal darauf hingewiesen.",
-    "exampleEn": "I pointed that out to him a few times already.",
+    "exampleDe": "Ich war schon ein paar Mal in Berlin.",
+    "exampleEn": "I have been to Berlin a few times already.",
     "anatomy": {
       "ipa": "[aɪ̯n paːɐ̯ maːl]",
       "caseGovernanceNote": "Feste Wendung / Redemittel für Alltag und B1-Prüfung. Struktur: 'ein paar Mal + Perfekt / Präsens'.",
@@ -49000,22 +49000,22 @@ export const RAW_CARDS_DATA: VocabCard[] = [
       "casePattern": "Feste Wendung im Kontext",
       "registerLabel": "Alltag & Gespräch",
       "formalVariant": {
-        "textDe": "In formellem Kontext: ein paar Mal",
-        "textEn": "In formal context: a few times · several times",
-        "contextNote": "B1 Prüfung & Gespräch"
+        "textDe": "Ich war schon ein paar Mal in dieser Stadt.",
+        "textEn": "I have already been to this city a few times.",
+        "contextNote": "Standard"
       },
       "informalVariant": {
-        "textDe": "Im Alltag: ein paar Mal",
-        "textEn": "In daily life: a few times · several times",
-        "contextNote": "Umgangssprachlich"
+        "textDe": "Wir haben das schon ein paar Mal gemacht.",
+        "textEn": "We have already done that a few times.",
+        "contextNote": "Alltag"
       },
       "miniDialog": {
         "speakerA": "Person A",
         "promptDe": "Warst du schon mal in Leipzig?",
-        "promptEn": "What do you say about a few times · several times?",
+        "promptEn": "Have you ever been to Leipzig?",
         "speakerB": "Person B",
-        "replyDe": "Ja, ich war schon ein paar Mal dort, es ist eine tolle Stadt.",
-        "replyEn": "That is right: a few times · several times!"
+        "replyDe": "Ja, ich war schon ein paar Mal dort. Die Stadt ist toll!",
+        "replyEn": "Yes, I have already been there a few times. The city is great!"
       }
     }
   },
@@ -49027,9 +49027,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "phrase",
     "grammarLabel": "Redemittel · Absolute Verneinung",
     "translation": "under no circumstances · on no account · definitely not",
-    "highlightTarget": "auf keinen Fall tun",
-    "exampleDe": "Das solltest du auf keinen Fall tun!",
-    "exampleEn": "You should definitely not do that!",
+    "highlightTarget": "auf keinen Fall",
+    "exampleDe": "Das darfst du auf keinen Fall vergessen!",
+    "exampleEn": "You must definitely not forget that!",
     "anatomy": {
       "ipa": "[aʊ̯f ˈkaɪ̯nən fal]",
       "caseGovernanceNote": "Feste Wendung / Redemittel für Alltag und B1-Prüfung. Struktur: 'Das darfst du auf keinen Fall tun!'.",
@@ -49057,22 +49057,22 @@ export const RAW_CARDS_DATA: VocabCard[] = [
       "casePattern": "Feste Wendung im Kontext",
       "registerLabel": "Alltag & Gespräch",
       "formalVariant": {
-        "textDe": "In formellem Kontext: auf keinen Fall",
-        "textEn": "In formal context: under no circumstances · on no account · definitely not",
-        "contextNote": "B1 Prüfung & Gespräch"
+        "textDe": "Das sollten Sie auf keinen Fall vergessen.",
+        "textEn": "You should definitely not forget that.",
+        "contextNote": "Höflich (Sie)"
       },
       "informalVariant": {
-        "textDe": "Im Alltag: auf keinen Fall",
-        "textEn": "In daily life: under no circumstances · on no account · definitely not",
-        "contextNote": "Umgangssprachlich"
+        "textDe": "Mach das auf keinen Fall!",
+        "textEn": "Definitely do not do that!",
+        "contextNote": "Alltag (du)"
       },
       "miniDialog": {
         "speakerA": "Person A",
-        "promptDe": "Soll ich den Vertrag sofort unterschreiben, ohne ihn zu lesen?",
-        "promptEn": "What do you say about under no circumstances · on no account · definitely not?",
+        "promptDe": "Soll ich ohne Ticket in den Zug steigen?",
+        "promptEn": "Should I get on the train without a ticket?",
         "speakerB": "Person B",
-        "replyDe": "Nein, tu das auf keinen Fall! Lass ihn erst prüfen.",
-        "replyEn": "That is right: under no circumstances · on no account · definitely not!"
+        "replyDe": "Nein, mach das auf keinen Fall! Kauf zuerst ein Ticket.",
+        "replyEn": "No, definitely don't do that! Buy a ticket first."
       }
     }
   },
@@ -49085,8 +49085,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Maskulinum",
     "translation": "advantage · benefit",
     "highlightTarget": "Vorteil",
-    "exampleDe": "Ein großer Vorteil von Carsharing sind die niedrigen Fixkosten.",
-    "exampleEn": "A big advantage of carsharing is the low fixed costs.",
+    "exampleDe": "Ein großer Vorteil vom Fahrrad ist der Preis.",
+    "exampleEn": "A big advantage of the bicycle is the price.",
     "anatomy": {
       "ipa": "[ˈfoːɐ̯ˌtaɪ̯l]",
       "caseGovernanceNote": "Der Nomen. Zusammensetzung mit Teil (der Teil): der Vorteil, der Nachteil. Genitiv Singular: 'des Vorteils', Plural: 'die Vorteile'.",
@@ -49144,9 +49144,9 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "category": "noun",
     "grammarLabel": "Nomen · Maskulinum",
     "translation": "disadvantage · drawback · downside",
-    "highlightTarget": "Hauptnachteil",
-    "exampleDe": "Der Hauptnachteil ist, dass man nicht immer sofort ein freies Auto findet.",
-    "exampleEn": "The main disadvantage is that one cannot always immediately find an available car.",
+    "highlightTarget": "Nachteil",
+    "exampleDe": "Ein Nachteil im Winter ist das kalte Wetter.",
+    "exampleEn": "A disadvantage in winter is the cold weather.",
     "anatomy": {
       "ipa": "[ˈnaːxˌtaɪ̯l]",
       "caseGovernanceNote": "Der Nomen. Zusammensetzung mit Teil (der Teil): der Nachteil. Genitiv Singular: 'des Nachteils', Plural: 'die Nachteile'.",
@@ -49204,8 +49204,8 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "grammarLabel": "Nomen · Maskulinum",
     "translation": "background (visual · historical · or personal)",
     "highlightTarget": "Hintergrund",
-    "exampleDe": "Im Hintergrund des Bildes kann man die Alpen sehen.",
-    "exampleEn": "In the background of the picture, one can see the Alps.",
+    "exampleDe": "Im Hintergrund auf dem Foto sieht man hohe Berge.",
+    "exampleEn": "In the background of the photo you can see high mountains.",
     "anatomy": {
       "ipa": "[ˈhɪntɐˌɡʁʊnt]",
       "caseGovernanceNote": "Der Nomen. Zusammensetzung mit Grund (der Grund): maskulin. Genitiv Singular: 'des Hintergrunds / Hintergrundes', Plural: 'die Hintergründe'.",
