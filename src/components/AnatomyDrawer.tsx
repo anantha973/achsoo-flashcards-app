@@ -106,9 +106,9 @@ function getPrimaryTabsForCategory(category: CardCategory): {
     case 'phrase':
       return {
         tabs: [
-          { id: 'dialog', label: 'Dialog' },
+          { id: 'dialog', label: 'Kontext' },
           { id: 'beispiele', label: 'Varianten' },
-          { id: 'tipp', label: 'Tipp' },
+          { id: 'tipp', label: 'Alternativen' },
         ],
         defaultTab: 'dialog',
       };
@@ -153,8 +153,8 @@ function getNestedTabs(
   }
   if (card.category === 'phrase' && primaryTab === 'beispiele') {
     return [
-      { id: 'formell', label: 'formell' },
-      { id: 'informell', label: 'informell' },
+      { id: 'informell', label: 'Alltag · du' },
+      { id: 'formell', label: 'Höflich · Sie' },
     ];
   }
   return null;
@@ -551,7 +551,13 @@ export const AnatomyDrawer: React.FC<AnatomyDrawerProps> = ({
 
               <h2
                 id="word-anatomy-title"
-                className="font-lemma text-2xl sm:text-3xl font-semibold text-[var(--fg-primary)] tracking-tight leading-tight break-words"
+                className={`font-lemma font-semibold text-[var(--fg-primary)] tracking-tight break-words ${
+                  card.lemma.length > 30
+                    ? 'text-lg sm:text-xl leading-snug'
+                    : card.lemma.length > 18
+                      ? 'text-xl sm:text-2xl leading-snug'
+                      : 'text-2xl sm:text-3xl leading-tight'
+                }`}
               >
                 {renderStyledLemma()}
               </h2>
@@ -1321,30 +1327,57 @@ export const AnatomyDrawer: React.FC<AnatomyDrawerProps> = ({
             <>
               {activePrimaryTab === 'dialog' && card.phraseDetails && (
                 <div className="space-y-5">
+                  {card.anatomy.caseGovernanceNote && (
+                    <div className="pb-4 border-b border-[var(--border-subtle)] space-y-1.5">
+                      <div className="text-xs font-semibold text-[var(--accent-secondary)]">
+                        Kontext &amp; Bedeutung
+                      </div>
+                      <p className="text-[13px] sm:text-sm text-[var(--fg-primary)] leading-relaxed">
+                        {card.anatomy.caseGovernanceNote}
+                      </p>
+                    </div>
+                  )}
+
                   <div className="divide-y divide-[var(--border-subtle)]">
                     {/* Speaker A */}
-                    <div className="pb-4 space-y-1">
-                      <div className="text-[11px] font-semibold text-[var(--fg-muted)]">
-                        {card.phraseDetails.miniDialog.speakerA}
+                    <div className="pb-4 flex items-start justify-between gap-3">
+                      <div className="space-y-1 min-w-0">
+                        <div className="text-[11px] font-semibold text-[var(--fg-muted)]">
+                          {card.phraseDetails.miniDialog.speakerA}
+                        </div>
+                        <p className="text-sm sm:text-[15px] font-medium text-[var(--fg-primary)] leading-relaxed">
+                          „{card.phraseDetails.miniDialog.promptDe}“
+                        </p>
+                        <p className="text-xs sm:text-[13px] text-[var(--fg-secondary)]">
+                          {card.phraseDetails.miniDialog.promptEn}
+                        </p>
                       </div>
-                      <p className="text-sm sm:text-base font-medium text-[var(--fg-primary)] leading-relaxed">
-                        „{card.phraseDetails.miniDialog.promptDe}“
-                      </p>
-                      <p className="text-xs text-[var(--fg-secondary)]">
-                        {card.phraseDetails.miniDialog.promptEn}
-                      </p>
+                      <Button
+                        intent="tertiary"
+                        size="icon"
+                        onClick={(e) =>
+                          onPlayAudio(
+                            card.phraseDetails?.miniDialog.promptDe,
+                            'dialog-prompt',
+                            e
+                          )
+                        }
+                        aria-label="Play first line"
+                      >
+                        <Volume2 className="w-4 h-4 text-[var(--fg-muted)]" />
+                      </Button>
                     </div>
 
                     {/* Speaker B */}
                     <div className="pt-4 flex items-start justify-between gap-3">
-                      <div className="space-y-1">
+                      <div className="space-y-1 min-w-0">
                         <div className="text-[11px] font-bold text-[var(--accent-secondary)]">
                           {card.phraseDetails.miniDialog.speakerB} · Antwort
                         </div>
-                        <p className="text-sm sm:text-base font-semibold text-[var(--fg-primary)] leading-relaxed">
+                        <p className="text-sm sm:text-[15px] font-semibold text-[var(--fg-primary)] leading-relaxed">
                           „{card.phraseDetails.miniDialog.replyDe}“
                         </p>
-                        <p className="text-xs text-[var(--fg-secondary)]">
+                        <p className="text-xs sm:text-[13px] text-[var(--fg-secondary)]">
                           {card.phraseDetails.miniDialog.replyEn}
                         </p>
                       </div>
@@ -1358,6 +1391,7 @@ export const AnatomyDrawer: React.FC<AnatomyDrawerProps> = ({
                             e
                           )
                         }
+                        aria-label="Play reply line"
                       >
                         <Volume2 className="w-4 h-4 text-[var(--accent-secondary)]" />
                       </Button>
@@ -1368,15 +1402,6 @@ export const AnatomyDrawer: React.FC<AnatomyDrawerProps> = ({
 
               {activePrimaryTab === 'beispiele' && card.phraseDetails && (
                 <div className="space-y-5">
-                  <div className="pb-3 border-b border-[var(--border-subtle)] space-y-1">
-                    <span className="text-xs text-[var(--fg-muted)] block">
-                      Satzrahmen
-                    </span>
-                    <div className="font-display text-sm sm:text-base font-semibold text-[var(--fg-primary)] break-words">
-                      {card.phraseDetails.framePattern}
-                    </div>
-                  </div>
-
                   {nestedTabs && (
                     <SlidingPillSwitcher
                       options={nestedTabs}
@@ -1401,7 +1426,7 @@ export const AnatomyDrawer: React.FC<AnatomyDrawerProps> = ({
                             : 'anatomy-tab-content-enter'
                         }`}
                       >
-                        <div className="space-y-1">
+                        <div className="space-y-1.5 min-w-0">
                           <span className="text-xs font-semibold text-[var(--accent-secondary)] block">
                             {variant.contextNote}
                           </span>
@@ -1428,10 +1453,83 @@ export const AnatomyDrawer: React.FC<AnatomyDrawerProps> = ({
               )}
 
               {activePrimaryTab === 'tipp' && (
-                <AnatomyFamilyAndTipSection
-                  card={card}
-                  onPlayAudio={onPlayAudio}
-                />
+                <div className="space-y-5">
+                  {card.anatomy.synonyms.length > 0 && (
+                    <div className="space-y-2">
+                      <div className="text-xs font-semibold text-[var(--intent-success)]">
+                        Ähnliche Ausdrücke
+                      </div>
+                      <div className="divide-y divide-[var(--border-subtle)]">
+                        {card.anatomy.synonyms.map((syn, i) => (
+                          <button
+                            key={i}
+                            type="button"
+                            onClick={(e) =>
+                              onPlayAudio(
+                                syn.replace(/\s*\(.*?\)/g, ''),
+                                `phrase-syn-${i}`,
+                                e
+                              )
+                            }
+                            className="w-full py-2.5 flex items-center justify-between gap-3 text-left text-sm font-medium text-[var(--fg-primary)] hover:text-[var(--intent-success)] transition-colors cursor-pointer"
+                          >
+                            <span>{syn}</span>
+                            <Volume2 className="w-3.5 h-3.5 text-[var(--fg-muted)] shrink-0" />
+                          </button>
+                        ))}
+                      </div>
+                    </div>
+                  )}
+
+                  {card.anatomy.collocations.length > 0 && (
+                    <div className="space-y-2 pt-3 border-t border-[var(--border-subtle)]">
+                      <div className="text-xs font-semibold text-[var(--fg-muted)]">
+                        Im Alltag verwenden
+                      </div>
+                      <div className="divide-y divide-[var(--border-subtle)]">
+                        {card.anatomy.collocations.map((col, idx) => (
+                          <button
+                            key={idx}
+                            type="button"
+                            onClick={(e) =>
+                              onPlayAudio(
+                                col.replace(/\s*\(.*?\)/g, ''),
+                                `phrase-col-${idx}`,
+                                e
+                              )
+                            }
+                            className="w-full py-2.5 flex items-center justify-between gap-3 text-left text-sm text-[var(--fg-primary)] hover:text-[var(--accent-secondary)] cursor-pointer"
+                          >
+                            <span>{col}</span>
+                            <Volume2 className="w-3.5 h-3.5 text-[var(--fg-muted)] shrink-0" />
+                          </button>
+                        ))}
+                      </div>
+                    </div>
+                  )}
+
+                  {card.anatomy.b1ExamTip && (
+                    <div className="pt-4 border-t border-[var(--border-subtle)] flex items-start gap-3">
+                      <FoxMascot
+                        pose="studio"
+                        size="sm"
+                        interactive
+                        speechPlacement="top"
+                        className="mt-0.5"
+                      />
+                      <div className="space-y-1 min-w-0">
+                        <div className="text-xs font-bold text-[var(--intent-warning)]">
+                          {card.cefr === 'B1'
+                            ? 'Studio-Fuchs · B1 Prüfungs- & Praxis-Tipp'
+                            : 'Studio-Fuchs · Praxis-Tipp'}
+                        </div>
+                        <p className="text-xs sm:text-[13px] text-[var(--fg-secondary)] leading-relaxed">
+                          {card.anatomy.b1ExamTip}
+                        </p>
+                      </div>
+                    </div>
+                  )}
+                </div>
               )}
             </>
           )}

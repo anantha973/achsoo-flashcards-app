@@ -254,7 +254,7 @@
       "exampleDe": "Felix: Ich wollte nur kurz fragen, ob du meine Nummer richtig gespeichert hast.\nLena: Ja, zum Glück habe ich das hinbekommen!",
       "exampleEn": "Felix: I just wanted to quickly ask if you saved my number right.\nLena: Yes, luckily I managed to get it right!",
       "anatomy": {
-        "caseGovernanceNote": "Using the past tense „ich wollte“ plus „nur kurz“ softens a direct question in German. After „ob“, the conjugated verb always moves to the very end of the clause.",
+        "caseGovernanceNote": "Using „ich wollte“ (wanted) with „nur kurz“ (just quickly) softens a question in texts or calls, while „ob“ sends the action word to the very end.",
         "synonyms": [
           "Darf ich kurz fragen, ob …",
           "Wollte mal eben nachfragen, ob …"
@@ -271,7 +271,7 @@
           "nachfragen (to follow up)",
           "die Frage (question)"
         ],
-        "b1ExamTip": "Everyday reflex: „Ich wollte nur kurz …“ makes any casual message or question sound warm and low-pressure."
+        "b1ExamTip": "Start casual WhatsApp messages or quick favors with „Ich wollte nur kurz …“ so your request feels warm and low-pressure."
       }
     },
     {
@@ -309,7 +309,7 @@
       "exampleDe": "Felix: Ich fahre heute Abend noch nach Hause.\nLena: Alles klar, komm gut an und schick mir dann ein Foto!",
       "exampleEn": "Felix: I’m heading home tonight.\nLena: Alright, get home safely and send me a photo afterwards!",
       "anatomy": {
-        "caseGovernanceNote": "Separable verb „ankommen“ splits in the imperative: „Komm … an!“ (for one friend), „Kommt … an!“ (for a group), „Kommen Sie … an!“ (formal).",
+        "caseGovernanceNote": "Literally „arrive well“—the „an-“ hops to the end when telling someone directly, and shifts to „Kommt gut an!“ for a group or „Kommen Sie gut an!“ formally.",
         "synonyms": [
           "Gute Fahrt!",
           "Komm gut heim!",
@@ -328,7 +328,7 @@
           "die Ankunft (arrival)",
           "heimkommen (to come home)"
         ],
-        "b1ExamTip": "Germans say „Komm gut an!“ or „Komm gut heim!“ almost every single time a friend heads home or boards a train."
+        "b1ExamTip": "Text or say „Komm gut an!“ or „Komm gut heim!“ whenever a friend hops on a train or heads home."
       }
     },
     {
@@ -366,7 +366,7 @@
       "exampleDe": "Felix: Ich bin eben angekommen. Ich suche die Vase morgen raus.\nLena: Super, gar kein Stress!",
       "exampleEn": "Felix: I just got home. I’ll dig out the vase tomorrow.\nLena: Great, no stress at all!",
       "anatomy": {
-        "caseGovernanceNote": "„Eben“ here is an adverb meaning „just now / moments ago“ (synonym of „gerade“). Because „ankommen“ expresses a change of location, it always takes „sein“ in Perfekt.",
+        "caseGovernanceNote": "Here „eben“ means „just moments ago,“ just like „gerade,“ and arriving pairs with „bin“ instead of „habe“ when checking in with friends.",
         "synonyms": [
           "Ich bin gerade da.",
           "Ich bin soeben angekommen."
@@ -383,7 +383,7 @@
           "eben erst (just barely / just now)",
           "gerade eben (just a moment ago)"
         ],
-        "b1ExamTip": "Notice how „eben“ has two common jobs in German: „just now“ („Ich bin eben angekommen“) and the modal particle „just / simply“ („Das ist eben so“)."
+        "b1ExamTip": "Send a quick „Ich bin eben angekommen“ as soon as you step off the train or reach a friend's place so they don't worry."
       }
     },
     {
@@ -421,7 +421,7 @@
       "exampleDe": "Felix: Ich bin gestern Nacht um kurz vor zwei angekommen.\nLena: So spät erst? Da bist du heute bestimmt müde!",
       "exampleEn": "Felix: I got in just before two last night.\nLena: Really that late? You must be tired today!",
       "anatomy": {
-        "caseGovernanceNote": "In German, „erst“ before or after a time means „not until / only then“ (later than expected). Compare „schon“ (already, earlier than expected): „So früh schon?“ vs. „So spät erst?“.",
+        "caseGovernanceNote": "Paired with a time, „erst“ means „not until“ or later than expected, whereas „schon“ flips the surprise to earlier than expected („So früh schon?“).",
         "synonyms": [
           "Erst so spät?",
           "Wirklich so spät?"
@@ -438,7 +438,7 @@
           "spät (late)",
           "zu spät (too late)"
         ],
-        "b1ExamTip": "Short 3-word reactions like „So spät erst?“ or „So früh schon?“ make you sound instantly fluent at the dinner table."
+        "b1ExamTip": "Drop quick reactions like „So spät erst?“ or „So früh schon?“ into chats to sound instantly natural when talking about schedules."
       }
     },
     {
@@ -476,7 +476,7 @@
       "exampleDe": "Lena: Hey, ich antworte dir später, ich telefoniere gerade!\nFelix: Gar kein Stress, melde dich einfach danach.",
       "exampleEn": "Lena: Hey, I’ll reply later, I’m on the phone right now!\nFelix: No stress at all, just message me afterwards.",
       "anatomy": {
-        "caseGovernanceNote": "Adding „gar“ before „kein“ intensifies the negation warmly („none at all“). Compare „Gar kein Problem!“ and „Gar keine Eile!“.",
+        "caseGovernanceNote": "Adding „gar“ before „kein“ warms up the reassurance to „none at all,“ just like „Gar kein Problem!“ or „Gar keine Eile!“ when someone apologizes.",
         "synonyms": [
           "Kein Problem!",
           "Mach dir keinen Stress!",
@@ -495,7 +495,7 @@
           "stressig (stressful)",
           "gestresst (stressed)"
         ],
-        "b1ExamTip": "Your #1 everyday reassurance chunk when someone apologizes for being late or replying slowly."
+        "b1ExamTip": "Keep this as your go-to reply whenever a friend says sorry for running late or taking a while to text back."
       }
     },
     {
@@ -533,7 +533,7 @@
       "exampleDe": "Felix: Du schaffst das! Aber natürlich nur, wenn du magst – kein Druck.\nLena: Danke, ich setze es mir mal als Ziel.",
       "exampleEn": "Felix: You’ve got this! Only if you want to, of course—no pressure.\nLena: Thanks, I’ll set it as a little goal for myself.",
       "anatomy": {
-        "caseGovernanceNote": "„Der Druck“ literally means „pressure“ (masculine). Used elliptically without a verb as a gentle reassurance after an invitation or suggestion.",
+        "caseGovernanceNote": "Short for „there's no pressure“—friends say it warmly after suggesting plans so the other person feels free to say yes or no.",
         "synonyms": [
           "Ganz ohne Druck!",
           "Nur wenn du Lust hast.",
@@ -551,7 +551,7 @@
           "drücken (to press)",
           "unter Druck stehen (to be under pressure)"
         ],
-        "b1ExamTip": "Pair „Nur wenn du magst, kein Druck!“ whenever you invite someone so the invitation feels relaxed and genuine."
+        "b1ExamTip": "Add „Nur wenn du magst, kein Druck!“ to an invitation so your friend never feels cornered into saying yes."
       }
     },
     {
@@ -589,7 +589,7 @@
       "exampleDe": "Felix: Wie sieht deine Zeichnung eigentlich aus?\nLena: Ich bin gerade nicht zu Hause, ich schicke dir später ein Foto.",
       "exampleEn": "Felix: What does your drawing actually look like?\nLena: I’m not home right now, I’ll send you a photo later.",
       "anatomy": {
-        "caseGovernanceNote": "Always distinguish „zu Hause“ (being at home, static location) from „nach Hause“ (heading home, direction). „Gerade“ expresses the English present progressive („right now“).",
+        "caseGovernanceNote": "Use „zu Hause“ when you're already at home (or not there), „nach Hause“ when heading there, and „gerade“ to mean „right now.“",
         "synonyms": [
           "Ich bin gerade unterwegs.",
           "Ich bin momentan nicht daheim."
@@ -606,7 +606,7 @@
           "zu Hause (at home)",
           "nach Hause (homeward)"
         ],
-        "b1ExamTip": "German has no „-ing“ form—adding „gerade“ („Ich bin gerade…“, „Ich telefoniere gerade“) is how you express „right now“ naturally."
+        "b1ExamTip": "Drop „gerade“ into everyday updates like „Ich bin gerade unterwegs“ or „Ich koche gerade“ to show what you're doing right now."
       }
     },
     {
@@ -644,7 +644,7 @@
       "exampleDe": "Lena: Schick mir unbedingt die Bilder von eurem Ausflug!\nFelix: Schicke ich dir später, versprochen.",
       "exampleEn": "Lena: Definitely send me the pictures from your trip!\nFelix: I’ll send them to you later, promise.",
       "anatomy": {
-        "caseGovernanceNote": "In natural spoken German, dropping the implied object „Das“ at the start of a sentence is super common: „(Das) schicke ich dir später“, „(Das) mache ich morgen“. Notice „dir“ is Dative (to you).",
+        "caseGovernanceNote": "In casual chats, Germans often drop „Das“ at the very beginning—literally „Send I to-you later“—when promising to text a link, photo, or file.",
         "synonyms": [
           "Ich schicke es dir nachher.",
           "Kommt später!"
@@ -662,7 +662,7 @@
           "zuschicken (to send over)",
           "verschicken (to ship/mail)"
         ],
-        "b1ExamTip": "Spoken shortcut: „Mache ich!“, „Schicke ich dir!“, „Sage ich dir!“—dropping leading „Das“ sounds effortlessly native."
+        "b1ExamTip": "Try quick spoken shortcuts like „Mache ich!“, „Schicke ich dir!“, or „Sage ich dir!“ instead of repeating „das“ every time."
       }
     },
     {
@@ -700,7 +700,7 @@
       "exampleDe": "Lena: Wir haben gerade so viele Themen gleichzeitig!\nFelix: Ja, ich bin zu langsam beim Schreiben – gib mir ein bisschen Zeit.",
       "exampleEn": "Lena: We have so many topics going at once right now!\nFelix: Yeah, I’m too slow at writing—give me a little time.",
       "anatomy": {
-        "caseGovernanceNote": "Irregular imperative of „geben“ changes e → i („Gib!“, never „Gebe!“). „Mir“ is Dative (to me), and „ein bisschen“ is invariable before uncountable nouns like „Zeit“.",
+        "caseGovernanceNote": "Asking one friend directly changes „geben“ to „Gib“ (never „Gebe“), followed by „mir“ (to me) and „ein bisschen“ before „Zeit“.",
         "synonyms": [
           "Warte kurz!",
           "Ich brauche noch einen Moment."
@@ -717,7 +717,7 @@
           "ein bisschen (a little bit)",
           "die Zeit (time)"
         ],
-        "b1ExamTip": "Remember the e → i shift for everyday imperatives: „Gib mir…!“, „Nimm dir…!“, „Sprich langsamer!“."
+        "b1ExamTip": "Say this gently when you need a few extra minutes to reply, decide on plans, or finish getting ready."
       }
     },
     {
@@ -755,7 +755,7 @@
       "exampleDe": "Felix: Ich brauche manchmal etwas länger zum Antworten.\nLena: War nur Spaß, nimm dir die Zeit, die du brauchst!",
       "exampleEn": "Felix: I sometimes take a bit longer to reply.\nLena: Just joking, take all the time you need!",
       "anatomy": {
-        "caseGovernanceNote": "„Sich Zeit nehmen“ uses a dative reflexive pronoun („ich nehme mir Zeit“, „nimm dir Zeit“). The relative pronoun „die“ matches feminine „die Zeit“ in the accusative.",
+        "caseGovernanceNote": "In German you „take to-yourself“ („dir“) the time you need, making it a warm, generous reassurance to friends, coworkers, or anyone feeling rushed.",
         "synonyms": [
           "Lass dir ruhig Zeit!",
           "Keine Eile!"
@@ -772,7 +772,7 @@
           "sich Zeit nehmen (to take time)",
           "brauchen (to need)"
         ],
-        "b1ExamTip": "A warm, natural follow-up right after teasing a friend—it immediately signals „no hard feelings“."
+        "b1ExamTip": "Follow up a playful tease or busy schedule chat with this phrase to show there's zero rush and no hard feelings."
       }
     },
     {
@@ -810,7 +810,7 @@
       "exampleDe": "Lena: Gibst du mir kurz ein Zeichen, wenn du im Café bist?\nFelix: Klar, ich sage dir Bescheid, sobald ich losgehe.",
       "exampleEn": "Lena: Will you give me a quick ping when you’re at the café?\nFelix: Sure, I’ll let you know as soon as I head out.",
       "anatomy": {
-        "caseGovernanceNote": "„Bescheid sagen“ or „Bescheid geben“ always takes a Dative person („dir“, „euch“, „Ihnen“). Never translate „let you know“ literally as „lassen wissen“ in casual speech.",
+        "caseGovernanceNote": "Literally „I tell you notice,“ using „dir“ (or „euch“ for a group, „Ihnen“ formally) instead of translating „let you know“ word for word.",
         "synonyms": [
           "Ich gebe dir Bescheid.",
           "Ich melde mich bei dir."
@@ -828,7 +828,7 @@
           "Bescheid wissen (to be in the know)",
           "Bescheid geben (to let know)"
         ],
-        "b1ExamTip": "Memorize both sides of this pair: „Ich sage dir Bescheid“ (I’ll let you know) and „Sag mir Bescheid!“ (Let me know!)."
+        "b1ExamTip": "Pair both sides of this everyday duo: „Ich sage dir Bescheid“ (I'll let you know) and „Sag mir Bescheid!“ (Let me know!)."
       }
     },
     {
@@ -866,7 +866,7 @@
       "exampleDe": "Felix: Wir sind schon wieder unterwegs, ich antworte dir in einer ruhigen Minute.\nLena: Alles klar, gar kein Stress!",
       "exampleEn": "Felix: We’re already out and about again, I’ll reply when I have a quiet moment.\nLena: Alright, no stress at all!",
       "anatomy": {
-        "caseGovernanceNote": "„Antworten“ always governs Dative for the person („ich antworte dir“). „In einer ruhigen Minute“ is an idiomatic Dative time expression meaning „when things calm down“.",
+        "caseGovernanceNote": "Saying „in a quiet minute“ is a warm, friendly way to tell someone you're busy right now and want to give their message proper attention later.",
         "synonyms": [
           "Ich melde mich, wenn ich kurz Ruhe habe.",
           "Ich schreibe dir später in Ruhe."
@@ -883,7 +883,7 @@
           "die Ruhe (calm)",
           "antworten (to answer)"
         ],
-        "b1ExamTip": "A super charming, authentic German idiom—much warmer than a blunt „Ich habe keine Zeit“."
+        "b1ExamTip": "Text this instead of a blunt „Ich habe keine Zeit“ when you're at work or out with others and want to reply properly later."
       }
     },
     {
@@ -921,7 +921,7 @@
       "exampleDe": "Felix: Im Zug ist es echt entspannt, ich mache kurz die Augen zu.\nLena: Mach das, Schlaf ist gut für den Kopf!",
       "exampleEn": "Felix: It’s really relaxing on the train, I’m going to close my eyes for a bit.\nLena: Go for it, sleep is good for your brain!",
       "anatomy": {
-        "caseGovernanceNote": "Notice German uses the definite article „die Augen“ (not „meine Augen“) with body parts when the owner is already the subject. „Zumachen“ is a separable verb („ich mache … zu“).",
+        "caseGovernanceNote": "German says „the eyes“ instead of „my eyes“ when you're already talking about yourself, and „zumachen“ splits so „zu“ lands at the end.",
         "synonyms": [
           "Ich mache ein kurzes Nickerchen.",
           "Ich ruhe mich kurz aus."
@@ -938,7 +938,7 @@
           "zumachen (to close)",
           "aufmachen (to open)"
         ],
-        "b1ExamTip": "Germans prefer „kurz die Augen zumachen“ over stiff words like „einen Mittagsschlaf halten“ when chatting casually."
+        "b1ExamTip": "Tell a friend or partner you're „kurz die Augen zumachen“ when you want a quick power nap on the sofa or train."
       }
     },
     {
@@ -976,7 +976,7 @@
       "exampleDe": "Felix: Ich würde gerne weiter schreiben, aber mir fallen die Augen zu.\nLena: Natürlich, schlaf gut!",
       "exampleEn": "Felix: I’d love to keep texting, but I can barely keep my eyes open.\nLena: Of course, sleep well!",
       "anatomy": {
-        "caseGovernanceNote": "Literally „To me, the eyes fall shut“. The subject is plural „die Augen“ (so the verb is „fallen“), while the tired person is in the Dative („mir“).",
+        "caseGovernanceNote": "Literally „to-me fall the eyes shut“—in German you start with „mir“ instead of „my eyes“ to tell a friend late at night that you're getting sleepy.",
         "synonyms": [
           "Ich bin todmüde.",
           "Ich kann kaum noch die Augen offen halten."
@@ -993,7 +993,7 @@
           "das Auge (eye)",
           "einschlafen (to fall asleep)"
         ],
-        "b1ExamTip": "Put „Mir“ in Position 1 to sound super natural—this Dative pattern also powers „Mir ist kalt“ and „Mir gefällt das“."
+        "b1ExamTip": "Use this natural late-night signal when hanging out or texting so friends know you're ready to wrap up and sleep."
       }
     },
     {
@@ -1031,7 +1031,7 @@
       "exampleDe": "Felix: Wir sind endlich im Hotel und haben den Anschluss gerade so geschafft!\nLena: Zum Glück! Dann ruh dich schön aus.",
       "exampleEn": "Felix: We’re finally at the hotel and we just barely caught our connection!\nLena: Thank goodness! Get some good rest then.",
       "anatomy": {
-        "caseGovernanceNote": "„Sich ausruhen“ is both reflexive (Accusative „dich“) and separable („aus-“ goes to the end). Here „schön“ doesn’t mean „pretty“—it means „properly / nicely / thoroughly“.",
+        "caseGovernanceNote": "Here „schön“ doesn't mean „pretty“—it adds a caring „nicely / properly“ feel, while „aus-“ splits off to the end when telling a tired friend to rest.",
         "synonyms": [
           "Erhol dich gut!",
           "Schlaf dich richtig aus!"
@@ -1048,7 +1048,7 @@
           "die Ruhe (rest / quiet)",
           "erholsam (restful)"
         ],
-        "b1ExamTip": "Notice the warm filler „schön“ in imperatives: „Schlaf schön!“, „Ruh dich schön aus!“, „Feier schön!“."
+        "b1ExamTip": "Sprinkle „schön“ into warm send-offs like „Schlaf schön!“, „Ruh dich schön aus!“, or „Feier schön!“ with friends and family."
       }
     },
     {
@@ -1086,7 +1086,7 @@
       "exampleDe": "Lena: Viel Spaß heute Abend und bis später!\nFelix: Danke, dir auch einen schönen Abend!",
       "exampleEn": "Lena: Have fun tonight and talk later!\nFelix: Thanks, have a lovely evening too!",
       "anatomy": {
-        "caseGovernanceNote": "Even though „Ich wünsche“ is omitted, the grammar remains: „dir“ (Dative) + „einen schönen Abend“ (Accusative masculine). Same pattern for „Schönes Wochenende!“ (neuter) and „Gute Nacht!“ (feminine).",
+        "caseGovernanceNote": "Even though „Ich wünsche“ (I wish) is left unsaid, the phrasing stays „dir“ (to you) plus „einen schönen Abend“ as a friendly sign-off.",
         "synonyms": [
           "Schönen Abend dir noch!",
           "Einen schönen Abend noch!"
@@ -1103,7 +1103,7 @@
           "schön (nice / lovely)",
           "wünschen (to wish)"
         ],
-        "b1ExamTip": "Always use „einen schönen“ (Accusative) for masculine times of day: „einen schönen Tag“, „einen schönen Abend“."
+        "b1ExamTip": "Reply with „Dir auch einen schönen Tag!“ or „Dir auch einen schönen Abend!“ whenever someone wishes you a good day or evening."
       }
     },
     {
@@ -1141,7 +1141,7 @@
       "exampleDe": "Lena: Die Schriftzeichen hast du ja gar nicht mal so schlecht hinbekommen!\nFelix: „Gar nicht so schlecht“ klingt aber auch nicht nach einem riesigen Lob!",
       "exampleEn": "Lena: You actually got the calligraphy looking not bad at all!\nFelix: “Not that bad” doesn’t exactly sound like huge praise though!",
       "anatomy": {
-        "caseGovernanceNote": "Understatement is huge in German: „nicht schlecht“ or „gar nicht mal so schlecht“ is genuinely positive praise—often delivered with a playful grin.",
+        "caseGovernanceNote": "Germans love modest understatement—saying something is „not even that bad“ is actually genuine, cheerful praise for food, a photo, or a result.",
         "synonyms": [
           "Echt nicht schlecht!",
           "Ziemlich gut!",
@@ -1159,7 +1159,7 @@
           "gar nicht (not at all)",
           "einmal / mal (even / just)"
         ],
-        "b1ExamTip": "Don’t take „gar nicht mal so schlecht“ as criticism—in German everyday culture, it often means „surprisingly good!“."
+        "b1ExamTip": "Don't worry if a German friend reacts with „Gar nicht mal so schlecht!“—in everyday banter it's a sincere compliment."
       }
     },
     {
@@ -1197,7 +1197,7 @@
       "exampleDe": "Lena: Na gut, deine Vase ist zumindest halbwegs niedlich.\nFelix: Das reicht mir völlig!",
       "exampleEn": "Lena: Alright, your vase is at least somewhat cute.\nFelix: That’s plenty good enough for me!",
       "anatomy": {
-        "caseGovernanceNote": "„Reichen“ takes a Dative person („mir“ = for me). Watch the intonation: warm tone means „I’m happy with that“, whereas an angry „Jetzt reicht es mir!“ means „I’ve had enough!“.",
+        "caseGovernanceNote": "Using „mir“ means „for me“—said warmly at dinner it politely turns down seconds, though an angry „Jetzt reicht es mir!“ means „I've had enough!“",
         "synonyms": [
           "Das genügt mir.",
           "Damit bin ich zufrieden."
@@ -1215,7 +1215,7 @@
           "ausreichen (to suffice)",
           "ausreichend (sufficient)"
         ],
-        "b1ExamTip": "Super handy at the dinner table: „Danke, das reicht mir!“ politely says you have enough food or drink."
+        "b1ExamTip": "Say „Danke, das reicht mir!“ with a smile at the dinner table or café when your plate or glass is already full enough."
       }
     },
     {
@@ -1253,7 +1253,7 @@
       "exampleDe": "Felix: Bei meinen bescheidenen Malkünsten gebe ich mich schnell zufrieden.\nLena: Haha, gut zu wissen!",
       "exampleEn": "Felix: Given my modest painting skills, I’m easily satisfied.\nLena: Haha, good to know!",
       "anatomy": {
-        "caseGovernanceNote": "Fixed infinitive expression: „gut zu wissen“ (good to know). You can also expand it with „dass“: „Gut zu wissen, dass der Zug Verspätung hat.“",
+        "caseGovernanceNote": "A quick, natural reaction when someone shares a helpful tip or schedule update; you can also add details with „dass“ right after.",
         "synonyms": [
           "Danke für den Tipp!",
           "Merke ich mir!"
@@ -1270,7 +1270,7 @@
           "das Wissen (knowledge)",
           "bewusst (conscious)"
         ],
-        "b1ExamTip": "One of the easiest conversation glue phrases—gives you an instant, natural reaction while keeping the chat moving."
+        "b1ExamTip": "Use „Gut zu wissen!“ to acknowledge new info smoothly before asking a follow-up question or wrapping up a topic."
       }
     },
     {
@@ -1308,7 +1308,7 @@
       "exampleDe": "Lena: Spontan entstehen doch immer die besten Erinnerungen!\nFelix: Da hast du auf jeden Fall recht.",
       "exampleEn": "Lena: The best memories always happen spontaneously!\nFelix: You’re definitely right about that.",
       "anatomy": {
-        "caseGovernanceNote": "In German you „have right“ („recht haben“, never „recht sein“!). „Auf jeden Fall“ (masculine Accusative) means „definitely / in any case“.",
+        "caseGovernanceNote": "In German you „have right“ („recht haben“) rather than „are right,“ and starting with „Da“ points straight back to what your friend just said.",
         "synonyms": [
           "Das stimmt absolut!",
           "Du hast völlig recht!"
@@ -1327,7 +1327,7 @@
           "der Fall (case)",
           "auf keinen Fall (no way)"
         ],
-        "b1ExamTip": "Great dinner-table reflex: starting with „Da hast du…“ refers right back to what your friend just said."
+        "b1ExamTip": "Drop this in around the dinner table whenever a friend makes a solid point you completely agree with."
       }
     },
     {
@@ -1365,7 +1365,7 @@
       "exampleDe": "Felix: Das eine schließt das andere zum Glück nicht aus – nur der Platz im Rucksack ist knapp.\nLena: Auch wahr!",
       "exampleEn": "Felix: Luckily one doesn’t rule out the other—it’s just the space in my backpack that’s tight.\nLena: Fair point!",
       "anatomy": {
-        "caseGovernanceNote": "A classic spoken ellipsis dropping „Das ist“. Germans also love the slight expansion „Das ist auch wieder wahr“ („Actually, that’s true too“).",
+        "caseGovernanceNote": "A breezy two-word shortcut for „Das ist auch wahr,“ often stretched to „Das ist auch wieder wahr“ when a friend brings up a good counterpoint.",
         "synonyms": [
           "Stimmt auch wieder.",
           "Da ist was dran.",
@@ -1383,7 +1383,7 @@
           "die Wahrheit (truth)",
           "wahrscheinlich (probably)"
         ],
-        "b1ExamTip": "Active listening cue: dropping a quick „Auch wahr!“ shows you’re genuinely following a friend’s story."
+        "b1ExamTip": "Toss in a quick „Auch wahr!“ while listening to a friend's story to show you're engaged and see their point."
       }
     },
     {
@@ -1421,7 +1421,7 @@
       "exampleDe": "Felix: Irgendwie hat es mir mehr Spaß gemacht, selbst Fußball zu spielen als zuzuschauen.\nLena: Verständlich!",
       "exampleEn": "Felix: Somehow I had more fun playing soccer myself than watching it.\nLena: Totally understandable!",
       "anatomy": {
-        "caseGovernanceNote": "Derived from „verstehen“ (to understand) + „-lich“ (-able). Can stand alone as a one-word empathy reaction or open a clause: „Verständlich, dass …“.",
+        "caseGovernanceNote": "Built from „verstehen“ (to understand), this warm one-word reply validates how someone feels or why they made a choice, and can open „Verständlich, dass …“.",
         "synonyms": [
           "Klar, verstehe ich.",
           "Nachvollziehbar!",
@@ -1440,7 +1440,7 @@
           "das Verständnis (understanding)",
           "verständlich (understandable)"
         ],
-        "b1ExamTip": "Quick empathy booster—use „Verständlich!“ whenever someone explains a personal preference or feeling."
+        "b1ExamTip": "Use „Verständlich!“ anytime a friend explains why they're tired, skipping an event, or choosing the cozy option."
       }
     },
     {
@@ -1478,7 +1478,7 @@
       "exampleDe": "Lena: Oh nein, tut mir leid, das habe ich ganz vergessen!\nFelix: Ach, alles gut, ist überhaupt kein Problem.",
       "exampleEn": "Lena: Oh no, I’m sorry, I completely forgot about that!\nFelix: Aw, all good, it’s not a problem at all.",
       "anatomy": {
-        "caseGovernanceNote": "Works both as a statement („Alles gut!“ = No worries!) and as a gentle check-in question („Alles gut bei dir?“ = Everything alright with you?).",
+        "caseGovernanceNote": "Works both as a friendly reassurance („No worries!“) when someone apologizes and as a casual check-in question („Alles gut bei dir?“).",
         "synonyms": [
           "Kein Problem!",
           "Schon gut!",
@@ -1496,7 +1496,7 @@
           "gut (good)",
           "schon gut (never mind / it’s fine)"
         ],
-        "b1ExamTip": "You will hear „Alles gut!“ ten times a day in Germany—for minor bumps, late replies, and friendly check-ins."
+        "b1ExamTip": "Reach for „Alles gut!“ for small bumps, late texts, or minor mix-ups—you'll hear it constantly in Germany."
       }
     },
     {
@@ -1534,7 +1534,7 @@
       "exampleDe": "Felix: Nach der OP war ich leider monatelang raus aus dem Training.\nLena: Oh nein, das wusste ich nicht – ich nehme meine Aussage zurück!",
       "exampleEn": "Felix: After the surgery I was sadly out of training for months.\nLena: Oh no, I didn’t know that—I take that back!",
       "anatomy": {
-        "caseGovernanceNote": "„Zurücknehmen“ is separable („ich nehme … zurück“) and takes an Accusative object („meine Aussage“ or simply „das“: „Ich nehme alles zurück“).",
+        "caseGovernanceNote": "Literally „I take my statement back“—saying „meine Aussage“ sounds playfully dramatic, while „Ich nehme alles zurück“ is the everyday quick version.",
         "synonyms": [
           "Ich nehme alles zurück!",
           "Da habe ich mich geirrt."
@@ -1551,7 +1551,7 @@
           "die Aussage (statement)",
           "aussagen (to state)"
         ],
-        "b1ExamTip": "Using „meine Aussage“ adds a fun, slightly mock-serious tone when you walk back a playful tease."
+        "b1ExamTip": "Pull this out with a grin when a friend proves you wrong or right after you walk back a playful tease."
       }
     },
     {
@@ -1589,7 +1589,7 @@
       "exampleDe": "Lena: Oh je, ich nehme meine Aussage sofort zurück!\nFelix: Du hast doch nichts Schlimmes gesagt, alles gut.",
       "exampleEn": "Lena: Oh dear, I take back what I said right away!\nFelix: You didn’t say anything bad, it’s all good.",
       "anatomy": {
-        "caseGovernanceNote": "Two key A2 patterns in one chunk: (1) After „nichts / etwas / viel“, adjectives become capitalized neuter nouns ending in „-es“ („nichts Schlimmes“, „etwas Gutes“). (2) Modal particle „doch“ gently reassures the listener.",
+        "caseGovernanceNote": "Adding „doch“ gently reassures a friend who worries they spoke out of turn, and „Schlimmes“ gets an „-es“ ending and capital letter after „nichts“.",
         "synonyms": [
           "War doch gar nicht schlimm!",
           "Kein Problem, wirklich!"
@@ -1606,7 +1606,7 @@
           "nichts (nothing)",
           "sagen (to say)"
         ],
-        "b1ExamTip": "Capitalize adjectives after „nichts / etwas / viel“: „nichts Schlimmes“, „etwas Leckeres“, „viel Neues“."
+        "b1ExamTip": "Pair „nichts“, „etwas“, or „viel“ with capitalized „-es“ words like „nichts Schlimmes“, „etwas Leckeres“, or „viel Neues“ in daily chat."
       }
     },
     {
@@ -1644,7 +1644,7 @@
       "exampleDe": "Felix: Du hast doch neulich erzählt, dass du einen jüngeren Bruder hast.\nLena: Ach, stimmt! Dein Gedächtnis ist echt gut.",
       "exampleEn": "Felix: You mentioned the other day that you have a younger brother.\nLena: Oh, right! Your memory is really good.",
       "anatomy": {
-        "caseGovernanceNote": "„Stimmen“ literally means „to be in tune / to match / to be correct“. Saying „Stimmt!“ works both for agreeing with someone AND for sudden realization („Oh right!“).",
+        "caseGovernanceNote": "Literally „that matches / is accurate,“ „Stimmt!“ works equally well when you agree with someone or suddenly remember something you had forgotten.",
         "synonyms": [
           "Genau!",
           "Das stimmt!",
@@ -1664,7 +1664,7 @@
           "zustimmen (to agree)",
           "die Stimme (voice)"
         ],
-        "b1ExamTip": "Try „Ach, stimmt ja!“ when someone reminds you of something you forgot—the „ja“ adds natural „oh of course!“ warmth."
+        "b1ExamTip": "Say „Ach, stimmt ja!“ when someone jogs your memory—adding „ja“ gives it a warm „oh, of course!“ ring."
       }
     },
     {
@@ -1702,7 +1702,7 @@
       "exampleDe": "Felix: Ich habe überhaupt nicht geplant, sondern alles ganz spontan eingepackt.\nLena: Oh Mann, typisch!",
       "exampleEn": "Felix: I didn’t plan at all, I just packed everything totally spontaneously.\nLena: Oh man, typical!",
       "anatomy": {
-        "caseGovernanceNote": "„Oh Mann!“ is gender-neutral in German—said to anyone as an exclamation of playful exasperation or sympathy (just like „Oh man!“). Note the spelling: double „n“ („Mann“).",
+        "caseGovernanceNote": "Said to anyone regardless of who they are as a playful sigh or laugh when something classic happens—just remember the double „n“ in „Mann“.",
         "synonyms": [
           "War ja klar!",
           "Typisch für dich!"
@@ -1719,7 +1719,7 @@
           "untypisch (atypical)",
           "der Typ (type / guy)"
         ],
-        "b1ExamTip": "Add „für + Akkusativ“ when specifying who or what: „Typisch für Felix!“, „Typisch für Montagmorgen!“."
+        "b1ExamTip": "Add „für“ to call out the culprit lovingly, like „Typisch für Felix!“ or „Typisch für Montagmorgen!“."
       }
     },
     {
@@ -1757,7 +1757,7 @@
       "exampleDe": "Felix: „Typisch“ – für wen denn genau?\nLena: Das spreche ich jetzt nicht aus!",
       "exampleEn": "Felix: “Typical”—for whom exactly?\nLena: I’m not going to say that out loud!",
       "anatomy": {
-        "caseGovernanceNote": "Placing „Das“ in Position 1 emphasizes the unspoken thought and triggers subject-verb inversion („spreche ich“). Separable prefix „aus“ lands at the end.",
+        "caseGovernanceNote": "Putting „Das“ first spotlights the unspoken thought right away, while „aus-“ from „aussprechen“ lands at the end during playful teasing.",
         "synonyms": [
           "Das sage ich jetzt lieber nicht.",
           "Kein Kommentar!"
@@ -1774,7 +1774,7 @@
           "die Aussprache (pronunciation)",
           "sprechen (to speak)"
         ],
-        "b1ExamTip": "Great playful comeback when teasing a friend without giving away the punchline."
+        "b1ExamTip": "Use this cheeky comeback when you're teasing a friend and want to hint at the punchline without saying it."
       }
     },
     {
@@ -1812,7 +1812,7 @@
       "exampleDe": "Felix: Kennst du Mia aus dem Sportkurs?\nLena: Hmm, der Name sagt mir leider nichts.",
       "exampleEn": "Felix: Do you know Mia from the sports class?\nLena: Hmm, the name doesn’t ring a bell, sorry.",
       "anatomy": {
-        "caseGovernanceNote": "Idiomatic use of „sagen + Dativ“: „Das sagt mir was“ (That rings a bell) vs. „Das sagt mir nichts“ (That doesn’t ring a bell). Works for people, movies, restaurants, and bands!",
+        "caseGovernanceNote": "Literally „says nothing to-me, unfortunately“—Germans use „sagt mir was“ (rings a bell) or „sagt mir nichts“ for bands, cafés, movies, and names.",
         "synonyms": [
           "Kenne ich leider nicht.",
           "Habe ich noch nie gehört."
@@ -1830,7 +1830,7 @@
           "etwas (something)",
           "nichts (nothing)"
         ],
-        "b1ExamTip": "Essential dinner-table survival phrase whenever friends drop names of bands, cafés, or acquaintances you don’t know."
+        "b1ExamTip": "Keep this handy whenever friends mention a band, restaurant, or acquaintance you've never heard of before."
       }
     },
     {
@@ -1868,7 +1868,7 @@
       "exampleDe": "Felix: „Nicht schlecht“ reicht mir völlig!\nLena: Echt jetzt? Du gibst dich damit schon zufrieden?",
       "exampleEn": "Felix: “Not bad” is plenty for me!\nLena: Seriously? You’re already satisfied with that?",
       "anatomy": {
-        "caseGovernanceNote": "„Sich mit etwas zufrieden geben“ (to settle for / be satisfied with). Notice how turning a statement into a question with rising intonation („Du gibst dich…?“ instead of „Gibst du dich…?“ expresses playful disbelief.",
+        "caseGovernanceNote": "Literally „you give yourself satisfied with-that already?“—keeping the normal sentence flow and raising your voice at the end shows playful disbelief.",
         "synonyms": [
           "Das reicht dir wirklich schon?",
           "Bist du damit echt zufrieden?"
@@ -1885,7 +1885,7 @@
           "die Zufriedenheit (satisfaction)",
           "sich zufrieden geben (to settle for)"
         ],
-        "b1ExamTip": "Rising-intonation questions („Du gehst schon?“, „Du gibst dich damit zufrieden?“) are a huge part of spoken German surprise."
+        "b1ExamTip": "Raise your voice at the end of a statement like „Du gehst schon?“ when you want to sound genuinely surprised or teasing."
       }
     },
     {
@@ -1923,7 +1923,7 @@
       "exampleDe": "Lena: Ich weiß gar nicht mehr genau, warum ich das dachte.\nFelix: Na ja, ist auch egal, du hast ja richtig geraten!",
       "exampleEn": "Lena: I don’t even remember exactly why I thought that.\nFelix: Oh well, doesn’t matter anyway, you guessed right!",
       "anatomy": {
-        "caseGovernanceNote": "Adding „auch“ („Ist auch egal“) softens „egal“ so it sounds lighthearted and breezy rather than dismissive or annoyed.",
+        "caseGovernanceNote": "Tucking „auch“ in front of „egal“ takes away any grumpy edge, turning a flat „doesn't matter“ into a breezy „oh well, no big deal.“",
         "synonyms": [
           "Macht nichts.",
           "Nicht so wichtig.",
@@ -1940,7 +1940,7 @@
           "egal (doesn’t matter)",
           "gleichgültig (indifferent)"
         ],
-        "b1ExamTip": "A plain „Egal.“ can sound blunt, whereas „Na ja, ist auch egal“ keeps the conversation warm and upbeat."
+        "b1ExamTip": "Skip a bare „Egal“—saying „Na ja, ist auch egal“ keeps the mood warm and easygoing when you move on."
       }
     },
     {
@@ -1978,7 +1978,7 @@
       "exampleDe": "Lena: Ich habe mir vorgenommen, das bald mal auszuprobieren.\nFelix: Das klingt richtig gut, sag Bescheid, wie es war!",
       "exampleEn": "Lena: I’ve decided to give it a try sometime soon.\nFelix: That sounds really good, let me know how it went!",
       "anatomy": {
-        "caseGovernanceNote": "In spoken German, „richtig“ before an adjective works just like „really / super“ („richtig gut“, „richtig lecker“, „richtig anstrengend“). Compare „klingen“ and „sich anhören“.",
+        "caseGovernanceNote": "In everyday speech, „richtig“ before a describing word works just like „really“ or „super“ („richtig lecker“, „richtig gut“) when reacting to plans.",
         "synonyms": [
           "Das hört sich super an!",
           "Klingt toll!"
@@ -1996,7 +1996,7 @@
           "der Klang (sound)",
           "sich anhören (to sound like)"
         ],
-        "b1ExamTip": "Use „Das klingt richtig gut!“ or „Klingt nach einem Plan!“ whenever a friend suggests dinner, a trip, or a weekend activity."
+        "b1ExamTip": "React with „Das klingt richtig gut!“ or „Klingt nach einem Plan!“ whenever someone pitches dinner, drinks, or a weekend trip."
       }
     },
     {
@@ -2034,7 +2034,7 @@
       "exampleDe": "Lena: Wie war es denn auf der Feier gestern?\nFelix: Echt schön! Ich habe viele nette neue Leute kennengelernt.",
       "exampleEn": "Lena: So how was the party yesterday?\nFelix: Really nice! I met lots of great new people.",
       "anatomy": {
-        "caseGovernanceNote": "Modal particle „denn“ in questions turns a bare interrogation („Wie war es?“) into warm, genuine curiosity („So how was it?“). Always use Präteritum „war“ for „sein“ in spoken past tense.",
+        "caseGovernanceNote": "Slipping „denn“ into the question turns a plain „How was it?“ into warm, genuine curiosity when catching up with a friend, using „war“ for „was“.",
         "synonyms": [
           "Wie hat es dir gefallen?",
           "Erzähl mal, wie es war!"
@@ -2051,7 +2051,7 @@
           "war (was)",
           "denn (modal particle in questions)"
         ],
-        "b1ExamTip": "Sprinkle „denn“ into W-questions („Wie war es denn?“, „Wo warst du denn?“) to immediately sound warm and conversational."
+        "b1ExamTip": "Add „denn“ to everyday questions like „Wie war es denn?“ or „Wo warst du denn?“ to sound friendly instead of nosy."
       }
     },
     {
@@ -2089,7 +2089,7 @@
       "exampleDe": "Lena: Wie lange brauchst du nach Hause?\nFelix: Ungefähr eine Stunde, je nachdem, wann ich losfahre.",
       "exampleEn": "Lena: How long does it take you to get home?\nFelix: About an hour, depending on when I head out.",
       "anatomy": {
-        "caseGovernanceNote": "In German, a person „needs“ travel time („Ich brauche eine Stunde“), whereas an event or trip „lasts“ („Die Fahrt dauert eine Stunde“). Use „nach Hause“ for movement toward home.",
+        "caseGovernanceNote": "In German, a person „needs“ travel time („Ich brauche eine Stunde“), while the trip itself „lasts“ („Es dauert eine Stunde“), heading „nach Hause“.",
         "synonyms": [
           "Wie lange dauert die Fahrt?",
           "Wie weit hast du es nach Hause?"
@@ -2106,7 +2106,7 @@
           "dauern (to last)",
           "nach Hause (homeward)"
         ],
-        "b1ExamTip": "Avoid saying „Es nimmt mir eine Stunde“—always use „Ich brauche eine Stunde“ or „Es dauert eine Stunde“."
+        "b1ExamTip": "Don't translate „it takes me an hour“ literally—say „Ich brauche eine Stunde“ for yourself or „Es dauert eine Stunde“ for the trip."
       }
     },
     {
@@ -2144,7 +2144,7 @@
       "exampleDe": "Lena: Ich wollte noch fragen: Wann geht es eigentlich los?\nFelix: Schon heute früh – wir sind gerade über die Grenze gefahren!",
       "exampleEn": "Lena: I still meant to ask: when do you actually head out?\nFelix: Early this morning already—we just crossed the border!",
       "anatomy": {
-        "caseGovernanceNote": "„Losgehen“ (separable) means „to start / to head off“. Modal particle „eigentlich“ („actually / by the way“) introduces a curious side question smoothly.",
+        "caseGovernanceNote": "„Losgehen“ splits with „los“ at the end to mean starting or heading off, and „eigentlich“ („actually / by the way“) keeps the question casual.",
         "synonyms": [
           "Wann fahrt ihr los?",
           "Wann fängt es an?"
@@ -2161,7 +2161,7 @@
           "losfahren (to drive off)",
           "eigentlich (actually)"
         ],
-        "b1ExamTip": "„Es geht los!“ works for everything: trips, concerts, movies, dinners, and games."
+        "b1ExamTip": "Ask „Wann geht's los?“ for almost anything—trains, road trips, concerts, dinners, or movie nights."
       }
     },
     {
@@ -2199,7 +2199,7 @@
       "exampleDe": "Lena: Ihr seid ja schon in den Niederlanden! Was ist alles geplant?\nFelix: So richtig noch gar nichts, wir machen das eher spontan.",
       "exampleEn": "Lena: You’re already in the Netherlands! What all is planned?\nFelix: Nothing set in stone yet, we’re mostly playing it by ear.",
       "anatomy": {
-        "caseGovernanceNote": "Adding „alles“ to „Was …?“ („Was ist alles geplant?“, „Was hast du alles gekauft?“) invites a full list of highlights rather than just one thing.",
+        "caseGovernanceNote": "Dropping „alles“ after „Was“ invites the whole lineup of plans rather than a single answer, just like „all“ in „What all did you do?“",
         "synonyms": [
           "Was habt ihr alles vor?",
           "Was steht auf dem Plan?"
@@ -2216,7 +2216,7 @@
           "der Plan (plan)",
           "geplant (planned)"
         ],
-        "b1ExamTip": "Great open-ended question to keep someone talking about their trip, birthday, or weekend!"
+        "b1ExamTip": "Ask this open-ended question when a friend mentions a trip, birthday, or weekend away and you want all the details."
       }
     },
     {
@@ -2254,7 +2254,7 @@
       "exampleDe": "Lena: Habt ihr schon einen festen Zeitplan für Amsterdam?\nFelix: Nein, wir machen das eher spontan und lassen uns treiben.",
       "exampleEn": "Lena: Do you already have a fixed schedule for Amsterdam?\nFelix: No, we’re mostly playing it by ear and going with the flow.",
       "anatomy": {
-        "caseGovernanceNote": "„Eher“ is a high-frequency German softener meaning „more / rather / tending toward“ („eher spontan“, „eher ruhig“, „eher schlecht“).",
+        "caseGovernanceNote": "„Eher“ gently leans an answer in one direction („more like / pretty / rather“), making it a relaxed way to describe flexible plans.",
         "synonyms": [
           "Wir entscheiden das spontan.",
           "Wir schauen einfach vor Ort."
@@ -2271,7 +2271,7 @@
           "die Spontaneität (spontaneity)",
           "eher (rather)"
         ],
-        "b1ExamTip": "Pair „Wir machen das eher spontan“ with „Mal schauen, was wird“ for an effortless A2 conversation combo."
+        "b1ExamTip": "Pair „Wir machen das eher spontan“ with „Mal schauen, was wird“ when friends ask about weekend plans you haven't locked in yet."
       }
     },
     {
@@ -2309,7 +2309,7 @@
       "exampleDe": "Felix: Wir müssen uns an keinen Zeitplan halten – mal schauen, was wird!\nLena: Das klingt nach einem richtig entspannten Urlaub.",
       "exampleEn": "Felix: We don’t have to stick to any timetable—let’s see how it goes!\nLena: That sounds like a really relaxing vacation.",
       "anatomy": {
-        "caseGovernanceNote": "„Mal schauen“ (or „Mal sehen“) literally means „just have a look“, functioning as „Let’s see“. You can plug any question word after it: „Mal schauen, was es in der Markthalle gibt.“",
+        "caseGovernanceNote": "Literally „just look, what becomes,“ „Mal schauen“ (or „Mal sehen“) works like „let's see,“ letting you tack on any question word afterward.",
         "synonyms": [
           "Mal sehen!",
           "Schauen wir mal!",
@@ -2327,7 +2327,7 @@
           "sehen (to see)",
           "werden (to become / turn out)"
         ],
-        "b1ExamTip": "Saying „Mal schauen!“ is the ultimate relaxed German bridge when you don’t want to commit to an exact answer yet."
+        "b1ExamTip": "Use „Mal schauen!“ as an easy, relaxed placeholder whenever you aren't ready to lock in an exact plan or answer."
       }
     },
     {
@@ -2365,7 +2365,7 @@
       "exampleDe": "Lena: Bist du eigentlich schnell zufrieden oder eher anspruchsvoll?\nFelix: Es kommt immer darauf an, worum es geht.",
       "exampleEn": "Lena: Are you usually easily pleased or pretty picky?\nFelix: It always depends on what it’s about.",
       "anatomy": {
-        "caseGovernanceNote": "Separable verb „ankommen auf + Akkusativ“. When followed by a question clause („wie“, „ob“, „worum“), „auf“ fuses into „darauf“, and the verb in the second clause moves to the end.",
+        "caseGovernanceNote": "Literally „it comes always thereon on“—„darauf“ stands in for „on that,“ and if you add what it depends on („wie“, „ob“), the action word moves to the end.",
         "synonyms": [
           "Das hängt davon ab.",
           "Je nachdem!"
@@ -2382,7 +2382,7 @@
           "darauf (on that)",
           "je nachdem (depending on)"
         ],
-        "b1ExamTip": "Buys you instant thinking time in any German conversation when a yes/no question needs nuance."
+        "b1ExamTip": "Say „Es kommt darauf an“ to buy yourself a natural pause when a yes-or-no question needs a bit more context."
       }
     },
     {
@@ -2420,7 +2420,7 @@
       "exampleDe": "Felix: Wir sind im Hotel – wir haben den Umstieg gerade so geschafft!\nLena: Zum Glück, das war ja richtig knapp!",
       "exampleEn": "Felix: We’re at the hotel—we just barely made the train connection!\nLena: Thank goodness, that was super close!",
       "anatomy": {
-        "caseGovernanceNote": "„Gerade so“ means „just barely / by the skin of our teeth“. „Etwas schaffen“ (Perfekt: „hat geschafft“) is the go-to A2 verb for succeeding, catching trains, or finishing tasks.",
+        "caseGovernanceNote": "„Gerade so“ means „just barely / by the skin of our teeth,“ and „geschafft“ is the everyday word for pulling something off or catching a train.",
         "synonyms": [
           "Das war ganz knapp!",
           "Gerade noch rechtzeitig!"
@@ -2437,7 +2437,7 @@
           "gerade so (just barely)",
           "der Umstieg (transfer)"
         ],
-        "b1ExamTip": "Every train story in Germany needs „Wir haben es gerade so geschafft!“—instant relatable storytelling."
+        "b1ExamTip": "Pull out „Wir haben es gerade so geschafft!“ whenever you sprint onto a platform or finish a tight deadline just in time."
       }
     },
     {
@@ -2475,7 +2475,7 @@
       "exampleDe": "Felix: Hoffentlich klappt der Umstieg mit vier Minuten!\nLena: Viel Glück, wird schon passen!",
       "exampleEn": "Felix: Hopefully the four-minute transfer works out!\nLena: Good luck, it’ll work out fine!",
       "anatomy": {
-        "caseGovernanceNote": "Here „schon“ is NOT „already“—it is a reassuring modal particle meaning „don’t worry, it will turn out okay“! Same magic in „Das wird schon klappen“ and „Das wird schon wieder“.",
+        "caseGovernanceNote": "Here „schon“ doesn't mean „already“—it's a cozy, reassuring word meaning „don't worry, it'll turn out fine,“ often shortened to „Passt schon!“.",
         "synonyms": [
           "Das klappt schon!",
           "Mach dir keine Sorgen!"
@@ -2493,7 +2493,7 @@
           "schon (reassuring particle)",
           "klappen (to work out)"
         ],
-        "b1ExamTip": "Learn the „schon“ comfort trio: „Passt schon!“ (It’s fine), „Wird schon passen!“ (It’ll work out), „Das wird schon wieder!“ (Things will bounce back)."
+        "b1ExamTip": "Keep this soothing trio ready for worried friends: „Passt schon!“, „Wird schon passen!“, and „Das wird schon wieder!“."
       }
     },
     {
@@ -2531,7 +2531,7 @@
       "exampleDe": "Lena: Wie viele Tage bleibt ihr dort, bevor es weiter nach Ägypten geht?\nFelix: Ich bin mit Jonas bis zum siebenundzwanzigsten hier.",
       "exampleEn": "Lena: How many days are you staying there before heading on to Egypt?\nFelix: I’m here with Jonas until the twenty-seventh.",
       "anatomy": {
-        "caseGovernanceNote": "„Wie viele“ takes a plural countable noun („Wie viele Tage / Wochen“). Compare uncountable „Wie viel Zeit“. Note that „bleiben“ uses „ihr bleibt“ for addressing friends.",
+        "caseGovernanceNote": "Use „Wie viele“ for things you can count like days or weeks (versus „Wie viel“ for „Zeit“), and „bleibt“ when asking a group of friends („ihr“).",
         "synonyms": [
           "Wie lange bleibt ihr?",
           "Bis wann seid ihr dort?"
@@ -2548,7 +2548,7 @@
           "der Tag, -e (day)",
           "der Aufenthalt (stay)"
         ],
-        "b1ExamTip": "Easy A1 small-talk follow-up whenever someone mentions a trip or visiting family."
+        "b1ExamTip": "Ask this simple follow-up whenever someone mentions a vacation, city break, or family visit."
       }
     },
     {
@@ -2586,7 +2586,7 @@
       "exampleDe": "Lena: Seid ihr schon im Hotel angekommen?\nFelix: Noch nicht, es dauert noch eine Stunde bis Amsterdam.",
       "exampleEn": "Lena: Have you arrived at the hotel yet?\nFelix: Not yet, it’s still another hour to Amsterdam.",
       "anatomy": {
-        "caseGovernanceNote": "„Noch“ before a time span means „another / left to go“ („noch zehn Minuten“, „noch eine Stunde“). „Dauern“ takes the Accusative feminine „eine Stunde“.",
+        "caseGovernanceNote": "Before a length of time, „noch“ means „another / left to go,“ while „dauern“ describes how long the wait or journey takes.",
         "synonyms": [
           "In einer Stunde sind wir da.",
           "Wir fahren noch eine Stunde."
@@ -2603,7 +2603,7 @@
           "die Dauer (duration)",
           "die Stunde (hour)"
         ],
-        "b1ExamTip": "Swap in any duration: „Es dauert noch zehn Minuten“, „Es dauert noch eine halbe Stunde“."
+        "b1ExamTip": "Swap in any timeframe to update friends on your ETA, like „Es dauert noch zehn Minuten“ or „noch eine halbe Stunde“."
       }
     },
     {
@@ -2641,7 +2641,7 @@
       "exampleDe": "Lena: Bist du noch unterwegs oder schon wieder im Hotel?\nFelix: Wir sind wieder zurück, ich habe gerade erst mal geduscht.",
       "exampleEn": "Lena: Are you still out and about or already back at the hotel?\nFelix: We’re back again, I just took a shower first.",
       "anatomy": {
-        "caseGovernanceNote": "„Unterwegs“ is an invariable adverb covering both „in transit / on the way“ AND „out and about doing errands or sightseeing“.",
+        "caseGovernanceNote": "„Unterwegs“ covers both „on the way / in transit“ and „out running errands or exploring,“ making it a versatile check-in text for friends.",
         "synonyms": [
           "Bist du noch draußen?",
           "Bist du auf dem Weg?"
@@ -2657,7 +2657,7 @@
           "unterwegs (on the way / out)",
           "der Weg (way / path)"
         ],
-        "b1ExamTip": "„Ich bin schon unterwegs!“ is the classic phrase to send when heading to meet friends at a restaurant."
+        "b1ExamTip": "Reply with „Ich bin schon unterwegs!“ as you head out the door to meet friends at a restaurant or café."
       }
     },
     {
@@ -2695,7 +2695,7 @@
       "exampleDe": "Felix: Wir waren den ganzen Tag draußen und haben viele Enten am Kanal gesehen.\nLena: Wie schön! Nach so viel Laufen bist du bestimmt müde.",
       "exampleEn": "Felix: We were outside all day and saw lots of ducks by the canal.\nLena: How lovely! After so much walking you must be tired.",
       "anatomy": {
-        "caseGovernanceNote": "Time duration without a preposition ALWAYS takes the Accusative: masculine „der ganze Tag“ → „den ganzen Tag“, „den ganzen Abend“, „die ganze Woche“.",
+        "caseGovernanceNote": "Time stretches like „all day“ or „all evening“ take „den ganzen“ („den ganzen Tag“, „den ganzen Abend“), while „die ganze Woche“ works for „all week“.",
         "synonyms": [
           "Wir waren von morgens bis abends unterwegs."
         ],
@@ -2711,7 +2711,7 @@
           "drinnen (inside)",
           "der Tag (day)"
         ],
-        "b1ExamTip": "Memorize „den ganzen Tag“ (Accusative masculine) as one fixed rhythm block—you’ll use it constantly when recounting your day."
+        "b1ExamTip": "Lock in „den ganzen Tag“ as one smooth chunk—you'll reach for it constantly when recapping hikes, trips, or busy Saturdays."
       }
     },
     {
@@ -2749,7 +2749,7 @@
       "exampleDe": "Felix: Wir sind heute dreißigtausend Schritte gelaufen – ich bin so durch heute!\nLena: Verständlich, dass man danach richtig kaputt ist.",
       "exampleEn": "Felix: We walked thirty thousand steps today—I’m completely wiped out today!\nLena: Totally understandable to be dead tired after that.",
       "anatomy": {
-        "caseGovernanceNote": "In casual German, „durch sein“ or „kaputt sein“ means „to be totally drained / exhausted“ (both physically and mentally). Notice „heute“ placed at the end for spoken emphasis.",
+        "caseGovernanceNote": "In casual German, „durch sein“ (literally „to be through“) or „kaputt sein“ means you're totally drained mentally or physically, with „heute“ tacked on for punch.",
         "synonyms": [
           "Ich bin richtig kaputt.",
           "Ich bin völlig platt.",
@@ -2768,7 +2768,7 @@
           "kaputt (broken / exhausted)",
           "erschöpft (exhausted)"
         ],
-        "b1ExamTip": "Hearing „Ich bin so durch“ or „Ich bin voll kaputt“ from German friends just means they’re exhausted, not broken!"
+        "b1ExamTip": "If a German friend sighs „Ich bin so durch“ or „Ich bin voll kaputt,“ they just mean they're exhausted—not broken!"
       }
     },
     {
@@ -2806,7 +2806,7 @@
       "exampleDe": "Felix: Vielleicht bringe ich dir ja etwas Leckeres mit!\nLena: Oh, wie lieb – aber genieß einfach deinen Urlaub!",
       "exampleEn": "Felix: Maybe I’ll bring you back something tasty!\nLena: Oh, how sweet—just enjoy your vacation though!",
       "anatomy": {
-        "caseGovernanceNote": "„Genießen“ takes an Accusative object („deinen Urlaub“, „das Wetter“, „das Leben“). Modal particle „einfach“ („just / simply“) takes off any pressure.",
+        "caseGovernanceNote": "Telling one friend directly uses „Genieß“ followed by „deinen Urlaub,“ while „einfach“ („just / simply“) takes off any pressure so they can truly relax.",
         "synonyms": [
           "Hab eine tolle Zeit!",
           "Lass es dir gut gehen!"
@@ -2823,7 +2823,7 @@
           "der Genuss (enjoyment)",
           "der Urlaub (vacation)"
         ],
-        "b1ExamTip": "Works for any occasion by swapping the noun: „Genieß einfach das Wochenende!“, „Genieß einfach den Abend!“."
+        "b1ExamTip": "Swap the last word for any occasion: „Genieß einfach das Wochenende!“ or „Genieß einfach den Abend!“."
       }
     },
     {
@@ -2861,7 +2861,7 @@
       "exampleDe": "Lena: Was macht ihr heute Abend noch im Hotel?\nFelix: Ich habe schon alles gepackt, denn morgen geht es weiter.",
       "exampleEn": "Lena: What else are you doing at the hotel tonight?\nFelix: I’ve already packed everything, because tomorrow we’re heading on.",
       "anatomy": {
-        "caseGovernanceNote": "„Weitergehen“ is separable in a main clause („Morgen geht es weiter“), and joins back together at the end of a „weil“ subordinate clause („weil es morgen weitergeht“).",
+        "caseGovernanceNote": "When starting with „Morgen,“ „weitergehen“ splits so „geht“ comes right after „Morgen“ and „weiter“ lands at the end, though after „weil“ it rejoins as „weitergeht“.",
         "synonyms": [
           "Morgen fahren wir weiter.",
           "Morgen steht die nächste Etappe an."
@@ -2878,7 +2878,7 @@
           "weiterfahren (to drive on)",
           "weiter (further)"
         ],
-        "b1ExamTip": "Notice the difference in word order: „denn morgen geht es weiter“ (Position 0) vs. „weil es morgen weitergeht“ (verb at the end)."
+        "b1ExamTip": "Use this quick update on multi-day trips or projects to let friends know you're pausing for today and picking back up tomorrow."
       }
     },
     {
@@ -2916,7 +2916,7 @@
       "exampleDe": "Felix: Was hast du heute so gemacht?\nLena: Wieder gelernt, und jetzt bin ich bei Freunden.",
       "exampleEn": "Felix: What have you been up to today?\nLena: Studied again, and now I’m over at my friends’ place.",
       "anatomy": {
-        "caseGovernanceNote": "The little word „so“ in „Was hast du heute so gemacht?“ or „Was machst du am Wochenende so?“ makes casual questions sound relaxed and open-ended, just like English „up to“.",
+        "caseGovernanceNote": "Slipping in „so“ softens a plain „What did you do?“ into a relaxed, open-ended „What have you been up to?“ when chatting with friends.",
         "synonyms": [
           "Wie war dein Tag?",
           "Was stand heute bei dir an?"
@@ -2933,7 +2933,7 @@
           "heute (today)",
           "so (casual filler)"
         ],
-        "b1ExamTip": "Adding „so“ to everyday questions („Was machst du so?“, „Was hörst du so für Musik?“) is a hallmark of natural spoken German."
+        "b1ExamTip": "Drop „so“ into casual questions like „Was machst du am Wochenende so?“ or „Was hörst du so für Musik?“ to sound effortless."
       }
     },
     {
@@ -2971,7 +2971,7 @@
       "exampleDe": "Felix: Wir waren in der Markthalle essen. Was gab es bei dir zu essen?\nLena: Bei mir gab es heute leckere Gemüsesuppe.",
       "exampleEn": "Felix: We ate at the market hall. What did you have to eat?\nLena: I had tasty vegetable soup today.",
       "anatomy": {
-        "caseGovernanceNote": "Germans constantly use „es gibt / es gab“ for meals: „Was gibt es heute?“ (What’s for dinner?), „Bei uns gab es Pizza“ (We had pizza). Much more idiomatic than „Was hast du gehabt?“.",
+        "caseGovernanceNote": "Literally „what gave it at yours to eat?“—Germans naturally use „es gibt / es gab“ for meals („Bei uns gab es Pizza“) instead of „hatten“.",
         "synonyms": [
           "Was hast du heute gegessen?",
           "Was hast du gekocht?"
@@ -2988,7 +2988,7 @@
           "essen (to eat)",
           "das Essen (food / meal)"
         ],
-        "b1ExamTip": "Use „Bei uns gab es …“ instead of „Wir hatten …“ when talking about meals—native speakers use it all the time!"
+        "b1ExamTip": "Say „Bei uns gab es …“ instead of „Wir hatten …“ when telling friends what you cooked or ordered for dinner."
       }
     },
     {
@@ -3026,7 +3026,7 @@
       "exampleDe": "Lena: Erzähl mal, was ihr gegessen habt!\nFelix: Wir waren georgisch essen, mit warmem Käsebrot und Butter.",
       "exampleEn": "Lena: Tell me what you guys ate!\nFelix: We went for Georgian food, with warm cheese bread and butter.",
       "anatomy": {
-        "caseGovernanceNote": "„Erzähl mal!“ is a friendly, inviting imperative—„mal“ removes any bossy tone. In the following „was“-clause, the conjugated auxiliary „habt“ moves to the very end.",
+        "caseGovernanceNote": "Adding „mal“ turns „Tell me!“ into a warm, eager invitation with zero bossiness, while „was“ sends „habt“ to the very end.",
         "synonyms": [
           "Schieß los!",
           "Was habt ihr denn probiert?"
@@ -3043,7 +3043,7 @@
           "die Erzählung (story)",
           "mal (friendly particle)"
         ],
-        "b1ExamTip": "„Erzähl mal!“ is one of the warmest conversation openers in German—it signals you actually want to hear the whole story."
+        "b1ExamTip": "Open a catch-up chat with „Erzähl mal!“—it shows friends you genuinely want to hear the whole story."
       }
     },
     {
@@ -3081,7 +3081,7 @@
       "exampleDe": "Felix: Wir holen uns jetzt erst mal etwas Warmes in der Markthalle.\nLena: Gönnt euch! Das habt ihr euch verdient.",
       "exampleEn": "Felix: We’re going to grab something warm at the market hall first.\nLena: Treat yourselves! You’ve earned it.",
       "anatomy": {
-        "caseGovernanceNote": "„Sich etwas gönnen“ means „to treat oneself to something nice“ (Dative reflexive: „ich gönne mir ein Eis“, „gönn dir!“, „gönnt euch!“). Used enthusiastically when friends are enjoying food, rest, or travel.",
+        "caseGovernanceNote": "From „sich etwas gönnen“ (to treat yourself to something nice), friends cheer „Gönnt euch!“ when someone is enjoying good food, rest, or a getaway.",
         "synonyms": [
           "Lasst es euch schmecken!",
           "Genießt es!",
@@ -3098,7 +3098,7 @@
           "gönnen (to treat / not begrudge)",
           "sich etwas gönnen (to treat oneself)"
         ],
-        "b1ExamTip": "Say „Gönn dir!“ to one friend and „Gönnt euch!“ to two or more—Germans love hearing learners use this naturally."
+        "b1ExamTip": "Say „Gönn dir!“ to one friend and „Gönnt euch!“ to two or more—Germans love hearing learners drop this naturally."
       }
     },
     {
@@ -3136,7 +3136,7 @@
       "exampleDe": "Lena: Zwei Wochen ohne Trainingsplan sind doch völlig in Ordnung!\nFelix: Ja, denke ich auch – einfach mal abschalten.",
       "exampleEn": "Lena: Two weeks without a workout plan is totally fine!\nFelix: Yeah, I think so too—just switch off for a bit.",
       "anatomy": {
-        "caseGovernanceNote": "Literally „to turn off (a device)“, „abschalten“ is the everyday German verb for mentally unplugging from work, exams, or stress. „Einfach mal“ adds a relaxed „just for once“ vibe.",
+        "caseGovernanceNote": "Literally „to switch off“ like a machine, „abschalten“ is the everyday way to talk about unplugging your brain from work or stress; „einfach mal“ adds „just for once.“",
         "synonyms": [
           "Den Kopf frei bekommen.",
           "Die Seele baumeln lassen."
@@ -3153,7 +3153,7 @@
           "einschalten (to turn on)",
           "der Schalter (switch)"
         ],
-        "b1ExamTip": "Great for talking about weekends, vacations, or work-life balance in everyday German conversations."
+        "b1ExamTip": "Use this when talking about weekends, vacations, or needing a break from screens and work."
       }
     },
     {
@@ -3191,7 +3191,7 @@
       "exampleDe": "Felix: Hast du meine Nummer richtig eingespeichert?\nLena: Ja, ich habe es glücklicherweise hinbekommen!",
       "exampleEn": "Felix: Did you save my number correctly?\nLena: Yes, luckily I managed to get it right!",
       "anatomy": {
-        "caseGovernanceNote": "„Hinbekommen“ (to manage / get something right) has no extra „-ge-“ in the past participle because „bekommen“ already has an inseparable prefix „be-“: „Ich habe es hinbekommen“.",
+        "caseGovernanceNote": "„Hinbekommen“ means managing to solve or pull something off, and notice it stays „hinbekommen“ (no extra „ge-“ in the middle) when talking about what you accomplished.",
         "synonyms": [
           "Ich habe es zum Glück geschafft.",
           "Ich habe es hingekriegt."
@@ -3208,7 +3208,7 @@
           "das Glück (luck)",
           "zum Glück (luckily)"
         ],
-        "b1ExamTip": "Remember: „hinbekommen“ is super versatile—use it for cooking a dish, fixing a setting, or finishing a craft project."
+        "b1ExamTip": "Reach for „hinbekommen“ for all kinds of everyday wins—nailing a recipe, fixing a tech glitch, or finishing a project."
       }
     },
     {
@@ -3246,7 +3246,7 @@
       "exampleDe": "Lena: Gehst du gern joggen?\nFelix: Laufen ist nicht so meins, ich spiele lieber Fußball.",
       "exampleEn": "Lena: Do you like going jogging?\nFelix: Running isn’t really my thing, I prefer playing soccer.",
       "anatomy": {
-        "caseGovernanceNote": "„Meins / deins“ (neuter possessive pronoun standing alone) is shorthand for „mein Ding / mein Fall“. Adding „so“ softens the refusal politely („not really my thing“).",
+        "caseGovernanceNote": "„Meins“ (mine) is casual shorthand for „my thing,“ and adding „so“ softens a polite no so you don't sound harsh about someone else's favorite.",
         "synonyms": [
           "Das ist nicht mein Fall.",
           "Das liegt mir nicht so."
@@ -3265,7 +3265,7 @@
           "deins (yours / your thing)",
           "der Geschmack (taste)"
         ],
-        "b1ExamTip": "A polite lifesaver when talking about food, sports, or music—much softer than saying „Ich hasse das!“."
+        "b1ExamTip": "Use this gentle out when turning down foods, sports, or music preferences without sounding blunt like „Ich hasse das!“."
       }
     },
     {
@@ -3303,7 +3303,7 @@
       "exampleDe": "Felix: Singst du beim Karaoke einfach drauflos?\nLena: Nein, das liegt definitiv außerhalb meiner Komfortzone – aber ich mag es trotzdem!",
       "exampleEn": "Felix: Do you just jump right in and sing at karaoke?\nLena: No, that’s definitely outside my comfort zone—but I still like it!",
       "anatomy": {
-        "caseGovernanceNote": "Feminine „die Komfortzone“ turns into „meiner Komfortzone“ after „außerhalb“ (both Genitive and Dative feminine take „meiner“!). Also learn „aus der Komfortzone herauskommen“.",
+        "caseGovernanceNote": "After „außerhalb“ (outside of), „meine Komfortzone“ shifts to „meiner Komfortzone“—a natural way to tell friends honestly when something feels like a stretch.",
         "synonyms": [
           "Das traue ich mich noch nicht.",
           "Das ist ganz schön ungewohnt für mich."
@@ -3320,7 +3320,7 @@
           "außerhalb (outside of)",
           "sich trauen (to dare)"
         ],
-        "b1ExamTip": "Super handy for explaining why something makes you nervous while still showing you’re open to trying it."
+        "b1ExamTip": "Great for explaining why something makes you a little nervous while still showing you're open to giving it a try."
       }
     },
     {
@@ -3358,7 +3358,7 @@
       "exampleDe": "Lena: Ich habe mich bisher nie überwunden, allein wegzugehen.\nFelix: Irgendwann ist immer das erste Mal!",
       "exampleEn": "Lena: So far I’ve never brought myself to go out alone.\nFelix: There’s always a first time!",
       "anatomy": {
-        "caseGovernanceNote": "„Irgendwann“ means „at some point / someday“. Because „irgendwann“ takes Position 1, the verb „ist“ comes straight into Position 2.",
+        "caseGovernanceNote": "„Irgendwann“ means „someday / at some point,“ and putting it first flips „ist“ right behind it in this encouraging everyday saying.",
         "synonyms": [
           "Einmal ist immer das erste Mal.",
           "Probier es einfach mal aus!"
@@ -3375,7 +3375,7 @@
           "das Mal (time / instance)",
           "erst- (first)"
         ],
-        "b1ExamTip": "A classic, feel-good German saying that encourages friends whenever they hesitate to try something new."
+        "b1ExamTip": "Say this warmly to cheer on a friend who's hesitating before trying a new hobby, food, or experience."
       }
     },
     {
@@ -3413,7 +3413,7 @@
       "exampleDe": "Lena: Das Lernen fällt mir nach der langen Pause echt schwer!\nFelix: Das wird schon wieder, du machst das bestimmt super.",
       "exampleEn": "Lena: Studying feels really hard after the long break!\nFelix: You’ll get back into it, I’m sure you’re doing great.",
       "anatomy": {
-        "caseGovernanceNote": "One of the warmest idioms in German: „werden“ + reassuring „schon“ + „wieder“ (again) implies „it will return to being good/normal“ without needing to spell out „gut“.",
+        "caseGovernanceNote": "Combining „wird“ with reassuring „schon“ and „wieder“ (again) warmly promises things will bounce back to normal without needing to spell out „gut“.",
         "synonyms": [
           "Kopf hoch!",
           "Du kommst da schnell wieder rein!"
@@ -3430,7 +3430,7 @@
           "wieder (again)",
           "schon (reassuring particle)"
         ],
-        "b1ExamTip": "Works equally well for exams, minor illnesses, sports comebacks, or bad days!"
+        "b1ExamTip": "Send this comforting line for tough exams, colds, rough days, or getting back into a routine after a break."
       }
     },
     {
@@ -3468,7 +3468,7 @@
       "exampleDe": "Lena: Ich schreibe am Dienstag und Freitag noch meine letzten Prüfungen.\nFelix: Viel Erfolg auf jeden Fall schon mal!",
       "exampleEn": "Lena: I’m taking my last exams on Tuesday and Friday.\nFelix: Best of luck either way in advance!",
       "anatomy": {
-        "caseGovernanceNote": "For exams or job interviews, Germans prefer „Viel Erfolg!“ (wishing success from your effort) over „Viel Glück!“ (pure luck). Adding „schon mal“ means „in advance“.",
+        "caseGovernanceNote": "Before tests or interviews, Germans prefer „Viel Erfolg!“ (honoring your hard work) over „Viel Glück!“ (pure luck), and „auf jeden Fall“ adds „either way.“",
         "synonyms": [
           "Ich drücke dir die Daumen!",
           "Viel Glück!"
@@ -3485,7 +3485,7 @@
           "erfolgreich (successful)",
           "auf jeden Fall (definitely)"
         ],
-        "b1ExamTip": "Cultural pro tip: „Viel Erfolg!“ before tests and interviews sounds thoughtful because it honors the person’s preparation."
+        "b1ExamTip": "Send „Viel Erfolg!“ instead of „Viel Glück!“ before a friend's exam or job interview so it feels thoughtful and supportive."
       }
     },
     {
@@ -3523,7 +3523,7 @@
       "exampleDe": "Felix: Lief das Lernen heute gut?\nLena: Ehrlich gesagt: Das Lernen fällt mir zurzeit schwer.",
       "exampleEn": "Felix: Did studying go well today?\nLena: Honestly, I’m finding studying hard lately.",
       "anatomy": {
-        "caseGovernanceNote": "„Schwerfallen“ (and its opposite „leichtfallen“) works backwards from English: the difficult thing is the subject („Das Lernen“), and you are in the Dative („mir“).",
+        "caseGovernanceNote": "Literally „that falls hard to-me lately“—in German the tough task comes first, and „mir“ puts you on the receiving end of how it feels.",
         "synonyms": [
           "Das ist gerade gar nicht leicht für mich.",
           "Ich tue mich damit schwer."
@@ -3540,7 +3540,7 @@
           "leichtfallen (to come easily to)",
           "zurzeit (currently / lately)"
         ],
-        "b1ExamTip": "Swap „schwer“ for „leicht“ to flip the meaning instantly: „Deutsch sprechen fällt mir immer leichter!“."
+        "b1ExamTip": "Swap „schwer“ for „leicht“ to flip the feeling right away: „Deutsch sprechen fällt mir immer leichter!“."
       }
     },
     {
@@ -3578,7 +3578,7 @@
       "exampleDe": "Felix: Was treibst du heute Abend noch?\nLena: Ich bin gerade bei Freunden, wir schauen einen Gruselfilm.",
       "exampleEn": "Felix: What else are you up to tonight?\nLena: I’m over at my friends’ place right now, we’re watching a scary movie.",
       "anatomy": {
-        "caseGovernanceNote": "„Bei“ ALWAYS takes the Dative and means „at someone’s home / with someone“ (static location). Notice the Dative plural „-n“ on „Freunde“ → „bei Freunden“.",
+        "caseGovernanceNote": "Use „bei“ whenever you're hanging out at someone's place or with them, and notice „Freunde“ gains an „-n“ to become „bei Freunden“.",
         "synonyms": [
           "Ich bin bei Freunden zu Besuch.",
           "Ich hänge gerade mit Freunden ab."
@@ -3595,7 +3595,7 @@
           "bei (at someone’s place)",
           "zu Besuch (visiting)"
         ],
-        "b1ExamTip": "Never say „an meinem Freunds Haus“—in German, „at someone’s place“ is always „bei + Dativ“ („bei Mia“, „bei Freunden“)."
+        "b1ExamTip": "To say you're at someone's house, skip word-for-word English and always use „bei“—like „bei Mia“ or „bei Freunden“."
       }
     },
     {
@@ -3633,7 +3633,7 @@
       "exampleDe": "Felix: Auf der Feier waren viele Fremde, aber es war super.\nLena: Ja, neue Leute kennenlernen macht Spaß!",
       "exampleEn": "Felix: There were lots of strangers at the party, but it was great.\nLena: Yeah, meeting new people is fun!",
       "anatomy": {
-        "caseGovernanceNote": "In German, „something is fun“ is always „etwas macht Spaß“ (never „ist Spaß“). When an infinitive phrase acts as the subject, the verb is always singular („macht“).",
+        "caseGovernanceNote": "In German, fun is something an activity „makes“ („macht Spaß“), never something it „is,“ and treating the whole activity as one idea keeps it „macht“.",
         "synonyms": [
           "Es ist immer schön, neue Leute kennenzulernen."
         ],
@@ -3649,7 +3649,7 @@
           "die Leute (people, plural)",
           "der Spaß (fun)"
         ],
-        "b1ExamTip": "„Viel Spaß dabei!“ (Have fun with that!) is another instant reflex whenever a friend tells you about evening plans."
+        "b1ExamTip": "Wish a friend „Viel Spaß dabei!“ (Have fun with that!) whenever they tell you about evening or weekend plans."
       }
     },
     {
@@ -3687,7 +3687,7 @@
       "exampleDe": "Felix: Brauchst du es zum Schlafen immer komplett dunkel und leise?\nLena: Überhaupt nicht, ich kann immer und überall einschlafen!",
       "exampleEn": "Felix: Do you always need it completely dark and quiet to sleep?\nLena: Not at all, I can fall asleep anytime and anywhere!",
       "anatomy": {
-        "caseGovernanceNote": "Distinguish „schlafen“ (to sleep) from „einschlafen“ (to fall asleep, separable verb that stays joined after modal verb „kann“). „Immer und überall“ is a rhythmic German pair.",
+        "caseGovernanceNote": "Notice „einschlafen“ (to fall asleep) stays in one piece at the end after „kann,“ while the catchy pair „immer und überall“ gives it a playful rhythm.",
         "synonyms": [
           "Ich schlafe überall problemlos ein."
         ],
@@ -3704,7 +3704,7 @@
           "ausschlafen (to sleep in)",
           "der Schlaf (sleep)"
         ],
-        "b1ExamTip": "Learn the sleep trio: „einschlafen“ (fall asleep), „schlafen“ (sleep), „ausschlafen“ (sleep in)—comes up in almost every casual chat!"
+        "b1ExamTip": "Keep the sleep trio straight in conversation: „einschlafen“ (fall asleep), „schlafen“ (sleep), and „ausschlafen“ (sleep in)."
       }
     },
     {
@@ -3742,7 +3742,7 @@
       "exampleDe": "Lena: In meinem Praktikum habe ich wochenlang Daten ausgewertet.\nFelix: Puh, das klingt nach einem Haufen Arbeit!",
       "exampleEn": "Lena: During my internship I analyzed data for weeks.\nFelix: Phew, that sounds like a ton of work!",
       "anatomy": {
-        "caseGovernanceNote": "„Klingen nach + Dativ“ means „to sound like“ (always followed by a noun: „Das klingt nach einem Plan“, „Das klingt nach Stress“). „Ein Haufen“ (literally „a pile“) idiomatically means „a ton / loads of“.",
+        "caseGovernanceNote": "„Klingen nach“ means „to sound like,“ and „ein Haufen“ (literally „a pile“) casually means „loads of“—used to sympathize when a friend sounds swamped.",
         "synonyms": [
           "Das klingt nach richtig viel Arbeit!",
           "Das hört sich anstrengend an."
@@ -3760,7 +3760,7 @@
           "die Arbeit (work)",
           "klingen nach (to sound like)"
         ],
-        "b1ExamTip": "Use „Das klingt nach + Dativ“ for instant reactions: „Das klingt nach Spaß!“, „Das klingt nach einem guten Plan!“, „Das klingt nach einem Haufen Arbeit!“."
+        "b1ExamTip": "React fast with „Das klingt nach …“ for any vibe: „Das klingt nach Spaß!“, „nach einem guten Plan!“, or „nach Stress!“."
       }
     },
     {
@@ -3798,7 +3798,7 @@
       "exampleDe": "Felix: Ich fahre heute Abend heim.\nLena: Alles klar, komm gut an!",
       "exampleEn": "Felix: I’m heading home tonight.\nLena: Alright, have a safe trip!",
       "anatomy": {
-        "caseGovernanceNote": "„Heimfahren / heimgehen / heimkommen“ are super common, compact synonyms for „nach Hause fahren / gehen / kommen“. As separable verbs, „heim“ goes to the end.",
+        "caseGovernanceNote": "„Heimfahren,“ „heimgehen,“ and „heimkommen“ are cozy, everyday shortcuts for „nach Hause,“ with „heim“ hopping to the end of the sentence.",
         "synonyms": [
           "Ich fahre heute Abend nach Hause.",
           "Ich mache mich später auf den Heimweg."
@@ -3815,7 +3815,7 @@
           "heimgehen (to go home)",
           "der Heimweg (way home)"
         ],
-        "b1ExamTip": "Using „heim“ („Ich gehe heim“, „Komm gut heim!“) sounds warmly natural across Germany and Austria."
+        "b1ExamTip": "Try „heim“ in casual chats—phrases like „Ich gehe heim“ or „Komm gut heim!“ sound warmly natural across Germany and Austria."
       }
     },
     {
@@ -3853,7 +3853,7 @@
       "exampleDe": "Lena: Grüß bitte Mia ganz lieb von mir!\nFelix: Dankeschön, das werde ich tun!",
       "exampleEn": "Lena: Please say a big hi to Mia from me!\nFelix: Thanks, I’ll definitely do that!",
       "anatomy": {
-        "caseGovernanceNote": "Putting „Das“ in Position 1 emphasizes the promise („That I will do!“). In ultra-casual speech, „Mache ich!“ is an even shorter sibling.",
+        "caseGovernanceNote": "Putting „Das“ first gives your promise warm emphasis—„That I will do!“—while „Mache ich!“ is its even breezier everyday cousin.",
         "synonyms": [
           "Mache ich!",
           "Wird gemacht!",
@@ -3871,7 +3871,7 @@
           "machen (to do / make)",
           "werden (will)"
         ],
-        "b1ExamTip": "A polite, reliable reply whenever someone asks you to send something, say hello to a friend, or take care of yourself."
+        "b1ExamTip": "Use this reliable, polite reply when someone asks you to say hi to someone, send a link, or take care."
       }
     },
     {
@@ -3909,7 +3909,7 @@
       "exampleDe": "Lena: Weißt du noch, wie das kleine Restaurant in Hamburg hieß?\nFelix: Ich suche das morgen raus und schicke dir den Namen.",
       "exampleEn": "Lena: Do you still remember what that little restaurant in Hamburg was called?\nFelix: I’ll look it up tomorrow and send you the name.",
       "anatomy": {
-        "caseGovernanceNote": "„Raussuchen“ (spoken form of „heraussuchen“) works both for physically digging an object out of a box/closet AND for looking up an address, link, or train connection.",
+        "caseGovernanceNote": "Spoken „raussuchen“ (short for „heraussuchen“) works just as well for digging through a drawer as for looking up an address, link, or train time.",
         "synonyms": [
           "Ich schaue morgen mal nach.",
           "Ich finde das morgen raus."
@@ -3926,7 +3926,7 @@
           "suchen (to search)",
           "rausfinden (to find out)"
         ],
-        "b1ExamTip": "Mastering „raus-“ / „rein-“ / „rüber-“ verbs immediately makes your spoken German sound authentic rather than stiff."
+        "b1ExamTip": "Picking up casual „raus-“, „rein-“, and „rüber-“ words instantly makes your everyday German sound relaxed instead of textbook-stiff."
       }
     },
     {
@@ -3964,7 +3964,7 @@
       "exampleDe": "Felix: Wie sieht es bei dir aus am Wochenende?\nLena: Am Samstag habe ich Zeit, da können wir gern etwas machen.",
       "exampleEn": "Felix: How are things looking on your end this weekend?\nLena: I’m free on Saturday, we can definitely do something then.",
       "anatomy": {
-        "caseGovernanceNote": "Literally „How does it look at yours?“. Works both for checking someone’s availability AND checking how a project, task, or drawing looks („Wie sieht deine Zeichnung aus?“).",
+        "caseGovernanceNote": "Literally „how looks it at yours out?“—friends use it both to check your free time and to ask how a project or photo is turning out.",
         "synonyms": [
           "Wie schaut es bei dir aus?",
           "Hast du am Wochenende Zeit?"
@@ -3981,7 +3981,7 @@
           "das Aussehen (appearance)",
           "ausschauen (southern synonym)"
         ],
-        "b1ExamTip": "In southern Germany and Austria you will also hear „Wie schaut es aus?“—exact same meaning!"
+        "b1ExamTip": "In southern Germany and Austria you'll also hear „Wie schaut es aus?“ with the exact same friendly meaning."
       }
     },
     {
@@ -4019,7 +4019,7 @@
       "exampleDe": "Felix: Ich bin beim Singen eher nicht so talentiert – wie ist es bei dir?\nLena: Meine Stimme hört sich auch nicht viel besser an!",
       "exampleEn": "Felix: I’m not really that talented at singing—how about you?\nLena: My voice doesn’t sound much better either!",
       "anatomy": {
-        "caseGovernanceNote": "„Bei dir“ (Dative) means „in your case / for you“. A super clean way to bounce any topic back to your conversation partner.",
+        "caseGovernanceNote": "„Bei dir“ simply means „for you“ or „in your case“—a quick, natural way to bounce a question right back to the person you're talking with.",
         "synonyms": [
           "Und bei dir?",
           "Und wie siehst du das?"
@@ -4035,7 +4035,7 @@
           "bei (with / for)",
           "dir (you, dative)"
         ],
-        "b1ExamTip": "Whenever you finish answering a question at the dinner table, toss back „Und wie ist es bei dir?“ to keep the flow effortless."
+        "b1ExamTip": "Right after answering a question at dinner or in a chat, toss back „Und wie ist es bei dir?“ to keep things flowing."
       }
     },
     {
@@ -4073,7 +4073,7 @@
       "exampleDe": "Felix: Bist du etwa schon unterwegs?\nLena: Ich wünschte! Ich sitze leider noch am Schreibtisch.",
       "exampleEn": "Felix: Don’t tell me you’re already out and about?\nLena: I wish! Sadly I’m still stuck at my desk.",
       "anatomy": {
-        "caseGovernanceNote": "In yes/no questions, modal particle „etwa“ expresses playful disbelief or surprise („surely not…?“ / „don’t tell me…?“). Outside questions, „etwa“ means „approximately“.",
+        "caseGovernanceNote": "In a yes-or-no question, „etwa“ adds playful disbelief („don't tell me…?“), whereas in normal statements „etwa“ just means „approximately.“",
         "synonyms": [
           "Etwa schon unterwegs?",
           "Bist du wirklich schon los?"
@@ -4089,7 +4089,7 @@
           "etwa (modal particle / approximately)",
           "unterwegs (out / on the way)"
         ],
-        "b1ExamTip": "„Hast du etwa …?“ is gold for lighthearted banter with friends—it adds instant personality to a plain question."
+        "b1ExamTip": "Drop „etwa“ into questions like „Hast du etwa …?“ during lighthearted banter with friends to add instant personality."
       }
     },
     {
@@ -4127,7 +4127,7 @@
       "exampleDe": "Felix: Bist du heute Nachmittag draußen unterwegs?\nLena: Leider nicht, ich bin gerade am Lernen.",
       "exampleEn": "Felix: Are you out and about this afternoon?\nLena: Sadly not, I’m right in the middle of studying.",
       "anatomy": {
-        "caseGovernanceNote": "The „am + Infinitiv“ structure (called the „am-Progressiv“) is German’s closest equivalent to English „-ing“! Because „am“ = „an dem“, the verb turns into a capitalized neuter noun: „am Kochen“, „am Arbeiten“, „am Lernen“.",
+        "caseGovernanceNote": "Pairing „am“ with a capitalized action word („am Lernen“, „am Kochen“) is German's go-to casual way to express being right in the middle of doing something.",
         "synonyms": [
           "Ich lerne gerade.",
           "Ich bin gerade dabei zu lernen."
@@ -4144,7 +4144,7 @@
           "das Lernen (studying)",
           "gerade (right now)"
         ],
-        "b1ExamTip": "Use „Ich bin am Kochen / Packen / Überlegen“ in spoken conversation—it sounds 100% natural!"
+        "b1ExamTip": "Text „Ich bin gerade am Kochen / Packen / Überlegen“ to sound 100% natural when telling friends what you're busy doing."
       }
     },
     {
@@ -4182,7 +4182,7 @@
       "exampleDe": "Lena: Hast du schon einen Tisch für heute Abend reserviert?\nFelix: Keine Sorge, ich bin schon dran!",
       "exampleEn": "Lena: Have you reserved a table for tonight yet?\nFelix: Don’t worry, I’m already on it!",
       "anatomy": {
-        "caseGovernanceNote": "„Dran“ is the everyday spoken form of „daran“. Note two key meanings: „Ich bin schon dran“ (I’m already working on it) AND „Du bist dran!“ (It’s your turn!).",
+        "caseGovernanceNote": "„Dran“ is the everyday spoken shortcut for „daran,“ meaning „I'm already working on it“ here—though „Du bist dran!“ switches to „It's your turn!“",
         "synonyms": [
           "Ich kümmere mich schon darum.",
           "Ich bin dabei!"
@@ -4198,7 +4198,7 @@
           "dran / daran (on it / at it)",
           "dranbleiben (to stick with it)"
         ],
-        "b1ExamTip": "Two-for-one reflex: „Ich bin schon dran!“ (I’m on it) and at game night: „Du bist dran!“ (Your turn!)."
+        "b1ExamTip": "Use this two-for-one favorite both to reassure someone you're handling a task and at game night to yell „Du bist dran!“."
       }
     },
     {
@@ -4236,7 +4236,7 @@
       "exampleDe": "Lena: Seid ihr schon angekommen?\nFelix: Nein, wir sind erst über die Grenze und sitzen noch im Zug.",
       "exampleEn": "Lena: Have you arrived already?\nFelix: No, we just crossed the border and are still on the train.",
       "anatomy": {
-        "caseGovernanceNote": "Remember „ihr seid“ (with „d“, from „sein“) vs. „seit“ (with „t“, since/for). „Ankommen“ always builds Perfekt with „sein“.",
+        "caseGovernanceNote": "„Seid“ (with a „d“) is for asking „are you“ to two or more friends—not „seit“ (with a „t“), which is for „since“—and arriving pairs with „sein“.",
         "synonyms": [
           "Seid ihr schon da?",
           "Bist du gut angekommen?"
@@ -4253,7 +4253,7 @@
           "die Ankunft (arrival)",
           "schon (already)"
         ],
-        "b1ExamTip": "Quick spelling check: „Seid ihr…?“ (verb „sein“ = d) vs. „Seit wann…?“ (time = t)."
+        "b1ExamTip": "Keep the spelling straight when texting groups: „Seid ihr…?“ uses „d“, while time phrases like „Seit wann…?“ use „t“."
       }
     },
     {
@@ -4291,7 +4291,7 @@
       "exampleDe": "Lena: Sag mir unbedingt, wie der neue Film war!\nFelix: Klar, ich berichte dir dann morgen.",
       "exampleEn": "Lena: Definitely tell me how the new movie was!\nFelix: Sure, I’ll fill you in tomorrow.",
       "anatomy": {
-        "caseGovernanceNote": "German frequently uses the present tense + „dann“ (then/afterwards) instead of Futur I for promises: „Ich berichte dir dann“, „Ich erzähle dir dann alles“.",
+        "caseGovernanceNote": "German happily uses everyday present phrasing plus „dann“ (afterward) for promises, making „Ich berichte dir dann“ livelier than plain „erzählen“.",
         "synonyms": [
           "Ich erzähle dir dann, wie es war!",
           "Ich halte dich auf dem Laufenden."
@@ -4307,7 +4307,7 @@
           "berichten (to report / tell)",
           "der Bericht (report)"
         ],
-        "b1ExamTip": "Sounds slightly livelier and more vivid than plain „Ich erzähle dir“, especially for trips, restaurants, or dates."
+        "b1ExamTip": "Send this before a date, trip, or new restaurant visit so your friend knows a full recap is coming afterward."
       }
     },
     {
@@ -4345,7 +4345,7 @@
       "exampleDe": "Lena: Verpass bloß deinen Anschlusszug nicht!\nFelix: Keine Sorge, ich bin extra früh am Gleis.",
       "exampleEn": "Lena: Just don’t miss your connecting train!\nFelix: Don’t worry, I’m at the platform extra early.",
       "anatomy": {
-        "caseGovernanceNote": "Short fixed phrase in singular („Keine Sorge!“), whereas the full verb phrase uses plural („Mach dir keine Sorgen!“).",
+        "caseGovernanceNote": "On its own, the reassurance uses „Keine Sorge!“ (one worry), whereas telling a friend not to worry switches to „Mach dir keine Sorgen!“ (worries).",
         "synonyms": [
           "Mach dir keine Sorgen!",
           "Alles entspannt!",
@@ -4363,7 +4363,7 @@
           "sich sorgen um (to worry about)",
           "sorglos (carefree)"
         ],
-        "b1ExamTip": "Notice singular vs. plural: „Keine Sorge!“ (standalone) vs. „Mach dir keine Sorgen!“ (with verb)."
+        "b1ExamTip": "Remember the quick switch: „Keine Sorge!“ stands alone, while adding „Mach dir“ brings in the „-n“ on „Sorgen“."
       }
     },
     {
@@ -4401,7 +4401,7 @@
       "exampleDe": "Lena: Genieß aber vor allem erst mal deinen Urlaub!\nFelix: Na klar, das mache ich sowieso.",
       "exampleEn": "Lena: Above all, just enjoy your vacation first!\nFelix: Of course, I’ll do that anyway.",
       "anatomy": {
-        "caseGovernanceNote": "„Sowieso“ is one of the highest-frequency spoken German words (= „anyway / regardless“). Compare its even shorter colloquial twin „eh“.",
+        "caseGovernanceNote": "„Sowieso“ is a huge everyday favorite meaning „anyway / regardless,“ used when reassuring a friend that a favor is no extra trouble at all (or casually „eh“).",
         "synonyms": [
           "Das mache ich eh.",
           "Das habe ich ohnehin vor."
@@ -4418,7 +4418,7 @@
           "ohnehin (anyway, formal)",
           "eh (anyway, casual)"
         ],
-        "b1ExamTip": "Drop „sowieso“ into sentences to explain effortless favors: „Ich fahre sowieso am Bahnhof vorbei, ich nehme dich mit!“."
+        "b1ExamTip": "Drop „sowieso“ to make favors feel effortless, like „Ich fahre sowieso am Bahnhof vorbei, ich nehme dich mit!“."
       }
     },
     {
@@ -4456,7 +4456,7 @@
       "exampleDe": "Lena: Ich nehme mir vor, nächste Woche mal allein ins Café zu gehen.\nFelix: Das klingt super – sag Bescheid, wenn du es probiert hast!",
       "exampleEn": "Lena: I’m going to make it a goal to go to a café alone next week.\nFelix: That sounds great—let me know once you’ve tried it!",
       "anatomy": {
-        "caseGovernanceNote": "„Wenn“ introduces a conditional/temporal clause („when / if“), pushing the conjugated auxiliary „hast“ to the very end after the participle „probiert“.",
+        "caseGovernanceNote": "„Wenn“ introduces the „once / if“ condition and sends „hast“ to the very end right after „probiert,“ inviting a friend to report back later.",
         "synonyms": [
           "Melde dich, wenn du es getestet hast!",
           "Erzähl mir dann, wie es war!"
@@ -4473,7 +4473,7 @@
           "probieren (to try)",
           "ausprobieren (to try out)"
         ],
-        "b1ExamTip": "A friendly conversation hook—great for keeping in touch after sharing a restaurant, book, or movie tip."
+        "b1ExamTip": "Use this friendly follow-up hook after recommending a café, recipe, book, or show so the conversation picks back up later."
       }
     },
     {
@@ -4511,7 +4511,7 @@
       "exampleDe": "Lena: Du antwortest auf alles so schön der Reihe nach!\nFelix: Klar, immer eins nach dem anderen!",
       "exampleEn": "Lena: You answer everything so neatly in order!\nFelix: Sure, one thing at a time!",
       "anatomy": {
-        "caseGovernanceNote": "Neuter „eins“ (one thing) + „nach + Dativ“ („dem anderen“). For feminine nouns like „die Nachricht“, the gender adjusts: „eine nach der anderen“.",
+        "caseGovernanceNote": "Literally „always one after the other“—„eins nach dem anderen“ works for tasks in general, shifting to „eine nach der anderen“ for things like messages.",
         "synonyms": [
           "Schritt für Schritt!",
           "Ganz in Ruhe!"
@@ -4528,7 +4528,7 @@
           "ander- (other)",
           "nacheinander (one after another)"
         ],
-        "b1ExamTip": "Great calming phrase when a friend feels overwhelmed by exams, packing, or busy weeks."
+        "b1ExamTip": "Say this calming reminder whenever a friend feels overwhelmed by packing, studying, or a chaotic week."
       }
     },
     {
@@ -4566,7 +4566,7 @@
       "exampleDe": "Felix: Ich mache kurz Pause und schreibe dir nachher – ist das in Ordnung für dich?\nLena: Natürlich, ruh dich gut aus!",
       "exampleEn": "Felix: I’m going to take a quick break and text you later—is that okay with you?\nLena: Of course, rest up well!",
       "anatomy": {
-        "caseGovernanceNote": "„Für“ ALWAYS governs the Accusative („für mich“, „für dich“, „für uns“). „In Ordnung“ is a clean, universal German alternative to „okay“.",
+        "caseGovernanceNote": "After „für,“ German uses „mich“, „dich“, or „uns“, and „in Ordnung“ is a clean, friendly everyday alternative to „okay“ when checking plans.",
         "synonyms": [
           "Passt das für dich?",
           "Ist das okay für dich?"
@@ -4582,7 +4582,7 @@
           "die Ordnung (order)",
           "in Ordnung (alright / fine)"
         ],
-        "b1ExamTip": "Use „Ist das in Ordnung für dich?“ when shifting meeting times or ending a chat early—always comes across polite."
+        "b1ExamTip": "Check in with „Ist das in Ordnung für dich?“ when shifting meeting times or heading out early so everyone stays on the same page."
       }
     },
     {
@@ -4620,7 +4620,7 @@
       "exampleDe": "Felix: Mir fallen langsam die Augen zu, bis morgen!\nLena: Schlaf gut!",
       "exampleEn": "Felix: I can barely keep my eyes open, talk tomorrow!\nLena: Sleep well!",
       "anatomy": {
-        "caseGovernanceNote": "Crucial A1 imperative rule: Verbs with „a → ä“ stem changes („schlafen → du schläfst“, „fahren → du fährst“) NEVER take an umlaut in the du-imperative: „Schlaf gut!“, „Fahr vorsichtig!“.",
+        "caseGovernanceNote": "Even though „du schläfst“ gets two dots over the „a,“ telling someone directly to sleep well drops the dots back to plain „Schlaf gut!“ (just like „Fahr vorsichtig!“).",
         "synonyms": [
           "Gute Nacht!",
           "Träum schön!"
@@ -4637,7 +4637,7 @@
           "der Schlaf (sleep)",
           "ausschlafen (to sleep in)"
         ],
-        "b1ExamTip": "Unlike English, Germans also say „Schlaf gut!“ when someone is just taking an afternoon nap on a train."
+        "b1ExamTip": "Unlike English, Germans also say „Schlaf gut!“ when someone is just curling up for an afternoon nap on the couch or train."
       }
     },
     {
@@ -4675,7 +4675,7 @@
       "exampleDe": "Felix: Ich mache kurz die Augen zu und melde mich nachher.\nLena: Alles klar, bis später!",
       "exampleEn": "Felix: I’m going to close my eyes for a bit and message you afterwards.\nLena: Alright, talk later!",
       "anatomy": {
-        "caseGovernanceNote": "Pick your time window right after „Bis“: „Bis gleich!“ (in a few minutes), „Bis später!“ (later today), „Bis morgen!“ (tomorrow), „Bis dann!“ (until then / catch you later).",
+        "caseGovernanceNote": "Friends say this when parting for a few hours. Swap the word after 'Bis' to match your timeline: 'Bis gleich!' (minutes), 'Bis morgen!' (tomorrow), or 'Bis dann!' (later).",
         "synonyms": [
           "Bis nachher!",
           "Bis dann!",
@@ -4695,7 +4695,7 @@
           "später (later)",
           "bis (until)"
         ],
-        "b1ExamTip": "Use „Bis gleich!“ if you’ll see them within ~30 minutes, and „Bis später!“ for a few hours later."
+        "b1ExamTip": "Use 'Bis gleich!' if you will see each other within half an hour, and 'Bis später!' for later the same day."
       }
     },
     {
@@ -4733,7 +4733,7 @@
       "exampleDe": "Lena: Hey, ich antworte dir gleich – ich telefoniere gerade.\nFelix: Gar kein Stress, lass dir Zeit!",
       "exampleEn": "Lena: Hey, I’ll reply in a bit—I’m on the phone right now.\nFelix: No stress at all, take your time!",
       "anatomy": {
-        "caseGovernanceNote": "„Telefonieren“ is a single verb in German (no need for „auf dem Telefon sein“!). To say who you’re talking to, always use „mit + Dativ“: „Ich telefoniere mit meiner Schwester“.",
+        "caseGovernanceNote": "Say this when someone tries to talk to you while you're on a call. Unlike English 'on the phone', German packs the whole idea into one word: 'telefonieren'.",
         "synonyms": [
           "Ich bin gerade am Telefon.",
           "Ich spreche gerade mit Mia."
@@ -4750,7 +4750,7 @@
           "das Telefonat (phone call)",
           "anrufen (to call)"
         ],
-        "b1ExamTip": "Remember: „anrufen + Akk.“ = to dial/call someone („Ich rufe dich an“), while „telefonieren mit + Dat.“ = to talk on the phone („Ich telefoniere mit dir“)."
+        "b1ExamTip": "To say who you're talking with, pair 'telefonieren' with 'mit': 'Ich telefoniere gerade mit meiner Schwester.'"
       }
     },
     {
@@ -4788,7 +4788,7 @@
       "exampleDe": "Felix: Ihr habt ja fast zwei Stunden telefoniert!\nLena: Ja, ich habe lange nicht mehr mit ihr gesprochen.",
       "exampleEn": "Felix: You guys were on the phone for almost two hours!\nLena: Yeah, I haven’t talked to her in a long time.",
       "anatomy": {
-        "caseGovernanceNote": "German uses „lange nicht mehr“ (literally „long not anymore“) for English „haven’t … in a long time“. Note Dative pronouns after „mit“: „mit ihr“ (her), „mit ihm“ (him), „mit ihnen“ (them).",
+        "caseGovernanceNote": "Used when catching up or mentioning an old friend. German literally says 'long not anymore' ('lange nicht mehr') instead of 'haven't in a long time'.",
         "synonyms": [
           "Wir haben ewig nicht mehr gequatscht.",
           "Ich habe sie lange nicht gesehen."
@@ -4805,7 +4805,7 @@
           "das Gespräch (conversation)",
           "lange nicht mehr (not in a long time)"
         ],
-        "b1ExamTip": "Swap the participle to reuse this everywhere: „lange nicht mehr gesehen / gehört / gemacht / gegessen“."
+        "b1ExamTip": "Swap out the last word to reuse this rhythm anytime, like 'lange nicht mehr gesehen' (seen) or 'lange nicht mehr gehört' (heard)."
       }
     },
     {
@@ -4843,7 +4843,7 @@
       "exampleDe": "Lena: Schickst du mir noch die Fotos aus Rotterdam?\nFelix: Klar, mache ich die Tage!",
       "exampleEn": "Lena: Will you still send me the photos from Rotterdam?\nFelix: Sure, I’ll do that in the next few days!",
       "anatomy": {
-        "caseGovernanceNote": "„Die Tage“ is a very natural spoken time expression meaning „sometime over the next couple of days“ (just like „Bis die Tage!“ = „See you in a few days!“).",
+        "caseGovernanceNote": "A relaxed promise between friends when there's no rush. 'Die Tage' literally means 'the days', and in everyday speech it stands for 'over the next few days'.",
         "synonyms": [
           "Mache ich in den nächsten Tagen.",
           "Schicke ich dir bald."
@@ -4859,7 +4859,7 @@
           "der Tag, -e (day)",
           "die Tage (in the next few days)"
         ],
-        "b1ExamTip": "Saying „Ich melde mich die Tage!“ is one of the most natural, low-pressure sign-offs in German."
+        "b1ExamTip": "Saying 'Ich melde mich die Tage!' is a warm, zero-pressure way to promise you'll be in touch soon."
       }
     },
     {
@@ -4897,7 +4897,7 @@
       "exampleDe": "Lena: Das Essen hört sich richtig lecker an! Hast du nicht zufällig ein Foto davon?\nFelix: Doch, warte kurz, ich schicke es dir gleich!",
       "exampleEn": "Lena: The food sounds really delicious! You don’t happen to have a photo of it, do you?\nFelix: Actually I do, hold on, I’ll send it right over!",
       "anatomy": {
-        "caseGovernanceNote": "To answer YES to a negative question („Hast du nicht…?“), German ALWAYS uses „Doch!“ instead of „Ja!“! Look at Felix’s reply: „Doch, ich habe eins!“.",
+        "caseGovernanceNote": "A casual way to ask for a favor without putting someone on the spot. Notice 'davon' covers 'of it' in one smooth word.",
         "synonyms": [
           "Hast du vielleicht ein Foto gemacht?",
           "Zeig mal, falls du ein Foto hast!"
@@ -4914,7 +4914,7 @@
           "der Zufall (coincidence)",
           "davon (of it)"
         ],
-        "b1ExamTip": "Master the „Doch!“ reflex: whenever someone asks a question containing „nicht“ or „kein“, answer „Doch!“ to say „Actually, yes!“."
+        "b1ExamTip": "When someone asks a negative question with 'nicht' or 'kein', answer 'Doch!' instead of 'Ja!' to mean 'Actually, yes!'."
       }
     },
     {
@@ -4952,7 +4952,7 @@
       "exampleDe": "Lena: Hey, du hast mir gerade das letzte Stück Kuchen weggeschnappt!\nFelix: Oh, tut mir leid, das wollte ich nicht – wir teilen es!",
       "exampleEn": "Lena: Hey, you just grabbed the last piece of cake on me!\nFelix: Oh, sorry, I didn’t mean to—let’s split it!",
       "anatomy": {
-        "caseGovernanceNote": "„Es tut mir leid“ drops „Es“ in casual speech („Tut mir leid!“). Remember „wollte“ without an infinitive means „didn’t mean to / didn’t want that“.",
+        "caseGovernanceNote": "A quick, warm apology when you slip up or hurt someone's feelings by accident. Saying 'das wollte ich nicht' literally means 'I didn't want that', i.e., 'I didn't mean to'.",
         "synonyms": [
           "Entschuldigung, war keine Absicht!",
           "Sorry, das war nicht so gemeint!"
@@ -4968,7 +4968,7 @@
           "leidtun (to be sorry)",
           "wollen (to want / mean to)"
         ],
-        "b1ExamTip": "Add „echt“ or „wirklich“ („Tut mir echt leid!“) when you want your apology to sound extra sincere."
+        "b1ExamTip": "Drop in 'echt' or 'wirklich' ('Tut mir echt leid!') whenever you want your apology to sound extra heartfelt."
       }
     },
     {
@@ -5006,7 +5006,7 @@
       "exampleDe": "Lena: Ich gehe heute Abend mit Mia ins Kino.\nFelix: Oh toll, viel Spaß dabei!",
       "exampleEn": "Lena: I’m going to the movies with Mia tonight.\nFelix: Oh awesome, have fun with that!",
       "anatomy": {
-        "caseGovernanceNote": "„Dabei“ refers back to whatever activity your friend just mentioned (a movie, cooking, concert, trip). Works with no extra noun needed!",
+        "caseGovernanceNote": "Say this right after a friend mentions plans like a movie, trip, or dinner. 'Dabei' points back to whatever activity they just named—no need to repeat it.",
         "synonyms": [
           "Habt viel Spaß!",
           "Genießt den Abend!"
@@ -5022,7 +5022,7 @@
           "der Spaß (fun)",
           "dabei (at it / with that)"
         ],
-        "b1ExamTip": "Use „Viel Spaß dabei!“ for fun activities and „Viel Erfolg dabei!“ for exams or work projects."
+        "b1ExamTip": "Save 'Viel Spaß dabei!' for fun plans, and switch to 'Viel Erfolg dabei!' when someone has a big project or interview."
       }
     },
     {
@@ -5060,7 +5060,7 @@
       "exampleDe": "Felix: Lief es gut heute bei deiner Präsentation?\nLena: Ja, zum Glück lief alles richtig entspannt!",
       "exampleEn": "Felix: Did things go well today with your presentation?\nLena: Yes, luckily everything went super smoothly!",
       "anatomy": {
-        "caseGovernanceNote": "In German, „laufen“ doesn’t just mean „to run“—it means „to go / run smoothly“ („Wie läuft es?“, „Es lief super!“). In past tense, short „lief“ is used way more than „ist gelaufen“.",
+        "caseGovernanceNote": "A friendly check-in after a friend's workday, interview, or appointment. While 'laufen' means 'to run', Germans constantly use 'lief' to ask how something went.",
         "synonyms": [
           "Wie lief es heute?",
           "Hat heute alles geklappt?"
@@ -5077,7 +5077,7 @@
           "lief (went)",
           "verlaufen (to proceed)"
         ],
-        "b1ExamTip": "Memorize „Wie läuft’s?“ (How’s it going?) and „Lief es gut?“ (Did it go well?)—two daily German staples."
+        "b1ExamTip": "Keep 'Wie läuft’s?' (How's it going?) and 'Lief es gut?' (Did it go well?) ready for daily check-ins with friends."
       }
     },
     {
@@ -5115,7 +5115,7 @@
       "exampleDe": "Felix: Wir haben bis kurz vor eins gefeiert.\nLena: Das muss ja heißen, dass es gut war!",
       "exampleEn": "Felix: We celebrated until almost one.\nLena: That must mean it was good!",
       "anatomy": {
-        "caseGovernanceNote": "„Heißen“ here means „to mean / signify“ (not „to be named“). Adding „ja“ turns the deduction into a warm, obvious conclusion shared with your friend.",
+        "caseGovernanceNote": "Said warmly when piecing together clues from a friend's story. Here 'heißen' means 'to mean' rather than 'to be called', and 'ja' adds a cozy, knowing tone.",
         "synonyms": [
           "Dann war es ja bestimmt super!",
           "Das spricht ja für sich!"
@@ -5132,7 +5132,7 @@
           "müssen (must)",
           "ja (shared-fact particle)"
         ],
-        "b1ExamTip": "„Das heißt, …“ (That means…) is an essential connector for checking you understood someone correctly."
+        "b1ExamTip": "Start a follow-up with 'Das heißt, ...' (That means...) whenever you want to double-check that you understood someone right."
       }
     },
     {
@@ -5170,7 +5170,7 @@
       "exampleDe": "Lena: Ich bin heute Abend leider schon verabredet.\nFelix: Heißt also, wir verschieben unseren Filmabend auf Sonntag?",
       "exampleEn": "Lena: Sadly I already have plans tonight.\nFelix: So does that mean we’re moving our movie night to Sunday?",
       "anatomy": {
-        "caseGovernanceNote": "Spoken ellipsis dropping „Das“: „(Das) heißt also, …?“. Because it’s treated as an introductory tag, normal main-clause word order follows after the comma!",
+        "caseGovernanceNote": "A playful shortcut used when teasing a friend or confirming what they just hinted at. Dropping 'Das' at the start keeps it breezy and conversational.",
         "synonyms": [
           "Das heißt also, …?",
           "Also bedeutet das, …?"
@@ -5186,7 +5186,7 @@
           "heißen (to mean)",
           "also (so / therefore)"
         ],
-        "b1ExamTip": "A brilliant spoken shortcut for confirming plans OR teasing someone about what they just implied."
+        "b1ExamTip": "Use 'Heißt also, ...?' with a smile to playfully call out what a friend is really implying."
       }
     },
     {
@@ -5224,7 +5224,7 @@
       "exampleDe": "Lena: Deine Zeichnung ist gar nicht so schlecht!\nFelix: Das klingt jetzt aber auch nicht so gut!",
       "exampleEn": "Lena: Your drawing isn’t that bad!\nFelix: Well, that doesn’t sound all that great either!",
       "anatomy": {
-        "caseGovernanceNote": "Notice how Germans stack modal particles effortlessly: „jetzt“ (well now) + „aber“ (contrasting) + „auch“ (either/also). Together they create lighthearted, friendly pushback.",
+        "caseGovernanceNote": "Lighthearted pushback when a friend's alternative plan sounds just as questionable. The little words 'jetzt aber auch' stack together to mean 'well now, wait a second'.",
         "synonyms": [
           "Das ist aber kein großes Lob!",
           "Das klingt auch nicht gerade begeistert."
@@ -5241,7 +5241,7 @@
           "aber (but / though)",
           "auch (also / either)"
         ],
-        "b1ExamTip": "Don’t translate every modal particle word-for-word—feel the melody of „jetzt aber auch“ as a playful „hey now, come on!“."
+        "b1ExamTip": "Don't try to translate 'jetzt aber auch' word for word—hear it together as a playful 'hey now, come on!'."
       }
     },
     {
@@ -5279,7 +5279,7 @@
       "exampleDe": "Lena: Ich liebe es, abends mit Freunden Karaoke zu singen!\nFelix: Aha, da kann wohl wer singen!",
       "exampleEn": "Lena: I love singing karaoke with friends in the evening!\nFelix: Aha, looks like someone can sing!",
       "anatomy": {
-        "caseGovernanceNote": "In casual German, „wer“ in the middle of a statement means „jemand“ (someone)! Paired with „wohl“ (presumably), „Da + Verb + wohl wer…“ is a beloved teasing structure.",
+        "caseGovernanceNote": "Friendly teasing when you catch a hidden talent or clue. In casual chat, 'wer' in the middle of a sentence means 'someone' rather than 'who', and 'wohl' means 'looks like'.",
         "synonyms": [
           "Da hat wohl jemand Talent!",
           "Du kannst bestimmt gut singen!"
@@ -5296,7 +5296,7 @@
           "wer (someone, casual)",
           "können (to be able to)"
         ],
-        "b1ExamTip": "Reuse this golden teasing template anywhere: „Da hat wohl wer Hunger!“, „Da freut sich wohl jemand!“."
+        "b1ExamTip": "Reuse this playful pattern anywhere: 'Da hat wohl wer Hunger!' (Looks like someone's hungry!) or 'Da freut sich wohl wer!'."
       }
     },
     {
@@ -5334,7 +5334,7 @@
       "exampleDe": "Felix: Beim Singen bin ich leider total talentfrei.\nLena: Das will ich mal hören!",
       "exampleEn": "Felix: When it comes to singing I’m completely talent-free.\nLena: I’d love to hear that sometime!",
       "anatomy": {
-        "caseGovernanceNote": "Without „mal“, „Das will ich hören!“ can sound demanding. Adding „mal“ (just once / sometime) instantly makes it light, curious, and playful!",
+        "caseGovernanceNote": "A curious, playful challenge among friends. Without 'mal', 'Das will ich hören!' can sound bossy, so adding 'mal' (sometime / just once) keeps it light and enthusiastic.",
         "synonyms": [
           "Da bin ich ja mal gespannt!",
           "Zeig mal!"
@@ -5351,7 +5351,7 @@
           "hören (to hear)",
           "mal (softening particle)"
         ],
-        "b1ExamTip": "Whenever you use „ich will“ with friends, adding „mal“ turns a blunt demand into friendly enthusiasm."
+        "b1ExamTip": "Whenever you use 'ich will' with friends, slipping in 'mal' turns a blunt demand into friendly excitement."
       }
     },
     {
@@ -5389,7 +5389,7 @@
       "exampleDe": "Felix: Bist du heute schon am See unterwegs?\nLena: Ich wünschte! Ich sitze leider noch in der Bibliothek.",
       "exampleEn": "Felix: Are you already out at the lake today?\nLena: I wish! Sadly I’m still sitting in the library.",
       "anatomy": {
-        "caseGovernanceNote": "A two-word fixed chunk you can memorize right away without worrying about complex subjunctive clauses—just drop „Ich wünschte!“ and then state your actual reality.",
+        "caseGovernanceNote": "A quick, wistful reaction when someone assumes you're relaxing or living the dream while you're actually busy. You can say these two words on their own and stop right there.",
         "synonyms": [
           "Schön wär’s!",
           "Leider nicht!"
@@ -5405,7 +5405,7 @@
           "wünschen (to wish)",
           "der Wunsch (wish)"
         ],
-        "b1ExamTip": "Instant reflex whenever someone guesses you’re relaxing, on vacation, or sleeping in—while you’re actually working!"
+        "b1ExamTip": "Keep 'Ich wünschte!' handy for whenever a friend guesses you're sleeping in or on vacation when you're actually working."
       }
     },
     {
@@ -5443,7 +5443,7 @@
       "exampleDe": "Lena: Ihr wolltet doch jedes Wochenende joggen gehen!\nFelix: Ja, wenn mein Knie mitmacht – aber das ist eben das Problem.",
       "exampleEn": "Lena: Didn’t you want to go jogging every weekend?\nFelix: Yeah, if my knee cooperates—but that’s just the problem.",
       "anatomy": {
-        "caseGovernanceNote": "As a modal particle, „eben“ (or southern/colloquial „halt“) signals a matter-of-fact shrug: „that’s just how it is“. Compare „Das ist halt so“ = „That’s just the way it is“.",
+        "caseGovernanceNote": "Said with a small shrug when explaining a stubborn reality. 'Eben' doesn't have one direct English match here—it adds that 'that's just how it is' feeling.",
         "synonyms": [
           "Das ist halt das Problem.",
           "Genau da liegt der Haken."
@@ -5460,7 +5460,7 @@
           "halt (just, casual)",
           "das Problem (problem)"
         ],
-        "b1ExamTip": "Learning „eben“ and „halt“ unlocks huge listening comprehension—Germans use them constantly to express a casual shrug."
+        "b1ExamTip": "Listen for 'eben' and its casual cousin 'halt' ('Das ist halt so')—Germans drop them in constantly for a verbal shrug."
       }
     },
     {
@@ -5498,7 +5498,7 @@
       "exampleDe": "Lena: Ich glaube, meine Prüfung lief heute nicht so toll.\nFelix: Warte ab – bestimmt lief es besser, als du denkst!",
       "exampleEn": "Lena: I don’t think my exam went too great today.\nFelix: Just wait—it probably went better than you think!",
       "anatomy": {
-        "caseGovernanceNote": "After any comparative adjective („besser“, „schneller“, „einfacher“), Standard German always uses „als“ („besser als“). Put a comma before „als“ when a full verb clause follows („als du denkst“).",
+        "caseGovernanceNote": "Warm encouragement when a friend is selling themselves short or expecting the worst. Notice German always uses 'als'—never 'wie'—for 'better than', 'faster than', or 'easier than'.",
         "synonyms": [
           "Du unterschätzt dich!",
           "Gar nicht so schlimm, wie du denkst!"
@@ -5515,7 +5515,7 @@
           "denken (to think)",
           "als (than)"
         ],
-        "b1ExamTip": "Easy rule: „so gut WIE“ (equal) vs. „besser ALS“ (comparative)."
+        "b1ExamTip": "Remember the quick pair: 'so gut wie' (as good as) versus 'besser als' (better than)."
       }
     },
     {
@@ -5553,7 +5553,7 @@
       "exampleDe": "Felix: Ich habe früher auch Fußball gespielt.\nLena: Aha, das hätte ich mir denken können!",
       "exampleEn": "Felix: I used to play soccer too.\nLena: Aha, I could’ve guessed that!",
       "anatomy": {
-        "caseGovernanceNote": "Treat this as one fixed rhythm chunk („Das hätte ich mir denken können“). Notice reflexive Dative „mir“ („think to myself“).",
+        "caseGovernanceNote": "A classic reaction when a story ends exactly as expected—often with a chuckle or eye-roll. Literally 'I could have thought that to myself', it works as one fixed rhythm.",
         "synonyms": [
           "War ja klar!",
           "Habe ich mir schon gedacht!"
@@ -5569,7 +5569,7 @@
           "denken (to think)",
           "sich etwas denken (to figure / guess)"
         ],
-        "b1ExamTip": "Learn this as a single unbreakable chunk—you’ll hear it constantly in casual German storytelling."
+        "b1ExamTip": "Memorize 'Das hätte ich mir denken können!' as one single breath—you will hear it constantly when friends tell stories."
       }
     },
     {
@@ -5607,7 +5607,7 @@
       "exampleDe": "Lena: Du wirkst total wie jemand, der früher Fußball gespielt hat.\nFelix: Wieso, sieht man das?",
       "exampleEn": "Lena: You totally give off the impression of someone who used to play soccer.\nFelix: Why, can you tell?",
       "anatomy": {
-        "caseGovernanceNote": "„Wieso?“ is a super natural everyday synonym of „Warum?“. Using „man“ („sieht man das?“ / „merkt man das?“) means „can people / can you tell?“.",
+        "caseGovernanceNote": "Asked curiously—or a bit nervously—when someone comments on your mood or face. 'Wieso?' is a very common casual alternative to 'Warum?', and 'man' means 'people / anyone'.",
         "synonyms": [
           "Woran merkst du das?",
           "Ist das so offensichtlich?"
@@ -5624,7 +5624,7 @@
           "sehen (to see)",
           "man (one / you)"
         ],
-        "b1ExamTip": "Also handy when you’re tired or nervous: „Sieht man mir das an?“ (Can you tell by looking at me?)."
+        "b1ExamTip": "If you're tired or stressed and wonder if it shows on your face, ask 'Sieht man mir das an?'."
       }
     },
     {
@@ -5662,7 +5662,7 @@
       "exampleDe": "Lena: Wo wollt ihr heute Abend eigentlich essen gehen?\nFelix: Tja, das ist eine gute Frage – hast du eine Idee?",
       "exampleEn": "Lena: Where do you actually want to go for dinner tonight?\nFelix: Well, that’s a good question—do you have an idea?",
       "anatomy": {
-        "caseGovernanceNote": "Starting with „Tja“ (a wry, thoughtful „well…“) + „Das ist eine gute Frage“ gives you two effortless seconds to gather your German words!",
+        "caseGovernanceNote": "Your go-to pause when a friend asks something tricky or unexpected. Starting with a thoughtful 'Tja...' or 'Hmm...' buys you a natural moment to gather your thoughts.",
         "synonyms": [
           "Gute Frage!",
           "Da fragst du mich was!"
@@ -5679,7 +5679,7 @@
           "fragen (to ask)",
           "tja (well…)"
         ],
-        "b1ExamTip": "Your #1 thinking-time buffer in any real German conversation—never freeze in silence when you can say „Hmm, gute Frage!“."
+        "b1ExamTip": "Never freeze in silence when you need a second to think—say 'Hmm, gute Frage!' while your brain catches up."
       }
     },
     {
@@ -5717,7 +5717,7 @@
       "exampleDe": "Felix: Keine Sorge, wir testen im Urlaub auch viel lokales Essen!\nLena: Haha, das hast du dir gut gemerkt!",
       "exampleEn": "Felix: Don’t worry, we’re also testing lots of local food on vacation!\nLena: Haha, you remembered that well!",
       "anatomy": {
-        "caseGovernanceNote": "Watch the difference: „merken“ (without reflexive) = „to notice“ („Ich merke schon!“), whereas „sich (Dat.) etwas merken“ = „to memorize / remember a fact“ („Ich merke mir das!“).",
+        "caseGovernanceNote": "A warm compliment when a friend remembers a small detail you mentioned earlier. 'Sich etwas merken' means 'to remember or keep something in mind', while plain 'merken' means 'to notice'.",
         "synonyms": [
           "Du hast ja ein super Gedächtnis!",
           "Wie aufmerksam!"
@@ -5734,7 +5734,7 @@
           "merken (to notice)",
           "das Gedächtnis (memory)"
         ],
-        "b1ExamTip": "„Merke ich mir!“ (I’ll keep that in mind / Noted!) is a crisp 3-word companion phrase for everyday chats."
+        "b1ExamTip": "Say 'Merke ich mir!' (I'll remember that / Noted!) when a friend shares a great tip or favorite spot."
       }
     },
     {
@@ -5772,7 +5772,7 @@
       "exampleDe": "Lena: Ich bin gestern Abend richtig schnell eingeschlafen.\nFelix: Das freut mich, dann bist du heute ausgeruht!",
       "exampleEn": "Lena: I fell asleep really quickly last night.\nFelix: I’m glad to hear that, you’ll be well-rested today!",
       "anatomy": {
-        "caseGovernanceNote": "Literally „That pleases me“. „Das“ is the subject and „mich“ is Accusative. Compare „Ich freue mich auf + Akk.“ (I’m looking forward to…).",
+        "caseGovernanceNote": "The warm, everyday reaction whenever someone shares good news. Literally 'That pleases me', it's shorter and much more natural in casual chat than saying 'Ich bin froh'.",
         "synonyms": [
           "Wie schön!",
           "Super, freut mich für dich!"
@@ -5789,7 +5789,7 @@
           "sich freuen (to be glad)",
           "die Freude (joy)"
         ],
-        "b1ExamTip": "When someone shares ANY good news, „Oh, das freut mich!“ is always the right warm reflex."
+        "b1ExamTip": "Whenever a friend shares good news—big or small—'Oh, das freut mich!' is always the right response."
       }
     },
     {
@@ -5827,7 +5827,7 @@
       "exampleDe": "Lena: Hast du dir am Ende doch alles für die letzte Woche aufgehoben?\nFelix: Na ja, irgendwie schon!",
       "exampleEn": "Lena: Did you end up leaving everything for the last week after all?\nFelix: Well, kind of, yeah!",
       "anatomy": {
-        "caseGovernanceNote": "„Irgendwie“ (somehow / kind of) + stressed „schon“ (yes, in a way / actually yes) lets you agree softly without being 100% black-and-white.",
+        "caseGovernanceNote": "A soft, nuanced 'yes' when things aren't completely black and white. 'Irgendwie' adds 'sort of / in a way', and 'schon' gently tips the answer toward 'actually, yes'.",
         "synonyms": [
           "Eigentlich schon.",
           "Ja, schon ein bisschen."
@@ -5844,7 +5844,7 @@
           "schon (actually yes)",
           "na ja (well)"
         ],
-        "b1ExamTip": "In casual conversations, „schon“ after „ja“ or „irgendwie“ means „yeah, I suppose so“—super helpful for nuanced answers!"
+        "b1ExamTip": "Adding 'schon' after 'ja' or 'irgendwie' lets you say 'yeah, I suppose so' without sounding overly definite."
       }
     },
     {
@@ -5882,7 +5882,7 @@
       "exampleDe": "Felix: Ich bin heute leider etwas langsam beim Antworten.\nLena: Haha, ich merke schon!",
       "exampleEn": "Felix: Sadly I’m a bit slow at replying today.\nLena: Haha, I can tell!",
       "anatomy": {
-        "caseGovernanceNote": "Here „merken“ has no reflexive pronoun and means „to notice / to tell“. Pairing it with „schon“ conveys a knowing, playful smile („Yeah, I’ve noticed!“).",
+        "caseGovernanceNote": "Said with a knowing smile when a friend admits something you already picked up on. Here 'merken' means 'to notice', and 'schon' adds a playful 'yeah, I see it'.",
         "synonyms": [
           "Das sehe ich schon!",
           "Ist mir schon aufgefallen!"
@@ -5899,7 +5899,7 @@
           "bemerken (to notice)",
           "aufmerken (to pay attention)"
         ],
-        "b1ExamTip": "Great playful reaction whenever a friend confesses something you already spotted five minutes ago."
+        "b1ExamTip": "Use 'Ich merke schon!' playfully whenever a friend finally confesses something obvious you spotted minutes ago."
       }
     },
     {
@@ -5937,7 +5937,7 @@
       "exampleDe": "Felix: Ich glaube, ich werde langsam alt für so lange Zugfahrten.\nLena: Haha, das hast du jetzt nicht wirklich gesagt!",
       "exampleEn": "Felix: I think I’m slowly getting too old for train rides this long.\nLena: Haha, you didn’t actually just say that!",
       "anatomy": {
-        "caseGovernanceNote": "„Jetzt“ here isn’t strictly about clock time—it adds vivid „wait, right here in front of me?!“ surprise to the teasing reaction.",
+        "caseGovernanceNote": "Mock shock and laughter when a friend makes a cheeky joke or blurts something outrageous. Here 'jetzt' isn't about the clock—it adds vivid 'right here in front of me?!' energy.",
         "synonyms": [
           "Das meinst du jetzt nicht ernst!",
           "Nicht dein Ernst!"
@@ -5954,7 +5954,7 @@
           "sagen (to say)",
           "ernst meinen (to mean seriously)"
         ],
-        "b1ExamTip": "Also memorize the punchy 3-word cousin: „Nicht dein Ernst!“ (No way / You’re kidding me!)."
+        "b1ExamTip": "For an even punchier version when you can't believe what you just heard, say 'Nicht dein Ernst!' (No way!)."
       }
     },
     {
@@ -5992,7 +5992,7 @@
       "exampleDe": "Felix: War das Essen in der Markthalle wirklich so lecker?\nLena: Und wie! Da müssen wir nächstes Mal zusammen hin.",
       "exampleEn": "Felix: Was the food at the market hall really that good?\nLena: You bet! We have to go there together next time.",
       "anatomy": {
-        "caseGovernanceNote": "Literally „And how!“. Two tiny words that carry way more warmth and punch than a plain „Ja“.",
+        "caseGovernanceNote": "Two tiny words that pack way more excitement than a plain 'Ja'. Literally 'And how!', friends say it to strongly agree with a feeling or question.",
         "synonyms": [
           "Auf jeden Fall!",
           "Aber hallo!",
@@ -6009,7 +6009,7 @@
           "wie (how)",
           "und (and)"
         ],
-        "b1ExamTip": "Instant fluency upgrade: next time someone asks „War es gut?“ or „Bist du müde?“, fire back „Und wie!“."
+        "b1ExamTip": "Next time someone asks 'War es gut?' or 'Bist du müde?', reply 'Und wie!' for an instant natural boost."
       }
     },
     {
@@ -6047,7 +6047,7 @@
       "exampleDe": "Lena: Oh, das hätte ich von dir gar nicht erwartet!\nFelix: Haha, warum so überrascht?",
       "exampleEn": "Lena: Oh, I wouldn’t have expected that from you at all!\nFelix: Haha, why so surprised?",
       "anatomy": {
-        "caseGovernanceNote": "Dropping „bist du“ makes „Warum so + Adjektiv?“ crisp and lively: „Warum so still?“, „Warum so spät?“, „Warum so überrascht?“.",
+        "caseGovernanceNote": "Playful teasing when friends act amazed by something you did or know. Leaving out 'bist du' keeps the question snappy—just like 'Warum so still?' (Why so quiet?).",
         "synonyms": [
           "Wieso schaust du so erstaunt?",
           "Hättest du das nicht gedacht?"
@@ -6064,7 +6064,7 @@
           "überrascht (surprised)",
           "die Überraschung (surprise)"
         ],
-        "b1ExamTip": "Great dinner-table comeback whenever friends act amazed by a hobby or skill of yours."
+        "b1ExamTip": "Drop 'Warum so überrascht?' with a grin at the dinner table whenever friends are shocked by one of your skills."
       }
     },
     {
@@ -6102,7 +6102,7 @@
       "exampleDe": "Lena: War der Film gestern wirklich so gruselig?\nFelix: Absolut nicht, wir haben die ganze Zeit gelacht!",
       "exampleEn": "Lena: Was the movie yesterday really that scary?\nFelix: Not at all, we laughed the whole time!",
       "anatomy": {
-        "caseGovernanceNote": "A crisp, emphatic „no“. Works both to deny an assumption playfully AND to reassure someone („Stört es dich?“ – „Absolut nicht!“).",
+        "caseGovernanceNote": "A clear, confident 'no' that works both for joking denials and warm reassurance. If someone asks 'Stört es dich?' (Does it bother you?), this puts them at ease right away.",
         "synonyms": [
           "Überhaupt nicht!",
           "Auf keinen Fall!",
@@ -6120,7 +6120,7 @@
           "absolut (absolutely)",
           "nicht (not)"
         ],
-        "b1ExamTip": "Works solo as a positive too: „Absolut!“ (= Totally! / Absolutely!)."
+        "b1ExamTip": "You can also use 'Absolut!' on its own as an enthusiastic 'Totally!' when you strongly agree."
       }
     },
     {
@@ -6158,7 +6158,7 @@
       "exampleDe": "Lena: Typisch, dass du dir den ganzen Urlaub nicht durchgeplant hast!\nFelix: Hey, was soll das denn heißen?",
       "exampleEn": "Lena: Typical that you didn’t plan out the whole vacation!\nFelix: Hey, what’s that supposed to mean?",
       "anatomy": {
-        "caseGovernanceNote": "„Was soll … heißen?“ = „What is … supposed to mean?“. Watch your tone: with a grin or laugh it’s classic playful banter; with a sharp tone it’s serious pushback.",
+        "caseGovernanceNote": "Depending on your tone, this is either playful banter with a grin or genuine pushback. 'Was soll ... heißen?' means 'What is ... supposed to mean?', softened by 'denn'.",
         "synonyms": [
           "Wie meinst du das denn?",
           "Was willst du damit sagen?"
@@ -6175,7 +6175,7 @@
           "heißen (to mean)",
           "denn (question particle)"
         ],
-        "b1ExamTip": "Essential phrase for teasing back at the dinner table—shows you caught the joke and can play along!"
+        "b1ExamTip": "Say it with a laugh to show you caught a friend's joke and are ready to tease right back."
       }
     },
     {
@@ -6213,7 +6213,7 @@
       "exampleDe": "Felix: Im Urlaub schalte ich das Handy auch mal für einen Tag aus.\nLena: Wichtig und richtig!",
       "exampleEn": "Felix: On vacation I even turn my phone off for a day sometimes.\nLena: Spot on and so important!",
       "anatomy": {
-        "caseGovernanceNote": "A catchy rhyming phrase („wichtig“ / „richtig“) widely used by young German speakers to enthusiastically endorse a healthy habit, smart decision, or good boundary.",
+        "caseGovernanceNote": "A catchy little rhyme ('wichtig' / 'richtig') very popular among younger German speakers. People say it to cheer on a smart choice, healthy boundary, or sensible habit.",
         "synonyms": [
           "Vollkommen richtig!",
           "Ganz genau!",
@@ -6230,7 +6230,7 @@
           "wichtig (important)",
           "richtig (right / correct)"
         ],
-        "b1ExamTip": "German speakers adore short rhyming pairs—drop „Wichtig und richtig!“ when a friend makes a sensible life choice and watch them smile."
+        "b1ExamTip": "Drop 'Wichtig und richtig!' when a friend decides to rest, go to bed early, or treat themselves—it always gets a smile."
       }
     },
     {
@@ -6268,7 +6268,7 @@
       "exampleDe": "Felix: Der Film war am Ende zum Glück gar nicht so gruselig.\nLena: Zum Glück, sonst hätte ich nicht schlafen können!",
       "exampleEn": "Felix: Luckily the movie wasn’t that scary in the end.\nLena: Thank goodness, otherwise I wouldn’t have been able to sleep!",
       "anatomy": {
-        "caseGovernanceNote": "Works standalone („Zum Glück!“) OR at Position 1 of a sentence, triggering verb inversion: „Zum Glück HAT es nicht geregnet“.",
+        "caseGovernanceNote": "Instant relief when a close call turns out fine. Literally 'to luck', you can say it alone as a reaction or put it at the start of a sentence.",
         "synonyms": [
           "Gott sei Dank!",
           "Glücklicherweise!",
@@ -6287,7 +6287,7 @@
           "glücklich (happy)",
           "glücklicherweise (luckily)"
         ],
-        "b1ExamTip": "Much easier to pronounce on the fly than „glücklicherweise“—use „Zum Glück!“ daily."
+        "b1ExamTip": "Use 'Zum Glück!' in everyday conversation—it's much quicker and warmer than the stiff word 'glücklicherweise'."
       }
     },
     {
@@ -6325,7 +6325,7 @@
       "exampleDe": "Lena: Ich musste vor dem Master erst noch mein Praktikum abschließen.\nFelix: Ach so, verstehe! Deshalb hattest du eine Pause von Prüfungen.",
       "exampleEn": "Lena: Before my master’s I first had to finish my internship.\nFelix: Oh I see, got it! That’s why you had a break from exams.",
       "anatomy": {
-        "caseGovernanceNote": "„Ach so!“ is the single most iconic German „ohhh, now I get it!“ sound (literally the spirit behind „Achsoo“!). Pairing it with „verstehe“ shows active listening.",
+        "caseGovernanceNote": "The classic German lightbulb moment when something finally clicks. 'Ach so!' is the go-to sound for 'ohhh, now I get it!', and adding 'verstehe' shows you're following along.",
         "synonyms": [
           "Aha, alles klar!",
           "Jetzt verstehe ich!"
@@ -6341,7 +6341,7 @@
           "verstehen (to understand)",
           "verständlich (understandable)"
         ],
-        "b1ExamTip": "Whenever something clicks mid-conversation, „Ach so, verstehe!“ sounds 10x more natural than „Ich verstehe es jetzt“."
+        "b1ExamTip": "Whenever something clicks mid-chat, 'Ach so, verstehe!' sounds much more natural than a full 'Ich verstehe es jetzt'."
       }
     },
     {
@@ -6379,7 +6379,7 @@
       "exampleDe": "Lena: Keine Sorge, wir treffen uns erst morgen, nicht heute!\nFelix: Puh, ich dachte schon, ich hätte den Termin verpasst!",
       "exampleEn": "Lena: Don’t worry, we’re meeting tomorrow, not today!\nFelix: Phew, I thought for a second I had missed our plans!",
       "anatomy": {
-        "caseGovernanceNote": "„Ich dachte schon!“ expresses relief or amusement when a surprising misunderstanding gets cleared up. You can end right after „schon!“ or add what you feared.",
+        "caseGovernanceNote": "Relief mixed with amusement right after a brief misunderstanding clears up. You can stop right after 'schon!' or add whatever silly thing you feared for a moment.",
         "synonyms": [
           "Na, da bin ich beruhigt!",
           "Ich habe schon einen Schreck bekommen!"
@@ -6396,7 +6396,7 @@
           "dachte (thought)",
           "schon (already / for a second)"
         ],
-        "b1ExamTip": "Always use Präteritum „Ich dachte“ (not „Ich habe gedacht“) in spoken German—it’s shorter and far more natural."
+        "b1ExamTip": "Stick to short 'Ich dachte' rather than 'Ich habe gedacht' in casual conversation—it flows much faster."
       }
     },
     {
@@ -6434,7 +6434,7 @@
       "exampleDe": "Lena: So spät erst zu Hause?\nFelix: Ja, ich war vorher noch bei einer Feier!",
       "exampleEn": "Lena: Home only this late?\nFelix: Yeah, before that I was still at a party!",
       "anatomy": {
-        "caseGovernanceNote": "„Vorher noch“ (beforehand / earlier still) smoothly explains why something happened late. After „bei“, feminine „eine Feier“ becomes Dative „einer Feier“.",
+        "caseGovernanceNote": "Handy when explaining why you arrived late or how your evening unfolded. 'Vorher noch' smoothly sets up 'earlier, before that', and 'bei' works naturally for parties or gatherings.",
         "synonyms": [
           "Davor war ich noch auf einer Party."
         ],
@@ -6450,7 +6450,7 @@
           "die Feier (celebration / party)",
           "feiern (to celebrate)"
         ],
-        "b1ExamTip": "Pair „vorher“ (before) and „nachher / danach“ (afterwards) to tell clear, chronological stories in German."
+        "b1ExamTip": "Pair 'vorher' (beforehand) with 'danach' (afterwards) to keep your weekend stories clear and easy to follow."
       }
     },
     {
@@ -6488,7 +6488,7 @@
       "exampleDe": "Lena: Hat die Heimfahrt so lange gedauert?\nFelix: Nein, ich bin einfach erst spät losgefahren.",
       "exampleEn": "Lena: Did the drive home take that long?\nFelix: No, I just only headed out late.",
       "anatomy": {
-        "caseGovernanceNote": "„Losfahren“ (to head out by car/train/bike) takes „sein“ in Perfekt and puts „-ge-“ between the separable prefix and stem: „los-ge-fahren“.",
+        "caseGovernanceNote": "Used when talking about leaving by car, train, or bike. In German, 'erst' means 'only / not until' for time, while 'nur' is for amounts, and 'losfahren' means 'to set off'.",
         "synonyms": [
           "Ich bin erst spät los.",
           "Ich bin spät aufgebrochen."
@@ -6505,7 +6505,7 @@
           "losgehen (to walk off / start)",
           "abfahren (to depart)"
         ],
-        "b1ExamTip": "In casual speech, Germans even drop „gefahren“ and say „Ich bin erst um eins los!“—knowing the full „losgefahren“ helps you understand both."
+        "b1ExamTip": "In fast everyday speech, Germans often drop 'gefahren' and just say 'Ich bin erst um eins los!'."
       }
     },
     {
@@ -6543,7 +6543,7 @@
       "exampleDe": "Lena: Wie lange brauchst du bis in die Innenstadt?\nFelix: So rund eine Stunde mit der Bahn.",
       "exampleEn": "Lena: How long does it take you to get downtown?\nFelix: Roughly an hour by train.",
       "anatomy": {
-        "caseGovernanceNote": "„Rund“ before a number or duration means „roughly / around“ (just like „ungefähr“ or „etwa“). Adding „so“ in front („so rund“, „so ungefähr“) makes estimates sound super conversational.",
+        "caseGovernanceNote": "A casual ballpark answer when someone asks how long a trip or task takes. 'Rund' means 'roughly / around', and putting 'so' in front keeps the estimate relaxed.",
         "synonyms": [
           "Ungefähr eine Stunde.",
           "Etwa eine Stunde.",
@@ -6561,7 +6561,7 @@
           "ungefähr (approximately)",
           "die Stunde (hour)"
         ],
-        "b1ExamTip": "Use „so rund …“ or „so gegen …“ (for clock times: „so gegen sieben“) to sound effortlessly relaxed when estimating."
+        "b1ExamTip": "Use 'so rund ...' for durations and 'so gegen ...' for clock times ('so gegen sieben') when estimating casually."
       }
     },
     {
@@ -6599,7 +6599,7 @@
       "exampleDe": "Lena: Wann seid ihr morgen ungefähr im Café?\nFelix: Gegen zehn – je nachdem, wann wir losfahren.",
       "exampleEn": "Lena: Roughly when will you be at the café tomorrow?\nFelix: Around ten—depending on when we head out.",
       "anatomy": {
-        "caseGovernanceNote": "„Je nachdem“ works both standalone („Je nachdem!“ = „Depends!“) and before any question word („wann“, „wo“, „wie“, „ob“), which kicks the conjugated verb to the end.",
+        "caseGovernanceNote": "A practical way to keep plans flexible until details are settled. 'Je nachdem' means 'depending on'—and it also works completely on its own as a crisp 'Depends!'.",
         "synonyms": [
           "Es kommt darauf an, wann wir losfahren."
         ],
@@ -6614,7 +6614,7 @@
           "je nachdem (depending on)",
           "nachdem (after)"
         ],
-        "b1ExamTip": "Just saying „Je nachdem!“ is a super crisp one-chunk answer when someone asks „How much does it cost?“ or „How long does it take?“."
+        "b1ExamTip": "Next time someone asks 'How long does it take?' or 'How much is it?', try answering with a crisp 'Je nachdem!'."
       }
     },
     {
@@ -6652,7 +6652,7 @@
       "exampleDe": "Lena: Bist du froh, dass du gestern noch zur Feier gegangen bist?\nFelix: Ja, es war zwar spät, aber echt schön!",
       "exampleEn": "Lena: Are you glad you still went to the party yesterday?\nFelix: Yes, it was late, sure, but really lovely!",
       "anatomy": {
-        "caseGovernanceNote": "„Zwar …, aber …“ is one of the easiest and smartest-sounding A2 connectors: „zwar“ concedes a small downside, and „aber“ brings the positive twist—without changing verb position!",
+        "caseGovernanceNote": "A balanced way to sum up an evening or trip. 'Zwar ..., aber ...' gently admits a small downside ('sure, it was late') before landing on the positive takeaway.",
         "synonyms": [
           "Es war spät, aber trotzdem super!"
         ],
@@ -6668,7 +6668,7 @@
           "aber (but)",
           "echt (really)"
         ],
-        "b1ExamTip": "Use „zwar …, aber …“ whenever you review a restaurant, movie, or trip—it makes your German sound effortlessly structured."
+        "b1ExamTip": "Use 'zwar ..., aber ...' whenever you review a restaurant, movie, or trip to sound thoughtful and natural."
       }
     },
     {
@@ -6706,7 +6706,7 @@
       "exampleDe": "Lena: Wie sah euer Abend gestern aus?\nFelix: Wir waren erst im Café und dann noch in einer Bar.",
       "exampleEn": "Lena: What did your evening look like yesterday?\nFelix: First we went to a café and then also to a bar.",
       "anatomy": {
-        "caseGovernanceNote": "Notice „erst … und dann noch …“ (first … and then on top of that …). With „sein“ („Wir waren …“), static locations take Dative: „im Café“ (in dem), „in einer Bar“ (feminine).",
+        "caseGovernanceNote": "Everyday storytelling when recapping a night out. Saying 'erst ... und dann noch ...' gives your story a natural 'first we did this, and then on top of that...' flow.",
         "synonyms": [
           "Zuerst waren wir im Café, danach noch in einer Bar."
         ],
@@ -6721,7 +6721,7 @@
           "erst (first)",
           "dann noch (and then also)"
         ],
-        "b1ExamTip": "Adding „noch“ after „dann“ („und dann noch…“) gives your weekend stories natural German momentum."
+        "b1ExamTip": "Slipping 'noch' after 'dann' ('und dann noch...') makes weekend recaps sound effortlessly lively."
       }
     },
     {
@@ -6759,7 +6759,7 @@
       "exampleDe": "Lena: Geht ihr eigentlich oft zusammen ins Kino?\nFelix: Immer am Wochenende, wenn wir Zeit finden.",
       "exampleEn": "Lena: Do you guys actually go to the movies together often?\nFelix: Always on the weekend, whenever we find time.",
       "anatomy": {
-        "caseGovernanceNote": "„Zeit finden“ (to find time) takes no article. If „Wenn wir Zeit finden“ comes FIRST, the main clause starts immediately with the conjugated verb: „Wenn wir Zeit finden, GEHEN wir …“.",
+        "caseGovernanceNote": "A warm, low-pressure way to float future plans with a friend. Notice German says 'Zeit finden' with no 'the' or 'some' in front of 'Zeit'.",
         "synonyms": [
           "Wenn es zeitlich passt.",
           "Sobald wir Zeit haben."
@@ -6776,7 +6776,7 @@
           "finden (to find)",
           "zeitlich (time-wise)"
         ],
-        "b1ExamTip": "Remember „wenn“ = both „if“ and „whenever“ for present/repeated actions!"
+        "b1ExamTip": "Remember that 'wenn' pulls double duty in everyday talk, covering both 'if' and 'whenever' for present or repeated plans."
       }
     },
     {
@@ -6814,7 +6814,7 @@
       "exampleDe": "Lena: Seid ihr schon in Amsterdam?\nFelix: Noch nicht ganz, aber wir sind schon über die Grenze!",
       "exampleEn": "Lena: Are you in Amsterdam yet?\nFelix: Not quite yet, but we’re already across the border!",
       "anatomy": {
-        "caseGovernanceNote": "„Über“ is a two-way preposition: crossing a border implies motion across, so it takes Accusative („über die Grenze“). The participle „gefahren“ is often implied and dropped in speech.",
+        "caseGovernanceNote": "A classic travel update texted from a train or car in Europe. In casual chat, Germans say 'wir sind über die Grenze' and leave 'gefahren' understood without saying it.",
         "synonyms": [
           "Wir haben die Grenze gerade überquert."
         ],
@@ -6829,7 +6829,7 @@
           "die Grenze, -n (border)",
           "überqueren (to cross)"
         ],
-        "b1ExamTip": "Super relatable in Europe where train rides cross borders all the time!"
+        "b1ExamTip": "Send this quick update on cross-border train rides—it's much snappier than spelling out the full 'we drove' phrasing."
       }
     },
     {
@@ -6867,7 +6867,7 @@
       "exampleDe": "Lena: Seid ihr schon da?\nFelix: Nein, wir sitzen noch im Zug nach Rotterdam.",
       "exampleEn": "Lena: Are you there yet?\nFelix: No, we’re still sitting on the train to Rotterdam.",
       "anatomy": {
-        "caseGovernanceNote": "In German you sit „in“ a train/bus/car (not „on“!): „im Zug“, „im Bus“, „im Auto“ (all Dative because „sitzen“ answers „Wo?“).",
+        "caseGovernanceNote": "A quick 'on my way' text or call update. In German you sit 'in' a train ('im Zug'), never 'on' it ('auf dem Zug' would mean on the roof!).",
         "synonyms": [
           "Wir sind noch im Zug.",
           "Wir sind noch mit der Bahn unterwegs."
@@ -6884,7 +6884,7 @@
           "sitzen (to sit)",
           "einsteigen / aussteigen (to board / get off)"
         ],
-        "b1ExamTip": "Avoid translating English „on the train“ as „auf dem Zug“ (that means on the roof!)—always say „im Zug“."
+        "b1ExamTip": "Same rule for all transit: always say 'im Zug', 'im Bus', or 'im Auto' rather than translating English 'on'."
       }
     },
     {
@@ -6922,7 +6922,7 @@
       "exampleDe": "Lena: Ihr wart ja fast zehn Stunden unterwegs – war die Fahrt anstrengend?\nFelix: Eigentlich nicht, im ICE war es total entspannt.",
       "exampleEn": "Lena: You were on the road for almost ten hours—was the trip tiring?\nFelix: Actually not, it was totally chill on the ICE.",
       "anatomy": {
-        "caseGovernanceNote": "„Anstrengend“ (tiring / exhausting) is an essential A2 adjective for trips, workouts, workdays, and exams. Notice „die Fahrt“ covers train, bus, and car rides.",
+        "caseGovernanceNote": "A caring question when greeting friends who just traveled to visit you. 'Die Fahrt' covers car, bus, and train rides, and 'anstrengend' means 'tiring' or 'draining'.",
         "synonyms": [
           "War es sehr stressig unterwegs?",
           "Seid ihr sehr kaputt von der Fahrt?"
@@ -6939,7 +6939,7 @@
           "anstrengend (tiring)",
           "sich anstrengen (to make an effort)"
         ],
-        "b1ExamTip": "Pair with „Wie war denn die Fahrt?“ whenever greeting friends who just traveled to visit you."
+        "b1ExamTip": "Mix it up with 'Wie war denn die Fahrt?' (So how was the ride?) right when someone arrives at your door."
       }
     },
     {
@@ -6977,7 +6977,7 @@
       "exampleDe": "Lena: Habt ihr für morgen schon Tickets oder Museen gebucht?\nFelix: So richtig noch gar nichts, wir entscheiden das beim Frühstück.",
       "exampleEn": "Lena: Have you already booked tickets or museums for tomorrow?\nFelix: Nothing really yet, we’ll decide over breakfast.",
       "anatomy": {
-        "caseGovernanceNote": "„Noch gar nichts“ (nothing at all yet) + „so richtig“ (really/properly) is a super idiomatic spoken phrase for „nothing set in stone yet“.",
+        "caseGovernanceNote": "Said when someone asks about your weekend plans and nothing is set in stone. Putting 'so richtig' before 'noch gar nichts' softens the answer into casual, friendly German.",
         "synonyms": [
           "Noch nichts Konkretes.",
           "Bisher noch gar nichts."
@@ -6994,7 +6994,7 @@
           "gar nichts (nothing at all)",
           "noch nicht (not yet)"
         ],
-        "b1ExamTip": "Notice how „so richtig“ softens negatives across German: „Ich habe noch nicht so richtig Hunger“ (I’m not really hungry yet)."
+        "b1ExamTip": "'So richtig' softens other negatives too, like 'Ich habe noch nicht so richtig Hunger' (I'm not really hungry yet)."
       }
     },
     {
@@ -7032,7 +7032,7 @@
       "exampleDe": "Lena: Wann seid ihr heute Morgen los?\nFelix: Wir sind gegen zwölf losgefahren und waren abends am Ziel.",
       "exampleEn": "Lena: When did you leave this morning?\nFelix: We headed out around twelve and reached our destination in the evening.",
       "anatomy": {
-        "caseGovernanceNote": "Compare „um zwölf“ (at twelve sharp) vs. „gegen zwölf“ (around twelve). You don’t even need „Uhr“ after „gegen“ in spoken German!",
+        "caseGovernanceNote": "Used when telling a friend roughly when you hit the road. Compare 'um zwölf' (at twelve sharp) with 'gegen zwölf' (around twelve)—no need to add 'Uhr' after 'gegen'.",
         "synonyms": [
           "Wir sind so um zwölf los.",
           "Gegen Mittag sind wir gestartet."
@@ -7048,7 +7048,7 @@
           "gegen (around / toward)",
           "losfahren (to drive off)"
         ],
-        "b1ExamTip": "Use „gegen + Uhrzeit“ when making relaxed dinner plans with friends („Komm einfach gegen sieben vorbei!“)."
+        "b1ExamTip": "Use 'gegen' with a time whenever making relaxed plans with friends, like 'Komm einfach gegen sieben vorbei!'."
       }
     },
     {
@@ -7086,7 +7086,7 @@
       "exampleDe": "Felix: Wir haben in Köln nur vier Minuten Umstieg – hoffentlich sind wir pünktlich da.\nLena: Viel Glück, das klappt bestimmt!",
       "exampleEn": "Felix: We only have a four-minute transfer in Cologne—hopefully we’ll get there on time.\nLena: Good luck, I’m sure it’ll work out!",
       "anatomy": {
-        "caseGovernanceNote": "Using „Hoffentlich“ at Position 1 skips the „dass“-clause completely—just put the verb right in Position 2: „Hoffentlich klappt es!“, „Hoffentlich regnet es nicht!“.",
+        "caseGovernanceNote": "Said when watching the clock on the way to meet someone. Starting straight with 'Hoffentlich' skips needing 'Ich hoffe, dass...' and keeps the sentence quick and punchy.",
         "synonyms": [
           "Ich hoffe, wir schaffen es pünktlich."
         ],
@@ -7102,7 +7102,7 @@
           "hoffen (to hope)",
           "pünktlich (on time)"
         ],
-        "b1ExamTip": "Swap „Ich hoffe, dass…“ for „Hoffentlich + Verb…“ in fast conversation—way snappier!"
+        "b1ExamTip": "Swap 'Ich hoffe, dass...' for 'Hoffentlich...' in fast conversation—it's shorter and sounds way more natural."
       }
     },
     {
@@ -7140,7 +7140,7 @@
       "exampleDe": "Lena: Ist so eine lange Zugfahrt nicht total nervig?\nFelix: Gar nicht, im ICE ist das echt entspannt!",
       "exampleEn": "Lena: Isn’t such a long train ride totally annoying?\nFelix: Not at all, on the ICE it’s really relaxed!",
       "anatomy": {
-        "caseGovernanceNote": "„Entspannt“ is the natural German word for English „chill / laid-back / relaxed“—works for train rides, people, weekends, and workdays!",
+        "caseGovernanceNote": "A go-to compliment for an easygoing trip, calm workday, or laid-back friend. 'Entspannt' is the most natural German word for 'chill' or 'relaxed'.",
         "synonyms": [
           "Das ist richtig locker.",
           "Das ist total angenehm."
@@ -7157,7 +7157,7 @@
           "sich entspannen (to relax)",
           "die Entspannung (relaxation)"
         ],
-        "b1ExamTip": "Use „echt entspannt“ instead of English „chill“ when speaking German—it sounds 100% native and clean."
+        "b1ExamTip": "Reach for 'echt entspannt' instead of borrowing English 'chill'—it works everywhere and sounds completely natural."
       }
     },
     {
@@ -7195,7 +7195,7 @@
       "exampleDe": "Felix: Wir fahren von zwölf bis zweiundzwanzig Uhr mit dem Zug.\nLena: Oh, das hört sich ganz schön anstrengend an!",
       "exampleEn": "Felix: We’re on the train from twelve to ten p.m.\nLena: Oh, that sounds pretty exhausting!",
       "anatomy": {
-        "caseGovernanceNote": "Big German false-friend alert: „ganz schön“ before an adjective NEVER means „quite pretty“—it means „pretty / quite / seriously“ („ganz schön kalt“, „ganz schön teuer“, „ganz schön anstrengend“)!",
+        "caseGovernanceNote": "Warm sympathy when a friend describes a tough day or packed schedule. Watch out: 'ganz schön' here doesn't mean 'quite pretty'—before a describing word it means 'pretty / really'.",
         "synonyms": [
           "Das klingt echt hart.",
           "Das klingt nach viel Stress."
@@ -7212,7 +7212,7 @@
           "ganz schön (pretty / quite)",
           "anstrengend (exhausting)"
         ],
-        "b1ExamTip": "Start noticing „ganz schön“ in spoken German—you’ll hear it everywhere once you know it means „pretty / quite“!"
+        "b1ExamTip": "Once you know 'ganz schön' means 'pretty / seriously' ('ganz schön kalt', 'ganz schön teuer'), you'll hear it everywhere!"
       }
     },
     {
@@ -7250,7 +7250,7 @@
       "exampleDe": "Felix: Es gibt hier so tolle kleine Läden – vielleicht bringe ich ja etwas mit!\nLena: Ach wie lieb von dir!",
       "exampleEn": "Felix: There are such great little shops here—maybe I’ll bring something back!\nLena: Aw, how sweet of you!",
       "anatomy": {
-        "caseGovernanceNote": "„Mitbringen“ (separable) means „to bring along / bring back as a gift“. Putting „Vielleicht“ in Position 1 puts „bringe“ in Position 2, and „ja“ makes the suggestion sound lighthearted.",
+        "caseGovernanceNote": "A sweet, playful hint when you're traveling or heading to a friend's place. 'Mitbringen' means 'to bring along', and 'ja' makes the offer sound light and cheerful.",
         "synonyms": [
           "Ich schaue mal, ob ich dir etwas Schönes finde."
         ],
@@ -7266,7 +7266,7 @@
           "das Mitbringsel (small souvenir)",
           "bringen (to bring)"
         ],
-        "b1ExamTip": "At dinner invitations, always ask: „Soll ich etwas mitbringen?“ (Should I bring anything?)."
+        "b1ExamTip": "Before heading to someone's dinner or party, always ask: 'Soll ich etwas mitbringen?' (Should I bring anything?)."
       }
     },
     {
@@ -7304,7 +7304,7 @@
       "exampleDe": "Lena: Ist dein Rucksack wirklich schon komplett voll?\nFelix: Ja, mein dicker Pullover hat gar nicht mehr reingepasst!",
       "exampleEn": "Lena: Is your backpack really completely full already?\nFelix: Yeah, my thick sweater didn’t even fit in anymore!",
       "anatomy": {
-        "caseGovernanceNote": "„Reinpassen“ (spoken form of „hineinpassen“) means „to fit inside“. Notice „nicht mehr“ = „no longer / not anymore“.",
+        "caseGovernanceNote": "Said when zipping up an overstuffed suitcase or packing a bag. 'Reinpassen' is the casual spoken form of 'hineinpassen' (to fit inside), and 'nicht mehr' means 'no longer'.",
         "synonyms": [
           "Dafür war kein Platz mehr.",
           "Es passt nicht mehr rein."
@@ -7321,7 +7321,7 @@
           "passen (to fit)",
           "der Platz (space)"
         ],
-        "b1ExamTip": "Useful both for suitcases and for a full stomach after dinner: „Es passt nichts mehr rein!“ (I’m completely stuffed!)."
+        "b1ExamTip": "It works at the dinner table too—pat your stomach and laugh, 'Es passt nichts mehr rein!' (I'm completely stuffed!)."
       }
     },
     {
@@ -7359,7 +7359,7 @@
       "exampleDe": "Lena: Wolltest du heute Abend nicht eigentlich zu Hause bleiben?\nFelix: Ja, das war eigentlich nicht geplant, aber Jonas hat spontan angerufen.",
       "exampleEn": "Lena: Didn’t you actually want to stay home tonight?\nFelix: Yeah, that wasn’t actually planned, but Jonas called out of the blue.",
       "anatomy": {
-        "caseGovernanceNote": "„Eigentlich“ + „nicht“ („actually not“) gently explains a change of plans or surprise without sounding defensive.",
+        "caseGovernanceNote": "A gentle way to explain an unexpected detour or change of plans without sounding defensive. 'Eigentlich' adds that casual 'actually / to be honest' touch.",
         "synonyms": [
           "Das hat sich spontan ergeben.",
           "Das hatte ich gar nicht vor."
@@ -7376,7 +7376,7 @@
           "geplant (planned)",
           "eigentlich (actually)"
         ],
-        "b1ExamTip": "Starting a sentence with „Eigentlich …“ almost always signals a coming „aber …“ twist in German!"
+        "b1ExamTip": "When someone starts a sentence with 'Eigentlich ...' in German, listen closely—an 'aber ...' twist is almost always coming next!"
       }
     },
     {
@@ -7414,7 +7414,7 @@
       "exampleDe": "Felix: Keine Sorge, ich habe sogar noch einen extra Beutel im Rucksack!\nLena: Perfekt vorbereitet!",
       "exampleEn": "Felix: Don’t worry, I even have an extra tote bag in my backpack!\nLena: Perfectly prepared!",
       "anatomy": {
-        "caseGovernanceNote": "„Vorbereiten“ takes no extra „-ge-“ because „be-“ is an inseparable prefix inside the verb: „vor-bereitet“. Pair with „auf + Akk.“ („auf die Prüfung vorbereitet“).",
+        "caseGovernanceNote": "Said admiringly—or teasingly—when a friend pulls out tissues, snacks, or an umbrella right on cue. Note how 'vorbereitet' stays compact without an extra '-ge-' in the middle.",
         "synonyms": [
           "Bestens vorbereitet!",
           "Du hast an alles gedacht!"
@@ -7431,7 +7431,7 @@
           "die Vorbereitung (preparation)",
           "vorbereitet (prepared)"
         ],
-        "b1ExamTip": "Fun short reaction whenever a friend pulls out snacks, tissues, or an umbrella right when needed."
+        "b1ExamTip": "Pair it with 'auf' when naming the event: 'Ich bin gut auf das Gespräch vorbereitet' (I'm well prepared for the talk)."
       }
     },
     {
@@ -7469,7 +7469,7 @@
       "exampleDe": "Lena: Ach, ich dachte, wir probieren das zusammen aus!\nFelix: Das geht natürlich auch, dann warten wir noch ein bisschen.",
       "exampleEn": "Lena: Oh, I thought we were going to try that together!\nFelix: That works too, of course—we’ll just wait a little bit then.",
       "anatomy": {
-        "caseGovernanceNote": "„Gehen“ is German’s Swiss-army verb for „to work / be possible“: „Geht es am Freitag?“ (Does Friday work?), „Das geht klar!“ (Sounds good / consider it done!).",
+        "caseGovernanceNote": "A friendly way to accept an alternative plan or time. In German, 'gehen' doesn't just mean 'to walk'—it's the everyday word for 'to work out / be possible'.",
         "synonyms": [
           "Das passt natürlich auch!",
           "Das können wir gern so machen!"
@@ -7485,7 +7485,7 @@
           "gehen (to go / work)",
           "natürlich (of course)"
         ],
-        "b1ExamTip": "Use „Das geht!“ / „Das geht leider nicht“ for every scheduling conversation—simple and 100% idiomatic."
+        "b1ExamTip": "Rely on 'Das geht!' and 'Das geht leider nicht' for scheduling—they're simple, warm, and 100% everyday German."
       }
     },
     {
@@ -7523,7 +7523,7 @@
       "exampleDe": "Lena: Wollen wir nach deinem Urlaub zusammen trainieren gehen?\nFelix: Klar, da musst du nur ein bisschen warten!",
       "exampleEn": "Lena: Want to go work out together after your vacation?\nFelix: Sure, you’ll just have to wait a little bit!",
       "anatomy": {
-        "caseGovernanceNote": "„Da“ at Position 1 acts like „for that / in that case“, putting the modal verb „musst“ in Position 2 and pushing the infinitive „warten“ to the very end.",
+        "caseGovernanceNote": "A gentle 'hang tight' when someone is eager for news, food, or an update. 'Da' at the start neatly points back to 'for that' without repeating the topic.",
         "synonyms": [
           "Dafür brauchst du nur etwas Geduld."
         ],
@@ -7539,7 +7539,7 @@
           "abwarten (to wait and see)",
           "die Geduld (patience)"
         ],
-        "b1ExamTip": "Remember „warten auf + Akkusativ“ when naming who/what you’re waiting for: „Ich warte auf den Zug“."
+        "b1ExamTip": "When naming what you're waiting for, pair 'warten' with 'auf': 'Ich warte auf den Zug' (I'm waiting for the train)."
       }
     },
     {
@@ -7577,7 +7577,7 @@
       "exampleDe": "Lena: Wir haben von acht bis Mitternacht gequatscht!\nFelix: Oh wow, das ging aber lange!",
       "exampleEn": "Lena: We chatted from eight until midnight!\nFelix: Oh wow, that went on for a long time!",
       "anatomy": {
-        "caseGovernanceNote": "Inside a statement (not at the start!), „aber“ is NOT „but“—it’s an exclamation particle of pleasant surprise! Compare „Das ging aber schnell!“ (Wow, that was fast!) and „Das schmeckt aber gut!“ (Mmm, that tastes so good!).",
+        "caseGovernanceNote": "Surprised reaction when something took much longer than expected. When 'aber' sits inside a statement instead of at the front, it doesn't mean 'but'—it adds 'wow!' surprise.",
         "synonyms": [
           "Das hat aber lange gedauert!"
         ],
@@ -7593,7 +7593,7 @@
           "aber (surprise particle)",
           "lange (long)"
         ],
-        "b1ExamTip": "Unlock surprise-„aber“ at the dinner table: „Das schmeckt aber lecker!“ makes any host beam with joy."
+        "b1ExamTip": "Use surprise-'aber' at the dinner table too: 'Das schmeckt aber lecker!' (Mmm, this tastes so good!) makes any host smile."
       }
     },
     {
@@ -7631,7 +7631,7 @@
       "exampleDe": "Lena: Gehst du eigentlich oft ins Kino?\nFelix: So ab und zu mal, wenn ein richtig guter Film läuft.",
       "exampleEn": "Lena: Do you actually go to the movies often?\nFelix: Every now and then, when a really good movie is playing.",
       "anatomy": {
-        "caseGovernanceNote": "„Ab und zu“ (every now and then) is a fixed adverbial chunk. Framing it with „so … mal“ softens it into effortless spoken German.",
+        "caseGovernanceNote": "A laid-back answer when asked how often you do something, like cooking or going to the gym. Framing 'ab und zu' with 'so ... mal' sounds extra natural.",
         "synonyms": [
           "Hin und wieder.",
           "Ab und an.",
@@ -7649,7 +7649,7 @@
           "ab und zu (now and then)",
           "hin und wieder (occasionally)"
         ],
-        "b1ExamTip": "Upgrade your frequency answers beyond „manchmal“—„ab und zu“ sounds instantly more natural!"
+        "b1ExamTip": "Trade plain 'manchmal' (sometimes) for 'so ab und zu mal' to sound effortlessly relaxed in casual chats."
       }
     },
     {
@@ -7687,7 +7687,7 @@
       "exampleDe": "Lena: Wann warst du zuletzt im Urlaub in den Bergen?\nFelix: Im Februar, zusammen mit meiner Familie!",
       "exampleEn": "Lena: When was the last time you went on vacation in the mountains?\nFelix: In February, together with my family!",
       "anatomy": {
-        "caseGovernanceNote": "„Zuletzt“ is the sleek one-word equivalent of „das letzte Mal“ (the last time). Notice „im Urlaub“ = „in dem Urlaub“ (Dative masculine).",
+        "caseGovernanceNote": "Great small-talk starter over coffee or dinner. 'Zuletzt' is a sleek one-word way to say 'the last time', and 'im Urlaub' is short for 'in dem Urlaub'.",
         "synonyms": [
           "Wann warst du das letzte Mal …?"
         ],
@@ -7703,7 +7703,7 @@
           "das letzte Mal (the last time)",
           "der Urlaub (vacation)"
         ],
-        "b1ExamTip": "Swap the ending to spark great dinner-table stories: „Wann warst du zuletzt auf einem Konzert / in den Bergen?“."
+        "b1ExamTip": "Swap the ending to spark fun travel or weekend stories: 'Wann warst du zuletzt auf einem Konzert / in den Bergen?'."
       }
     },
     {
@@ -7741,7 +7741,7 @@
       "exampleDe": "Felix: Hier ist meine selbst getöpferte Vase – die Farbe hat leider ein bisschen gelitten.\nLena: Ach, die Schriftzeichen hast du trotzdem gut hinbekommen!",
       "exampleEn": "Felix: Here’s the vase I made in pottery—the paint sadly took a bit of a beating.\nLena: Aw, you still pulled off the lettering nicely!",
       "anatomy": {
-        "caseGovernanceNote": "Irregular Perfekt: „leiden → hat gelitten“. Used playfully for objects (a squished cake, a dented suitcase, messy pottery) just as much as for people!",
+        "caseGovernanceNote": "A humorous, understated way to describe something that got squished, dented, or worn out. Germans cheerfully use 'leiden' (to suffer) for cakes, suitcases, and DIY projects too!",
         "synonyms": [
           "Das hat etwas abbekommen.",
           "Das ist leider ein bisschen schiefgegangen."
@@ -7758,7 +7758,7 @@
           "gelitten (suffered)",
           "leider (unfortunately)"
         ],
-        "b1ExamTip": "A charming, slightly understated way to laugh off small everyday mishaps."
+        "b1ExamTip": "Keep this light phrase ready whenever you want to laugh off a minor everyday mishap or battered parcel."
       }
     },
     {
@@ -7796,7 +7796,7 @@
       "exampleDe": "Felix: Jonas hat gestern alle zum Lachen gebracht!\nLena: Warte kurz – sollte ich den kennen?",
       "exampleEn": "Felix: Jonas had everyone laughing yesterday!\nLena: Wait a second—should I know him?",
       "anatomy": {
-        "caseGovernanceNote": "In spoken German, „den / die / das“ is frequently used instead of „ihn / sie / es“ when pointing back to a name or movie just mentioned: „Sollte ich den kennen?“ (him), „Sollte ich die kennen?“ (her).",
+        "caseGovernanceNote": "Helpful when a friend drops a name, actor, or movie mid-story and you're lost. In casual talk, Germans often use 'den' instead of 'ihn' to point back to a guy.",
         "synonyms": [
           "Müsste ich ihn kennen?",
           "Wer ist das denn?"
@@ -7813,7 +7813,7 @@
           "sollen (should)",
           "bekannt (known)"
         ],
-        "b1ExamTip": "Great social rescue line when someone drops a friend’s name mid-story without introducing who they are!"
+        "b1ExamTip": "Ask 'Sollte ich die kennen?' for a woman, or 'Sollte ich das kennen?' for a show, song, or place."
       }
     },
     {
@@ -7851,7 +7851,7 @@
       "exampleDe": "Lena: Sollte ich Jonas kennen?\nFelix: Nein, keine Sorge – kannte ich vorher auch nicht!",
       "exampleEn": "Lena: Should I know Jonas?\nFelix: No, don’t worry—I didn’t know him before either!",
       "anatomy": {
-        "caseGovernanceNote": "Irregular Präteritum „kannte“ (from „kennen“) is very common in speech because it’s much shorter than „habe gekannt“. Works for people, cafés, bands, and dishes!",
+        "caseGovernanceNote": "Reassuring someone when a name or spot is unfamiliar—no need to feel out of the loop. Germans use short 'kannte' in speech instead of the longer 'habe gekannt'.",
         "synonyms": [
           "Habe ich vorher auch nicht gekannt."
         ],
@@ -7867,7 +7867,7 @@
           "kannte (knew)",
           "vorher (beforehand)"
         ],
-        "b1ExamTip": "Using „kannte“ instead of „habe gekannt“ is one of the few Präteritum verbs Germans prefer even in casual chat (alongside „war“, „hatte“, „wusste“, „dachte“)."
+        "b1ExamTip": "Short spoken past forms like 'kannte', 'war', 'hatte', 'wusste', and 'dachte' are much more natural in conversation than long forms."
       }
     },
     {
@@ -7905,7 +7905,7 @@
       "exampleDe": "Felix: Das ist der beste Freund von Mia.\nLena: Ach so, und wer ist das genau?",
       "exampleEn": "Felix: That’s Mia’s best friend.\nLena: Oh I see, and who is that exactly?",
       "anatomy": {
-        "caseGovernanceNote": "Adding „genau“ at the end of any W-question („Wer ist das genau?“, „Was machst du da genau?“, „Wo wohnt er genau?“) shows engaged curiosity.",
+        "caseGovernanceNote": "Asked to show friendly curiosity when a friend mentions someone new. Tacking 'genau' onto the end of a question makes it feel genuinely engaged rather than nosy.",
         "synonyms": [
           "Woher kennst du ihn?",
           "Wer ist denn das?"
@@ -7921,7 +7921,7 @@
           "wer (who)",
           "genau (exactly)"
         ],
-        "b1ExamTip": "„Was machst du da genau?“ is one of the best follow-up questions when someone tells you about their job or internship."
+        "b1ExamTip": "Try 'Was machst du da genau?' (What do you do there, exactly?) whenever someone mentions a new job or project."
       }
     },
     {
@@ -7959,7 +7959,7 @@
       "exampleDe": "Lena: Gehst du oft Karaoke singen?\nFelix: Nein, ich bin eher schlecht darin.",
       "exampleEn": "Lena: Do you go sing karaoke often?\nFelix: No, I’m pretty bad at it.",
       "anatomy": {
-        "caseGovernanceNote": "In German you are good/bad „in“ something („gut im Kochen“, „schlecht im Singen“), so „at it“ becomes „darin“ („Ich bin gut darin / schlecht darin“).",
+        "caseGovernanceNote": "Modest, lighthearted honesty when someone brings up a skill like singing or cooking. Because German says you're good or bad 'in' something, 'at it' turns into 'darin'.",
         "synonyms": [
           "Das kann ich nicht so gut.",
           "Das ist nicht meine Stärke."
@@ -7976,7 +7976,7 @@
           "eher (rather / pretty)",
           "schlecht (bad)"
         ],
-        "b1ExamTip": "Swap „schlecht“ for „gut“ when complimenting a friend: „Du bist echt gut darin!“ (You’re really good at it!)."
+        "b1ExamTip": "Flip it into a warm compliment for a friend by swapping one word: 'Du bist echt gut darin!' (You're really good at it!)."
       }
     },
     {
@@ -8014,7 +8014,7 @@
       "exampleDe": "Lena: Woher kennst du Mia und Jonas?\nFelix: Den kenne ich vom Sport, und Mia ist seine Freundin.",
       "exampleEn": "Lena: Where do you know Mia and Jonas from?\nFelix: I know him from sports, and Mia is his girlfriend.",
       "anatomy": {
-        "caseGovernanceNote": "Putting „Den“ (him) or „Die“ (her) in Position 1 connects directly to the name your friend just asked about! Use „von + Dat.“ for activities/work („vom Sport“, „von der Arbeit“) and „aus + Dat.“ for institutions („aus der Schule / Uni“).",
+        "caseGovernanceNote": "Answering how you met someone you just brought up. Starting with 'Den' (him) or 'Die' (her) ties straight back to the name, and 'vom' works for activities or work.",
         "synonyms": [
           "Wir kennen uns vom Sport.",
           "Ich habe ihn beim Sport kennengelernt."
@@ -8031,7 +8031,7 @@
           "kennenlernen (to meet)",
           "der Sport (sports)"
         ],
-        "b1ExamTip": "„Woher kennt ihr euch?“ (How do you guys know each other?) is one of the top icebreakers at any German party!"
+        "b1ExamTip": "Use 'vom' for activities and jobs ('vom Sport', 'von der Arbeit'), and 'aus' for schools or places ('aus der Uni')."
       }
     },
     {
@@ -8069,7 +8069,7 @@
       "exampleDe": "Lena: Gehst du am Sonntag wieder mit uns wandern?\nFelix: Sehr gern – wenn mein Knie mitmacht!",
       "exampleEn": "Lena: Are you coming hiking with us again on Sunday?\nFelix: Would love to—if my knee cooperates!",
       "anatomy": {
-        "caseGovernanceNote": "„Mitmachen“ means „to join in“ for people, AND „to cooperate / hold up“ for weather, body parts, or old cars („Wenn das Wetter mitmacht“, „Wenn das Auto mitmacht“)!",
+        "caseGovernanceNote": "A relatable 'fingers crossed' condition before a hike, run, or trip. 'Mitmachen' means 'to join in' for people, and 'to hold up / cooperate' for body parts, cars, or weather!",
         "synonyms": [
           "Wenn alles gut geht.",
           "Wenn das Wetter mitspielt."
@@ -8085,7 +8085,7 @@
           "mitmachen (to join in / cooperate)",
           "mitspielen (to play along)"
         ],
-        "b1ExamTip": "Swap „mein Knie“ for „das Wetter“ („Wenn das Wetter mitmacht!“)—you’ll use that every single spring and summer in Germany."
+        "b1ExamTip": "Swap 'mein Knie' for 'das Wetter' ('Wenn das Wetter mitmacht!')—you'll say that constantly when making outdoor plans in Germany."
       }
     },
     {
@@ -8123,7 +8123,7 @@
       "exampleDe": "Felix: Hast du noch Prüfungen diesen Monat?\nLena: Ja, am Dienstag und Freitag noch – dann bin ich endlich durch!",
       "exampleEn": "Felix: Do you still have exams this month?\nLena: Yes, Tuesday and Friday—then I’m finally done!",
       "anatomy": {
-        "caseGovernanceNote": "Plural indefinite nouns take zero article in German („Prüfungen“, „Fragen“, „Pläne“). Notice also Lena’s great follow-up: „dann bin ich durch!“ = „then I’m done with them!“.",
+        "caseGovernanceNote": "A standard check-in with university friends near the end of a term. Notice German doesn't put 'any' or 'some' before plural things like 'Prüfungen', 'Fragen', or 'Pläne'.",
         "synonyms": [
           "Schreibst du noch Klausuren?"
         ],
@@ -8139,7 +8139,7 @@
           "prüfen (to test / check)",
           "die Klausur (written uni exam)"
         ],
-        "b1ExamTip": "At German universities, written exams are often called „Klausuren“ („Ich schreibe eine Klausur“)."
+        "b1ExamTip": "At German universities, friends also often call written tests 'Klausuren' ('Ich schreibe morgen eine Klausur')."
       }
     },
     {
@@ -8177,7 +8177,7 @@
       "exampleDe": "Felix: Tut dir nicht leid, dass du das Fußballspiel verpasst hast?\nLena: Ach, das ist eh langweilig!",
       "exampleEn": "Felix: Aren’t you sorry you missed the soccer game?\nLena: Nah, that’s boring anyway!",
       "anatomy": {
-        "caseGovernanceNote": "„Eh“ is the ultra-common 2-letter spoken twin of „sowieso“ (anyway). You’ll hear it everywhere in everyday German: „Hier kennt mich eh keiner!“, „Spontan ist eh am besten!“.",
+        "caseGovernanceNote": "Breezy, casual dismissal when you don't mind skipping something. 'Eh' is the ultra-common two-letter twin of 'sowieso' (anyway) that Germans drop into almost every conversation.",
         "synonyms": [
           "Das ist sowieso langweilig."
         ],
@@ -8193,7 +8193,7 @@
           "langweilig (boring)",
           "die Langeweile (boredom)"
         ],
-        "b1ExamTip": "Recognizing „eh“ = „sowieso“ will immediately clarify hundreds of fast casual German sentences."
+        "b1ExamTip": "Remembering that 'eh' simply means 'anyway' ('sowieso') immediately unlocks hundreds of fast, casual German comments."
       }
     },
     {
@@ -8231,7 +8231,7 @@
       "exampleDe": "Lena: Allein ins Restaurant zu gehen finde ich irgendwie komisch.\nFelix: Wieso, was findest du daran denn schlimm?",
       "exampleEn": "Lena: Going to a restaurant alone feels kinda weird to me.\nFelix: Why, what do you find so bad about it?",
       "anatomy": {
-        "caseGovernanceNote": "„Daran“ combines „an + das“ to refer back to an idea or activity („about it“). „Denn“ keeps the question genuinely curious instead of confrontational.",
+        "caseGovernanceNote": "Curious, friendly follow-up when someone dislikes something you think is harmless. 'Daran' packs 'about it' into one word, while 'denn' keeps the question warm rather than snappy.",
         "synonyms": [
           "Was stört dich daran?",
           "Warum magst du das nicht?"
@@ -8248,7 +8248,7 @@
           "daran (about it)",
           "schlimm (bad)"
         ],
-        "b1ExamTip": "Great way to keep a lighthearted debate going over dinner—works with any adjective: „gut“, „lustig“, „schlimm“, „nervig“."
+        "b1ExamTip": "Swap 'schlimm' for 'gut', 'lustig', or 'nervig' to keep a lighthearted dinner-table debate rolling."
       }
     },
     {
@@ -8286,7 +8286,7 @@
       "exampleDe": "Lena: Spielst du noch jedes Wochenende im Verein?\nFelix: Nein, das mache ich schon seit Jahren nicht mehr.",
       "exampleEn": "Lena: Do you still play for a club every weekend?\nFelix: No, I haven’t done that in years.",
       "anatomy": {
-        "caseGovernanceNote": "Classic A2 grammar win: English says „I HAVEN’T done that in years“, but German uses PRESENT TENSE with „seit“ because the state still continues now! „Seit“ always takes Dative („seit Jahren“).",
+        "caseGovernanceNote": "Said when an old hobby or habit comes up in conversation. Unlike English 'I haven't done', German uses everyday present wording ('mache') with 'seit' because it's still true now.",
         "synonyms": [
           "Damit habe ich vor Jahren aufgehört."
         ],
@@ -8302,7 +8302,7 @@
           "das Jahr, -e (year)",
           "nicht mehr (no longer)"
         ],
-        "b1ExamTip": "Remember: „seit + Dativ“ + PRESENT tense („Ich mache das seit Jahren nicht mehr“) for anything still true today."
+        "b1ExamTip": "Whenever something started in the past and is still true today, pair 'seit' with a simple 'now' word like 'mache' or 'wohne'."
       }
     },
     {
@@ -8340,7 +8340,7 @@
       "exampleDe": "Lena: Kennst du dich mit moderner Kunst aus?\nFelix: Nein, ich habe kaum Ahnung davon, aber Museen mag ich trotzdem.",
       "exampleEn": "Lena: Do you know your way around modern art?\nFelix: No, I barely know anything about it, but I still like museums.",
       "anatomy": {
-        "caseGovernanceNote": "„Keine Ahnung!“ = „No idea!“, while „kaum Ahnung davon“ = „barely any clue about it“. Always pair „Ahnung“ with „von + Dativ“ or „davon“.",
+        "caseGovernanceNote": "Honest and relaxed when a topic comes up that you're no expert in. Pair 'Ahnung' (clue/idea) with 'davon' ('about it') or 'von' before naming the topic.",
         "synonyms": [
           "Ich weiß kaum etwas darüber.",
           "Keine Ahnung!"
@@ -8357,7 +8357,7 @@
           "ahnen (to suspect)",
           "kaum (barely)"
         ],
-        "b1ExamTip": "Also memorize the 2-word giant: „Keine Ahnung!“ (No idea / Beats me!)—used dozens of times a week."
+        "b1ExamTip": "Memorize the two-word powerhouse 'Keine Ahnung!' (No idea / Beats me!)—you'll hear and use it constantly."
       }
     },
     {
@@ -8395,7 +8395,7 @@
       "exampleDe": "Lena: In Hamburg gibt es die besten Fischbrötchen direkt am Hafen.\nFelix: Aha, damit kennst du dich gut aus!",
       "exampleEn": "Lena: In Hamburg the best fish sandwiches are right by the harbor.\nFelix: Aha, you really know your stuff with that!",
       "anatomy": {
-        "caseGovernanceNote": "„Sich auskennen“ is reflexive (Accusative: „mich / dich / sich“) and separable („kennst … aus“). Use „mit + Dativ“ for topics („mit Kaffee“) and „in + Dativ“ for cities („in Berlin“).",
+        "caseGovernanceNote": "A genuine compliment when a friend knows a lot about coffee, music, or a city. 'Sich auskennen' means 'to know one's way around', and 'damit' covers 'with that'.",
         "synonyms": [
           "Da bist du ja richtig Profi!",
           "Da weißt du super Bescheid!"
@@ -8411,7 +8411,7 @@
           "sich auskennen (to know one’s way around)",
           "kennen (to know)"
         ],
-        "b1ExamTip": "Works equally well for asking locals for directions: „Entschuldigung, kennen Sie sich hier aus?“."
+        "b1ExamTip": "Use 'kennen Sie sich hier aus?' when asking locals for directions, or 'mit' for topics ('mit Kaffee')."
       }
     },
     {
@@ -8449,7 +8449,7 @@
       "exampleDe": "Lena: Bist du deine Erkältung endlich losgeworden?\nFelix: Ja, zum Glück, aber das hat sich ganz schön gezogen!",
       "exampleEn": "Lena: Did you finally get rid of your cold?\nFelix: Yes, thankfully, but it really dragged on!",
       "anatomy": {
-        "caseGovernanceNote": "Idiomatic reflexive „sich ziehen“ (literally „to stretch itself out“) means „to drag on forever“. Irregular participle: „ziehen → gezogen“.",
+        "caseGovernanceNote": "Said with a tired sigh about a meeting, winter, or train delay that felt endless. Literally 'it stretched itself out quite a bit', where 'ganz schön' means 'really'.",
         "synonyms": [
           "Das hat ewig gedauert!",
           "Das wollte gar nicht aufhören."
@@ -8466,7 +8466,7 @@
           "ziehen (to pull)",
           "gezogen (pulled / dragged)"
         ],
-        "b1ExamTip": "Relatable phrase for long meetings, slow winters, stubborn colds, or endless train delays."
+        "b1ExamTip": "Keep this handy for long commutes, slow afternoons, or lingering colds that just won't go away."
       }
     },
     {
@@ -8504,7 +8504,7 @@
       "exampleDe": "Felix: Mia fliegt nächste Woche für ein Semester nach Spanien!\nLena: Echt? Das habe ich gar nicht mitbekommen!",
       "exampleEn": "Felix: Mia is flying to Spain next week for a semester!\nLena: Really? I didn’t even catch that!",
       "anatomy": {
-        "caseGovernanceNote": "„Mitbekommen“ (= to notice / catch / hear about something happening around you). Like „hinbekommen“, there is NO „-ge-“ in Perfekt: „Ich habe es mitbekommen“.",
+        "caseGovernanceNote": "Said when you hear gossip or news late and missed it happening right around you. 'Mitbekommen' means 'to catch / notice', and stays compact with no '-ge-' added.",
         "synonyms": [
           "Das habe ich gar nicht gehört!",
           "Das ist völlig an mir vorbeigegangen."
@@ -8520,7 +8520,7 @@
           "mitbekommen (to catch / notice)",
           "mitkriegen (casual synonym)"
         ],
-        "b1ExamTip": "Also works affirmatively: „Du hast dir echt viel gemerkt, das habe ich mitbekommen!“ (I noticed!)."
+        "b1ExamTip": "You can also use it positively: 'Ich habe mitbekommen, dass...' (I heard/noticed that...) when catching up with friends."
       }
     },
     {
@@ -8558,7 +8558,7 @@
       "exampleDe": "Lena: Ich weiß nicht, ob ich mich traue, allein zu verreisen.\nFelix: Du schaffst das! Und es wird bestimmt großartig.",
       "exampleEn": "Lena: I don’t know if I’m brave enough to travel alone.\nFelix: You’ve got this! And I’m sure it’ll be amazing.",
       "anatomy": {
-        "caseGovernanceNote": "Regular verb „schaffen → du schaffst → hat geschafft“ means „to manage / pull off / make it“. Simple, punchy, and universally encouraging.",
+        "caseGovernanceNote": "The go-to cheer before a big task, interview, or tough week. 'Schaffen' means 'to manage / pull off', and these three words are warm, direct, and universal.",
         "synonyms": [
           "Das packst du!",
           "Ich glaube an dich!"
@@ -8574,7 +8574,7 @@
           "schaffen (to manage / succeed)",
           "geschafft (made it / exhausted)"
         ],
-        "b1ExamTip": "Fun double meaning of „geschafft“: „Ich habe es geschafft!“ (I did it!) vs. „Ich bin total geschafft!“ (I’m totally worn out!)."
+        "b1ExamTip": "Watch the fun double meaning of 'geschafft': 'Ich habe es geschafft!' (I did it!) versus 'Ich bin total geschafft!' (I'm exhausted!)."
       }
     },
     {
@@ -8612,7 +8612,7 @@
       "exampleDe": "Felix: Kennst du diesen alten Spruch eigentlich noch?\nLena: Haha, ja – das habe ich schon lange nicht mehr gehört!",
       "exampleEn": "Felix: Do you actually still remember that old saying?\nLena: Haha, yes—I haven’t heard that in a long time!",
       "anatomy": {
-        "caseGovernanceNote": "Adding „schon“ before „lange nicht mehr“ emphasizes how long it’s been („already a long time“). Great rhythm for music, movies, jokes, or slang.",
+        "caseGovernanceNote": "Nostalgic surprise when an old song, joke, or slang word pops up. Adding 'schon' in front of 'lange nicht mehr' emphasizes just how long it has been.",
         "synonyms": [
           "Das habe ich ewig nicht mehr gehört!"
         ],
@@ -8627,7 +8627,7 @@
           "hören (to hear)",
           "lange nicht mehr (not in a long time)"
         ],
-        "b1ExamTip": "Works great at parties or cafés whenever a throwback song comes on the speakers!"
+        "b1ExamTip": "Drop this at a café or party whenever a throwback song comes on the speakers."
       }
     },
     {
@@ -8665,7 +8665,7 @@
       "exampleDe": "Lena: Du legst wirklich viel Wert auf deine acht Stunden, oder?\nFelix: Ja, ich lege viel Wert auf guten Schlaf, sonst bin ich den ganzen Tag müde.",
       "exampleEn": "Lena: You really value your eight hours, right?\nFelix: Yes, I put a lot of value on good sleep, otherwise I’m tired all day.",
       "anatomy": {
-        "caseGovernanceNote": "Fixed verb-noun combo: „Wert legen auf + Akkusativ“ (to value / care deeply about). Masculine „guter Schlaf“ takes the Accusative „-en“ ending: „auf guten Schlaf“.",
+        "caseGovernanceNote": "Used when sharing personal priorities, habits, or lifestyle choices. 'Viel Wert legen auf' literally mirrors English 'to put much value on' and flows naturally in friendly chats.",
         "synonyms": [
           "Guter Schlaf ist mir sehr wichtig."
         ],
@@ -8681,7 +8681,7 @@
           "legen (to lay / place)",
           "wertvoll (valuable)"
         ],
-        "b1ExamTip": "A powerhouse phrase that works equally well chatting about lifestyle with friends OR talking about priorities in an exam!"
+        "b1ExamTip": "Swap 'guten Schlaf' for 'Pünktlichkeit' (punctuality), 'gutes Essen', or 'Ehrlichkeit' (honesty) to talk about what matters most to you."
       }
     },
     {
@@ -8719,7 +8719,7 @@
       "exampleDe": "Lena: Morgen muss ich um sechs Uhr aufstehen für ein Seminar.\nFelix: Oh je, du klingst nicht so begeistert!",
       "exampleEn": "Lena: Tomorrow I have to wake up at six for a seminar.\nFelix: Oh dear, you don’t sound all that thrilled!",
       "anatomy": {
-        "caseGovernanceNote": "„Nicht so begeistert“ is classic German understatement for „not thrilled at all / dreading it“. Works both over the phone and when reading a text!",
+        "caseGovernanceNote": "Gentle empathy when someone's voice or text sounds flat or reluctant. 'Nicht so begeistert' is classic German understatement for 'dreading it' or 'not excited at all'.",
         "synonyms": [
           "Du wirkst nicht gerade begeistert.",
           "Hast du keine Lust darauf?"
@@ -8736,7 +8736,7 @@
           "die Begeisterung (enthusiasm)",
           "klingen (to sound)"
         ],
-        "b1ExamTip": "Use „Du klingst…“ to show empathy and attentiveness in voice calls, texts, and face-to-face chats."
+        "b1ExamTip": "Start with 'Du klingst...' on phone calls or texts to show a friend you're tuning in to how they really feel."
       }
     },
     {
@@ -8774,7 +8774,7 @@
       "exampleDe": "Felix: War der Film am Ende doch besser als gedacht?\nLena: Ich muss zugeben, dass er richtig lustig war!",
       "exampleEn": "Felix: Was the movie better than expected in the end?\nLena: I have to admit that it was really funny!",
       "anatomy": {
-        "caseGovernanceNote": "„Zugeben“ means „to admit / confess“. You can also tack it onto the end of a sentence as a spoken tag: „Das mag ich nicht so gern, muss ich leider zugeben.“",
+        "caseGovernanceNote": "A candid opener before confessing an unpopular opinion or small guilty pleasure. 'Zugeben' means 'to admit', and in casual speech you can also tack 'muss ich zugeben' onto the end.",
         "synonyms": [
           "Ehrlich gesagt …",
           "Zugegeben, …"
@@ -8791,7 +8791,7 @@
           "zugegeben (admittedly)",
           "geben (to give)"
         ],
-        "b1ExamTip": "Putting „muss ich zugeben“ at the end of a sentence is super conversational and lets you avoid „dass“ word order when talking fast!"
+        "b1ExamTip": "Putting ', muss ich zugeben' at the end of your thought lets you speak fast without worrying about word order after 'dass'."
       }
     },
     {
@@ -8829,7 +8829,7 @@
       "exampleDe": "Lena: Wie war deine erste Nacht im neuen Hotel?\nFelix: Ehrlich gesagt war sie viel besser, als ich dachte!",
       "exampleEn": "Lena: How was your first night in the new hotel?\nFelix: Honestly it was way better than I thought!",
       "anatomy": {
-        "caseGovernanceNote": "Pair comparative „besser“ with „als“ (never „wie“!) and crisp spoken Präteritum „ich dachte“. Also works with „schöner“, „einfacher“, „schneller“.",
+        "caseGovernanceNote": "Pleasant surprise after trying a new restaurant, movie, or activity. German always pairs 'besser' with 'als' (never 'wie'), and uses crisp 'ich dachte' rather than 'ich habe gedacht'.",
         "synonyms": [
           "Das war echt positiv überraschend!",
           "Besser als erwartet!"
@@ -8846,7 +8846,7 @@
           "denken / dachte (to think / thought)",
           "erwarten (to expect)"
         ],
-        "b1ExamTip": "Swap the adjective to describe almost any surprise: „schneller / leckerer / lustiger, als ich dachte!“."
+        "b1ExamTip": "Swap the first describing word to fit any pleasant surprise: 'schöner', 'einfacher', 'leckerer', or 'lustiger, als ich dachte!'."
       }
     },
     {
@@ -8884,7 +8884,7 @@
       "exampleDe": "Lena: Ich bin total unsicher, ob ich beim Kurs mitmachen soll.\nFelix: Am besten nicht so viel nachdenken – mir hat das zumindest geholfen!",
       "exampleEn": "Lena: I’m super unsure whether I should join the class.\nFelix: Best not to overthink it—at least that helped me!",
       "anatomy": {
-        "caseGovernanceNote": "„Am besten + Infinitiv“ is a breezy, zero-pressure way to give advice without sounding bossy („Am besten früh losfahren!“, „Am besten eine Jacke mitnehmen!“).",
+        "caseGovernanceNote": "Easygoing advice when a friend is spiraling or overplanning. 'Am besten' paired with a plain action word gives friendly suggestions—like 'Am besten früh losfahren!'—without sounding bossy.",
         "synonyms": [
           "Mach dir nicht so viele Gedanken!",
           "Einfach mal machen!"
@@ -8901,7 +8901,7 @@
           "nachdenken (to think over)",
           "der Gedanke (thought)"
         ],
-        "b1ExamTip": "Notice „nachdenken“ = to think deeply / overthink, whereas „denken“ = to think / hold an opinion."
+        "b1ExamTip": "Notice 'nachdenken' means to mull things over deeply or overthink, while plain 'denken' simply means to think or have an opinion."
       }
     },
     {
@@ -8939,7 +8939,7 @@
       "exampleDe": "Lena: Wirke ich wirklich so schüchtern?\nFelix: Nein, so kommst du gar nicht rüber!",
       "exampleEn": "Lena: Do I really seem that shy?\nFelix: No, you don’t come across that way at all!",
       "anatomy": {
-        "caseGovernanceNote": "„Rüberkommen“ (spoken form of „herüberkommen“) means „to come across / make an impression“ AND also literally „to come over to someone’s place“ („Kommst du heute Abend rüber?“).",
+        "caseGovernanceNote": "Warm reassurance when a friend worries they sounded awkward or rude. 'Rüberkommen' is the casual spoken form of 'herüberkommen' and means 'to come across' (or 'come over' to visit).",
         "synonyms": [
           "So wirkst du überhaupt nicht!",
           "Den Eindruck machst du gar nicht!"
@@ -8955,7 +8955,7 @@
           "rüberkommen (to come across / come over)",
           "wirken (to seem)"
         ],
-        "b1ExamTip": "High-value spoken verb—especially when talking about first impressions or describing people you met!"
+        "b1ExamTip": "Use 'Kommst du heute Abend rüber?' to invite a neighbor or friend over, and 'rüberkommen' when chatting about first impressions."
       }
     },
     {
@@ -8993,7 +8993,7 @@
       "exampleDe": "Lena: Nach anderthalb Jahren ohne Klausuren ist man beim Lernen echt raus.\nFelix: Das kann ich mir gut vorstellen!",
       "exampleEn": "Lena: After a year and a half without exams you really get out of practice studying.\nFelix: I can totally imagine!",
       "anatomy": {
-        "caseGovernanceNote": "Watch the reflexive case of „vorstellen“: „sich (Akk.) vorstellen“ = to introduce oneself („Ich stelle mich vor“), while „sich (Dat.) etwas vorstellen“ = to imagine („Ich stelle MIR das vor“)!",
+        "caseGovernanceNote": "Warm, empathetic agreement when someone describes a vivid scene or stressful day. Notice 'mir' makes 'vorstellen' mean 'picture to myself', whereas 'mich vorstellen' means 'introduce myself'.",
         "synonyms": [
           "Das glaube ich dir sofort!",
           "Absolut nachvollziehbar!"
@@ -9009,7 +9009,7 @@
           "sich vorstellen (to imagine)",
           "die Vorstellung (idea / imagination)"
         ],
-        "b1ExamTip": "Also learn its exciting storytelling twin: „Stell dir mal vor, …!“ (Just imagine, …!)."
+        "b1ExamTip": "Keep its storytelling cousin ready too: 'Stell dir mal vor, ...!' (Just imagine, ...!) before sharing surprising news."
       }
     }
   ]

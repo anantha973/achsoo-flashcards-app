@@ -3980,32 +3980,38 @@ export default function App() {
       case 'phrase': {
         const ph = card.phraseDetails;
         if (!ph) return [];
+        const topicParts = card.grammarLabel.split('·').map((s) => s.trim());
+        const shortContext =
+          topicParts.length > 1 ? topicParts.slice(1).join(' · ') : card.grammarLabel;
+        const shortTone =
+          ph.registerLabel === 'Alltag & Gespräch'
+            ? 'Locker / Alltag'
+            : ph.registerLabel === 'Formell & B1 Prüfung'
+              ? 'Höflich / Formell'
+              : 'Schriftlich';
+        const shortAlt = card.anatomy.synonyms[0] || ph.registerLabel;
         return [
           {
-            label: 'Muster',
-            shortValue: ph.framePattern,
+            label: 'Situation',
+            shortValue: shortContext,
             richValue: (
-              <span className="text-[var(--fg-primary)]">
-                {ph.framePattern}
-              </span>
+              <span className="text-[var(--fg-primary)]">{shortContext}</span>
             ),
           },
           {
-            label: 'Grammatik',
-            shortValue: ph.casePattern,
+            label: 'Ton',
+            shortValue: shortTone,
             richValue: (
               <span className="text-[var(--accent-secondary)]">
-                {ph.casePattern}
+                {shortTone}
               </span>
             ),
           },
           {
-            label: 'Register',
-            shortValue: ph.registerLabel,
+            label: 'Alternative',
+            shortValue: shortAlt,
             richValue: (
-              <span className="text-[var(--fg-primary)]">
-                {ph.registerLabel}
-              </span>
+              <span className="text-[var(--fg-primary)]">{shortAlt}</span>
             ),
           },
         ];
@@ -4016,6 +4022,7 @@ export default function App() {
   // Mobile-First Fluid Font Scaling Helpers
   const getFluidLemmaClass = (lemma: string) => {
     const len = lemma.length;
+    if (len > 34) return 'fluid-lemma-xl';
     if (len > 22) return 'fluid-lemma-long';
     if (len > 14) return 'fluid-lemma-medium';
     return 'fluid-lemma-short';
@@ -4023,13 +4030,17 @@ export default function App() {
 
   const getFluidBackLemmaClass = (lemma: string) => {
     const len = lemma.length;
+    if (len > 34) return 'fluid-back-lemma-xl';
     if (len > 22) return 'fluid-back-lemma-long';
     if (len > 14) return 'fluid-back-lemma-medium';
     return 'fluid-back-lemma';
   };
 
   const getFluidMeaningClass = (meaning: string) => {
-    return meaning.length > 32 ? 'fluid-meaning-long' : 'fluid-meaning';
+    const len = meaning.length;
+    if (len > 44) return 'fluid-meaning-xl';
+    if (len > 28) return 'fluid-meaning-long';
+    return 'fluid-meaning';
   };
 
   const getFluidSentenceClass = (sentence: string) => {
@@ -5166,25 +5177,25 @@ export default function App() {
                                   <div className="min-w-0 flex items-baseline gap-2 md:gap-2.5 flex-wrap">
                                     {isEnToDe ? (
                                       <>
-                                        <span className="font-display text-sm sm:text-base md:text-lg font-bold text-[var(--accent-secondary)] truncate max-w-full">
+                                        <span className="font-display text-xs sm:text-sm md:text-base font-bold text-[var(--accent-secondary)] break-words max-w-full">
                                           {getCardEnglishPrompt(currentCard)}
                                         </span>
                                         <span className="text-[var(--fg-muted)] text-xs md:text-sm">
                                           —
                                         </span>
-                                        <span className="font-lemma text-sm sm:text-base md:text-lg font-semibold text-[var(--fg-primary)] break-words">
+                                        <span className="font-lemma text-xs sm:text-sm md:text-base font-semibold text-[var(--fg-primary)] break-words">
                                           {renderFormattedLemma(currentCard)}
                                         </span>
                                       </>
                                     ) : (
                                       <>
-                                        <span className="font-lemma text-sm sm:text-base md:text-lg font-semibold text-[var(--fg-primary)] break-words">
+                                        <span className="font-lemma text-xs sm:text-sm md:text-base font-semibold text-[var(--fg-primary)] break-words">
                                           {renderFormattedLemma(currentCard)}
                                         </span>
                                         <span className="text-[var(--fg-muted)] text-xs md:text-sm">
                                           —
                                         </span>
-                                        <span className="font-display text-sm sm:text-base md:text-lg font-bold text-[var(--accent-secondary)] truncate max-w-full">
+                                        <span className="font-display text-xs sm:text-sm md:text-base font-bold text-[var(--accent-secondary)] break-words max-w-full">
                                           {currentCard.translation}
                                         </span>
                                       </>

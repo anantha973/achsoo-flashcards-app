@@ -1559,7 +1559,7 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "exampleEn": "It really depends on how much time we have for the excursion on the weekend.",
     "anatomy": {
       "ipa": "[ɛs kɔmt daˈʁaʊ̯f an ɔp]",
-      "caseGovernanceNote": "Derived from \"ankommen auf + Akkusativ\". When followed by a subordinate clause (\"ob …\" or a W-question like \"wie / wann / wo …\"), the preposition \"auf\" merges into the pronominal adverb \"darauf\" (\"Es kommt darauf an, ob …\").",
+      "caseGovernanceNote": "Literally 'it comes onto that, whether…', meaning 'it depends'. You connect it directly to 'ob' (whether) or question words like 'wie', 'wann', or 'wo'.",
       "synonyms": [
         "Das hängt davon ab, ob …",
         "Je nachdem, ob / wie …"
@@ -1578,7 +1578,7 @@ export const RAW_CARDS_DATA: VocabCard[] = [
         "abhängen von (+ Dat.)",
         "je nachdem (depending on)"
       ],
-      "b1ExamTip": "Use this phrase to buy thinking time and give a balanced answer in B1 Speaking Part 2 & 3!"
+      "b1ExamTip": "Use this phrase in discussions or everyday chats to give a thoughtful, balanced answer instead of a simple yes or no."
     }
   },
   {
@@ -1617,7 +1617,7 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "exampleEn": "In my opinion, learning German is very interesting.",
     "anatomy": {
       "ipa": "[ˈmaɪ̯nɐ ˈmaɪ̯nʊŋ nax]",
-      "caseGovernanceNote": "Postpositional Dativ phrase (\"die Meinung\" → Dativ Feminin \"meiner Meinung\" + \"nach\"). Because the whole 3-word block occupies Position 1 of the main clause, the conjugated VERB must follow immediately in Position 2 (\"Meiner Meinung nach LERNT man …\")—never put a comma or \"dass\" after it!",
+      "caseGovernanceNote": "Literally 'my opinion after', since 'nach' comes after 'meiner Meinung'. Place the action word right after 'nach' ('Meiner Meinung nach ist das gut'), with no comma.",
       "synonyms": [
         "Meiner Ansicht nach (+ Verb)",
         "Meines Erachtens (+ Verb)",
@@ -1637,7 +1637,7 @@ export const RAW_CARDS_DATA: VocabCard[] = [
         "meinen (to think / mean)",
         "der Meinungsaustausch (exchange of views)"
       ],
-      "b1ExamTip": "Frequent exam trap: NEVER write \"Meiner Meinung nach, ich finde …\". Put the conjugated verb right after \"nach\": \"Meiner Meinung nach IST das …\"!"
+      "b1ExamTip": "Avoid saying 'Meiner Meinung nach, ich finde…'—jump straight into the next word of your point right after 'nach'."
     }
   },
   {
@@ -1676,7 +1676,7 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "exampleEn": "I suggest that we meet at ten o'clock.",
     "anatomy": {
       "ipa": "[ɪç ˈʃlaːɡə foːɐ̯ das]",
-      "caseGovernanceNote": "Separable strong verb \"vorschlagen\" (er schlägt vor, schlug vor, hat vorgeschlagen). Can be followed by a \"dass\"-clause (when subjects differ or include \"wir\") or an infinitive clause with \"zu\" (\"Ich schlage vor, mit der Bahn zu fahren\").",
+      "caseGovernanceNote": "From 'vorschlagen' (to suggest), where 'vor' moves to the end in short sentences ('Ich schlage einen Film vor'). Use 'dass' when suggesting what everyone should do.",
       "synonyms": [
         "Wie wäre es, wenn wir … (+ Konjunktiv II)?",
         "Wir könnten doch …",
@@ -1696,7 +1696,7 @@ export const RAW_CARDS_DATA: VocabCard[] = [
         "vorschlagen (to suggest)",
         "der Verbesserungsvorschlag (suggestion for improvement)"
       ],
-      "b1ExamTip": "Anchor phrase for Goethe/Telc B1 Speaking Part 3 (\"Gemeinsam etwas planen\"). Alternate it with \"Wie wäre es, wenn wir …?\" for top marks."
+      "b1ExamTip": "Use this whenever making plans with friends, and mix it up with 'Wie wäre es, wenn wir…?' so you sound natural."
     }
   },
   {
@@ -1735,7 +1735,7 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "exampleEn": "I am definitely coming to your party tomorrow!",
     "anatomy": {
       "ipa": "[aʊ̯f ˈjeːdn̩ fal]",
-      "caseGovernanceNote": "Fixed prepositional idiom with \"auf + Akkusativ\" (der Fall → jeden Fall). Does not change its case in a sentence; its direct negative counterpart is \"auf keinen Fall\" (by no means / under no circumstances).",
+      "caseGovernanceNote": "Literally 'on every case', this fixed expression means 'definitely' or 'no matter what'. Its direct opposite is 'auf keinen Fall' (definitely not).",
       "synonyms": [
         "unbedingt",
         "ganz bestimmt",
@@ -1756,7 +1756,7 @@ export const RAW_CARDS_DATA: VocabCard[] = [
         "falls (in case / if — Nebensatz)",
         "ebenfalls (likewise)"
       ],
-      "b1ExamTip": "High-scoring natural expression for B1 oral partner dialogues when agreeing enthusiastically with your partner’s proposal."
+      "b1ExamTip": "Say 'Auf jeden Fall!' on its own to enthusiastically agree with someone's idea or invitation."
     }
   },
   {
@@ -3209,7 +3209,7 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "exampleEn": "We have to walk fast, then we can catch the bus.",
     "anatomy": {
       "ipa": "[deːn bʊs ɛɐ̯ˈʁaɪ̯çn̩]",
-      "caseGovernanceNote": "Feste Wendung / Redemittel für Alltag und B1-Prüfung. Struktur: 'den Bus / Zug / Anschluss erreichen'.",
+      "caseGovernanceNote": "Means catching the bus just in time, not physically touching it. Works the same way for trains and connections: 'den Zug erreichen' or 'den Anschluss erreichen'.",
       "synonyms": [
         "Redewendung",
         "feste Formulierung"
@@ -3227,7 +3227,7 @@ export const RAW_CARDS_DATA: VocabCard[] = [
         "die Erreichbarkeit",
         "der Bus"
       ],
-      "b1ExamTip": "Gegenteil: 'den Bus verpassen'. 'Erreichen' bedeutet hier pünktlich vor der Abfahrt ankommen."
+      "b1ExamTip": "Remember the natural pair: 'den Bus erreichen' (to catch the bus) vs. 'den Bus verpassen' (to miss the bus)."
     },
     "phraseDetails": {
       "framePattern": "den Bus / Zug / Anschluss erreichen",
@@ -4448,7 +4448,7 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "exampleEn": "With a bicycle, you are pretty mobile in the city.",
     "anatomy": {
       "ipa": "[ɡants ʃøːn moˈbiːl]",
-      "caseGovernanceNote": "Feste Wendung / Redemittel für Alltag und B1-Prüfung. Struktur: 'ganz schön mobil sein mit [Dativ]'.",
+      "caseGovernanceNote": "Here 'ganz schön' does not mean 'quite pretty'—in casual speech it means 'pretty' or 'surprisingly'. Pair it with 'mit': 'Mit dem Rad bin ich ganz schön mobil.'",
       "synonyms": [
         "Redewendung",
         "feste Formulierung"
@@ -4464,7 +4464,7 @@ export const RAW_CARDS_DATA: VocabCard[] = [
       "wordFamily": [
         "ganz schön mobil sein"
       ],
-      "b1ExamTip": "Kapiteltitel von Netzwerk A2 Lektion 6! 'Ganz schön' verstärkt hier als Steigerungspartikel ('ziemlich / erstaunlich')."
+      "b1ExamTip": "Use 'ganz schön' in everyday conversation to add friendly emphasis, like saying 'ganz schön kalt' or 'ganz schön teuer'."
     },
     "phraseDetails": {
       "framePattern": "ganz schön mobil sein mit [Dativ]",
@@ -5198,7 +5198,7 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "exampleEn": "Do you agree with my plan for tomorrow?",
     "anatomy": {
       "ipa": "[ˈaɪ̯nfɛɐ̯ˌʃtandn̩]",
-      "caseGovernanceNote": "Feste Wendung / Redemittel für Alltag und B1-Prüfung. Struktur: 'einverstanden sein mit [Dativ]'.",
+      "caseGovernanceNote": "Unlike English 'I agree' (one word), German pairs 'einverstanden' with 'sein': 'Ich bin einverstanden.' Add 'mit' plus what you agree to, or simply 'damit'.",
       "synonyms": [
         "d’accord",
         "abgemacht",
@@ -5215,7 +5215,7 @@ export const RAW_CARDS_DATA: VocabCard[] = [
       "wordFamily": [
         "einverstanden sein (mit + Dat)"
       ],
-      "b1ExamTip": "Wichtiges A2-Redemittel für Verhandlungen und Terminabsprachen: 'Ich bin damit einverstanden.'"
+      "b1ExamTip": "Say 'Ich bin damit einverstanden' to politely confirm a meeting time, plan, or compromise."
     },
     "phraseDetails": {
       "framePattern": "einverstanden sein mit [Dativ]",
@@ -6782,7 +6782,7 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "exampleEn": "The people were in dire need after the storm.",
     "anatomy": {
       "ipa": "[ˈhøːçstə noːt]",
-      "caseGovernanceNote": "Feste Wendung / Redemittel für Alltag und B1-Prüfung. Struktur: 'in höchster Not [handeln / sein]'.",
+      "caseGovernanceNote": "Combines 'höchster' (highest) and 'die Not' (urgent need) to describe a serious emergency. Often paired with 'sein' or 'handeln' when someone desperately needs help.",
       "synonyms": [
         "Redewendung",
         "feste Formulierung"
@@ -6798,7 +6798,7 @@ export const RAW_CARDS_DATA: VocabCard[] = [
       "wordFamily": [
         "in höchster Not sein"
       ],
-      "b1ExamTip": "Zusammensetzung aus 'hoch' (Superlativ: höchste) + 'die Not' (distress/emergency). Oft als feste Formel: 'in höchster Not'."
+      "b1ExamTip": "Keep this set phrase in mind for stories or news reports when everyday 'dringend' isn't strong enough."
     },
     "phraseDetails": {
       "framePattern": "in höchster Not [handeln / sein]",
@@ -8355,7 +8355,7 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "exampleEn": "Would you prefer an aisle or window seat?",
     "anatomy": {
       "ipa": "[ˈɡaŋ oːdɐ ˈfɛnstɐˌzɪts]",
-      "caseGovernanceNote": "Feste Wendung / Redemittel für Alltag und B1-Prüfung. Struktur: 'Möchten Sie einen Gang- oder einen Fenstersitz?'.",
+      "caseGovernanceNote": "Short for 'Gangsitz oder Fenstersitz', letting you share the ending '-sitz' across both words. Used when booking or checking in for trains and flights.",
       "synonyms": [
         "Redewendung",
         "feste Formulierung"
@@ -8371,7 +8371,7 @@ export const RAW_CARDS_DATA: VocabCard[] = [
       "wordFamily": [
         "Gang- oder Fenstersitz"
       ],
-      "b1ExamTip": "Standardfrage bei jeder Sitzplatzreservierung im Zug oder Flugzeug: der Gangplatz (aisle) vs. der Fensterplatz (window)."
+      "b1ExamTip": "When asked this at check-in or on a train, simply reply 'Lieber einen Fenstersitz, bitte' or 'Am Gang, bitte'."
     },
     "phraseDetails": {
       "framePattern": "Möchten Sie einen Gang- oder einen Fenstersitz?",
@@ -8676,7 +8676,7 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "exampleEn": "The elderly lady on the ground floor often waters my flowers.",
     "anatomy": {
       "ipa": "[diː ˈaltə ˈdaːmə]",
-      "caseGovernanceNote": "Feste Wendung / Redemittel für Alltag und B1-Prüfung. Struktur: 'die alte Dame im [Erdgeschoss / Nachbarhaus]'.",
+      "caseGovernanceNote": "A respectful, warm way to refer to an elderly woman, much kinder than 'die alte Frau'. Often used with places like 'die alte Dame von nebenan'.",
       "synonyms": [
         "Redewendung",
         "feste Formulierung"
@@ -8692,7 +8692,7 @@ export const RAW_CARDS_DATA: VocabCard[] = [
       "wordFamily": [
         "die alte Dame"
       ],
-      "b1ExamTip": "Höflicher Ausdruck für ältere Frauen. Deklination mit bestimmtem Artikel: die alte Dame (Nom), der alten Dame (Dat/Gen)."
+      "b1ExamTip": "Use 'Dame' whenever you want to speak politely about an older woman you don't know well."
     },
     "phraseDetails": {
       "framePattern": "die alte Dame im [Erdgeschoss / Nachbarhaus]",
@@ -13378,7 +13378,7 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "exampleEn": "There is a delicious soup for lunch today.",
     "anatomy": {
       "ipa": "[ɛs ɡiːpt]",
-      "caseGovernanceNote": "Feste Wendung / Redemittel für Alltag und B1-Prüfung. Struktur: 'Es gibt + Akkusativ-Objekt'.",
+      "caseGovernanceNote": "Literally 'it gives', but used for both one thing and many things ('there is' and 'there are'). Always stays 'es gibt'—never change 'gibt' for multiple items.",
       "synonyms": [
         "Redewendung",
         "feste Formulierung"
@@ -13396,7 +13396,7 @@ export const RAW_CARDS_DATA: VocabCard[] = [
         "die Gegebenheit",
         "vorhanden sein"
       ],
-      "b1ExamTip": "ABSOLUTE GRUNDREGEL: 'Es gibt' verlangt immer den AKKUSATIV: 'Es gibt einen (Akk) Tisch', 'Es gibt ein (Akk) Gericht'."
+      "b1ExamTip": "Use 'es gibt' with 'einen', 'eine', or 'ein' when describing places or menus: 'Hier gibt es einen guten Kaffee.'"
     },
     "phraseDetails": {
       "framePattern": "Es gibt + Akkusativ-Objekt",
@@ -15908,7 +15908,7 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "exampleEn": "I have been doing an internship for a few weeks.",
     "anatomy": {
       "ipa": "[aɪ̯n paːɐ̯ ˈvɔxn̩]",
-      "caseGovernanceNote": "Feste Wendung / Redemittel für Alltag und B1-Prüfung. Struktur: 'seit / in / vor ein paar Wochen'.",
+      "caseGovernanceNote": "Lowercase 'ein paar' means 'a few' (an approximate handful). Often follows time words like 'seit', 'in', or 'vor' ('vor ein paar Wochen').",
       "synonyms": [
         "Redewendung",
         "feste Formulierung"
@@ -15926,7 +15926,7 @@ export const RAW_CARDS_DATA: VocabCard[] = [
         "wöchentlich",
         "ein paar"
       ],
-      "b1ExamTip": "Kleingeschrieben: 'ein paar Wochen' (= a few weeks). Großgeschrieben: 'ein Paar Schuhe' (= exactly two)."
+      "b1ExamTip": "Watch the spelling: lowercase 'ein paar' means 'a few', while capital 'ein Paar' means an exact matching pair like shoes."
     },
     "phraseDetails": {
       "framePattern": "seit / in / vor ein paar Wochen",
@@ -17180,7 +17180,7 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "exampleEn": "Today we are celebrating our big company anniversary in the office.",
     "anatomy": {
       "ipa": "[ˈfɪʁmaŋˌjubiˌlɛːʊm]",
-      "caseGovernanceNote": "Feste Wendung / Redemittel für Alltag und B1-Prüfung. Struktur: 'Jubiläum in der Firma feiern'.",
+      "caseGovernanceNote": "Combines 'die Firma' (company) and 'das Jubiläum' (anniversary) with a linking '-n-'. Used when a business celebrates a milestone or an employee marks years at work.",
       "synonyms": [
         "Redewendung",
         "feste Formulierung"
@@ -17198,7 +17198,7 @@ export const RAW_CARDS_DATA: VocabCard[] = [
         "die Firma",
         "feiern"
       ],
-      "b1ExamTip": "Das Jubiläum ist Neutrum: das Jubiläum (Plural: die Jubiläen). In Deutschland werden 10, 25 und 40 Dienstjahre groß gefeiert."
+      "b1ExamTip": "In Germany, hitting 10, 25, or 40 years at the same company is a big milestone often celebrated with colleagues."
     },
     "phraseDetails": {
       "framePattern": "Jubiläum in der Firma feiern",
@@ -18157,7 +18157,7 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "exampleEn": "After the apprenticeship, he would like to be a journeyman soon.",
     "anatomy": {
       "ipa": "[ɡəˈzɛlə zaɪ̯n]",
-      "caseGovernanceNote": "Feste Wendung / Redemittel für Alltag und B1-Prüfung. Struktur: 'Als Geselle arbeiten / Geselle sein'.",
+      "caseGovernanceNote": "Refers to a skilled tradesperson who finished an apprenticeship and passed their exam. Used with 'sein' or 'als': 'Er arbeitet schon als Geselle.'",
       "synonyms": [
         "Redewendung",
         "feste Formulierung"
@@ -18175,7 +18175,7 @@ export const RAW_CARDS_DATA: VocabCard[] = [
         "die Gesellin",
         "die Gesellenprüfung"
       ],
-      "b1ExamTip": "Schwaches Maskulinum: der Geselle, des Gesellen, dem Gesellen, den Gesellen. Kernbegriff des deutschen Handwerkssystems."
+      "b1ExamTip": "Helpful for talking about careers in crafts like carpentry or baking, one step between 'Azubi' (apprentice) and 'Meister' (master)."
     },
     "phraseDetails": {
       "framePattern": "Als Geselle arbeiten / Geselle sein",
@@ -19460,7 +19460,7 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "exampleEn": "You have to be consistent every day when learning German.",
     "anatomy": {
       "ipa": "[kɔnzeˈkvɛnt zaɪ̯n]",
-      "caseGovernanceNote": "Feste Wendung / Redemittel für Alltag und B1-Prüfung. Struktur: 'beim Lernen konsequent sein'.",
+      "caseGovernanceNote": "A false friend: 'konsequent' does not mean 'consequent' (resulting), it means 'consistent' or 'sticking firmly to your plan'. Often paired with 'beim Lernen' or 'bei der Arbeit'.",
       "synonyms": [
         "Redewendung",
         "feste Formulierung"
@@ -19478,7 +19478,7 @@ export const RAW_CARDS_DATA: VocabCard[] = [
         "inkonsequent",
         "folglich"
       ],
-      "b1ExamTip": "Adjektiv 'konsequent': zielstrebig und ohne Ausnahmen. Wichtig für Lerndisziplin."
+      "b1ExamTip": "Use 'konsequent bleiben' or 'konsequent sein' when talking about study habits, fitness goals, or setting clear rules."
     },
     "phraseDetails": {
       "framePattern": "beim Lernen konsequent sein",
@@ -19805,7 +19805,7 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "exampleEn": "Before the exam, you first have to breathe deeply.",
     "anatomy": {
       "ipa": "[tiːf ˈaːtmən]",
-      "caseGovernanceNote": "Feste Wendung / Redemittel für Alltag und B1-Prüfung. Struktur: 'Atme / Atmen Sie tief ein und aus!'.",
+      "caseGovernanceNote": "Describes taking slow, deep breaths to relax or catch your breath. You will often hear 'tief ein- und ausatmen' (breathe in and out deeply).",
       "synonyms": [
         "Redewendung",
         "feste Formulierung"
@@ -19824,7 +19824,7 @@ export const RAW_CARDS_DATA: VocabCard[] = [
         "ausatmen",
         "durchatmen"
       ],
-      "b1ExamTip": "Trennbares Verb: 'durchatmen' (hat durchgeatmet). Bester Tipp gegen Prüfungsangst."
+      "b1ExamTip": "Try 'Erst einmal tief durchatmen!' as a calming everyday phrase before an exam, presentation, or stressful moment."
     },
     "phraseDetails": {
       "framePattern": "Atme / Atmen Sie tief ein und aus!",
@@ -21406,7 +21406,7 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "exampleEn": "You can choose the content for your presentation yourself.",
     "anatomy": {
       "ipa": "[ˈɪnhalt ˈvɛːlən]",
-      "caseGovernanceNote": "Feste Wendung / Redemittel für Alltag und B1-Prüfung. Struktur: 'den passenden Inhalt wählen für ...'.",
+      "caseGovernanceNote": "Means picking the main topic or material for a talk, essay, or project. Commonly phrased as 'den passenden Inhalt wählen' (choose suitable content).",
       "synonyms": [
         "Redewendung",
         "feste Formulierung"
@@ -21424,7 +21424,7 @@ export const RAW_CARDS_DATA: VocabCard[] = [
         "wählen",
         "das Inhaltsverzeichnis"
       ],
-      "b1ExamTip": "Nomen: 'der Inhalt' (Maskulin, Plural: die Inhalte). Kollokation in Prüfungsvorgaben: 'Wählen Sie ein Thema'."
+      "b1ExamTip": "Use 'der Inhalt' (or 'die Inhalte' for several topics) when preparing a talk or describing what a book, film, or course is about."
     },
     "phraseDetails": {
       "framePattern": "den passenden Inhalt wählen für ...",
@@ -21812,7 +21812,7 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "exampleEn": "I have the feeling that everything will go well.",
     "anatomy": {
       "ipa": "[das ɡəˈfyːl]",
-      "caseGovernanceNote": "Feste Wendung / Redemittel für Alltag und B1-Prüfung. Struktur: 'ein Gefühl haben / Gefühle zeigen'.",
+      "caseGovernanceNote": "Covers both physical sensations and inner emotions or hunches. Very common in phrases like 'ein gutes Gefühl haben' or 'das Gefühl haben, dass…'.",
       "synonyms": [
         "Redewendung",
         "feste Formulierung"
@@ -21831,7 +21831,7 @@ export const RAW_CARDS_DATA: VocabCard[] = [
         "gefühlvoll",
         "das Mitgefühl"
       ],
-      "b1ExamTip": "Neutrum: das Gefühl (Plural: die Gefühle). Sehr häufig: 'das Gefühl haben, dass...' (to have a feeling that...)."
+      "b1ExamTip": "Say 'Ich habe das Gefühl, dass…' when you want to share a hunch or gut instinct gently."
     },
     "phraseDetails": {
       "framePattern": "ein Gefühl haben / Gefühle zeigen",
@@ -22952,7 +22952,7 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "exampleEn": "Oh no, that is really embarrassing for me now!",
     "anatomy": {
       "ipa": "[ˈpaɪ̯nlɪç zaɪ̯n]",
-      "caseGovernanceNote": "Feste Wendung / Redemittel für Alltag und B1-Prüfung. Struktur: 'etwas ist jemandem (Dat) peinlich'.",
+      "caseGovernanceNote": "Phrased backwards from English: the awkward thing comes first, and the embarrassed person uses 'mir' or 'dir' ('Das ist mir peinlich', literally 'that is embarrassing to me').",
       "synonyms": [
         "Redewendung",
         "feste Formulierung"
@@ -22970,7 +22970,7 @@ export const RAW_CARDS_DATA: VocabCard[] = [
         "peinlich",
         "die Peinlichkeit"
       ],
-      "b1ExamTip": "VERLANGT DATIV: 'Das ist MIR (nicht mich!) peinlich'. Beschreibt das Gefühl sozialer Verlegenheit."
+      "b1ExamTip": "Always say 'Das ist mir peinlich' (never 'ich bin peinlich', which means you are an embarrassing person!)."
     },
     "phraseDetails": {
       "framePattern": "etwas ist jemandem (Dat) peinlich",
@@ -24031,7 +24031,7 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "exampleEn": "I have a strange feeling about this matter.",
     "anatomy": {
       "ipa": "[aɪ̯n ˈkoːmɪʃəs ɡəˈfyːl ˈhaːbn̩]",
-      "caseGovernanceNote": "Feste Wendung / Redemittel für Alltag und B1-Prüfung. Struktur: 'ein komisches Gefühl bei der Sache haben'.",
+      "caseGovernanceNote": "Here 'komisch' means 'weird' or 'uneasy', not 'funny'. Saying you have a 'komisches Gefühl bei der Sache' means something feels off or worrying.",
       "synonyms": [
         "Redewendung",
         "feste Formulierung"
@@ -24049,7 +24049,7 @@ export const RAW_CARDS_DATA: VocabCard[] = [
         "das Gefühl",
         "das Bauchgefühl"
       ],
-      "b1ExamTip": "'komisch' bedeutet hier nicht lustig, sondern 'seltsam / verdächtig / unheimlich' (strange / weird)."
+      "b1ExamTip": "When something actually makes you laugh, use 'lustig' or 'witzig'—save 'komisch' for things that seem strange or suspicious."
     },
     "phraseDetails": {
       "framePattern": "ein komisches Gefühl bei der Sache haben",
@@ -24734,7 +24734,7 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "exampleEn": "I have to learn a lesson from this mistake.",
     "anatomy": {
       "ipa": "[ˈaɪ̯nə ˈleːʁə ˈtsiːən]",
-      "caseGovernanceNote": "Feste Wendung / Redemittel für Alltag und B1-Prüfung. Struktur: 'eine Lehre ziehen aus [Dativ]'.",
+      "caseGovernanceNote": "Literally 'to pull a lesson', meaning to learn something important from a mistake or experience. Always connects to the source with 'aus' ('eine Lehre aus dem Fehler ziehen').",
       "synonyms": [
         "Redewendung",
         "feste Formulierung"
@@ -24750,7 +24750,7 @@ export const RAW_CARDS_DATA: VocabCard[] = [
       "wordFamily": [
         "eine Lehre ziehen (aus + Dat)"
       ],
-      "b1ExamTip": "Reconciles raw flashcard note 'ein les ziehen' (Brainscape typo for 'eine Lehre ziehen' = to draw a conclusion / learn a lesson)."
+      "b1ExamTip": "Use 'Ich habe meine Lehre daraus gezogen' to show you learned from a setback and won't repeat the same mistake."
     },
     "phraseDetails": {
       "framePattern": "eine Lehre ziehen aus [Dativ]",
@@ -26148,7 +26148,7 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "exampleEn": "After his apprenticeship he immediately got a permanent job.",
     "anatomy": {
       "ipa": "[ˈfɛstɐ dʒɔp]",
-      "caseGovernanceNote": "Feste Wendung / Redemittel für Alltag und B1-Prüfung. Struktur: 'einen festen Job haben / finden'.",
+      "caseGovernanceNote": "Here 'fest' means 'permanent' or 'steady', not 'firm' or 'hard'. Describes a reliable, ongoing position, usually in 'einen festen Job suchen' or 'haben'.",
       "synonyms": [
         "Redewendung",
         "feste Formulierung"
@@ -26164,7 +26164,7 @@ export const RAW_CARDS_DATA: VocabCard[] = [
       "wordFamily": [
         "fester Job"
       ],
-      "b1ExamTip": "Gegenteil: 'ein befristeter Vertrag' oder 'ein Minijob'. Deklination beachten: einen festen Job (Akk)."
+      "b1ExamTip": "Contrast 'ein fester Job' (permanent job) with 'ein befristeter Vertrag' (temporary contract) or 'ein Minijob' when discussing work."
     },
     "phraseDetails": {
       "framePattern": "einen festen Job haben / finden",
@@ -26859,7 +26859,7 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "exampleEn": "If I were rich, I would have a house by the lake.",
     "anatomy": {
       "ipa": "[ˈvʏʁdə / ˈvɛːʁə / ˈhɛtə]",
-      "caseGovernanceNote": "Feste Wendung / Redemittel für Alltag und B1-Prüfung. Struktur: 'Wenn ich Zeit hätte, würde ich kommen / wäre ich glücklich.'.",
+      "caseGovernanceNote": "Three everyday helper words for polite requests ('Ich hätte gern…') and imagining 'what if' situations ('Wenn ich Zeit hätte, wäre ich dort').",
       "synonyms": [
         "Redewendung",
         "feste Formulierung"
@@ -26875,7 +26875,7 @@ export const RAW_CARDS_DATA: VocabCard[] = [
       "wordFamily": [
         "Konjunktiv II Formen (würde / wäre / hätte)"
       ],
-      "b1ExamTip": "Kern der A2-Grammatik: Konjunktiv II für Höflichkeit ('Ich hätte gern...', 'Würden Sie bitte...') und irreale Wünsche ('Wenn ich mehr Zeit hätte...')."
+      "b1ExamTip": "Use 'Ich hätte gern…' at cafés or 'Würden Sie mir bitte helfen?' with strangers to sound instantly polite."
     },
     "phraseDetails": {
       "framePattern": "Wenn ich Zeit hätte, würde ich kommen / wäre ich glücklich.",
@@ -26997,7 +26997,7 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "exampleEn": "After the break, the class can continue.",
     "anatomy": {
       "ipa": "[ɡeːt ɛs ˈvaɪ̯tɐ]",
-      "caseGovernanceNote": "Feste Wendung / Redemittel für Alltag und B1-Prüfung. Struktur: 'Wie geht es jetzt weiter?'.",
+      "caseGovernanceNote": "Combines 'weiter' (further/onward) with 'gehen' (to go), where 'weiter' splits to the end ('Es geht weiter'). Used for moving forward, resuming, or asking 'what next?'.",
       "synonyms": [
         "Redewendung",
         "feste Formulierung"
@@ -27013,7 +27013,7 @@ export const RAW_CARDS_DATA: VocabCard[] = [
       "wordFamily": [
         "weitergehen"
       ],
-      "b1ExamTip": "Trennbares Verb 'weitergehen' mit unpersönlichem 'es': 'Es geht weiter'."
+      "b1ExamTip": "Ask 'Wie geht es jetzt weiter?' when a plan stalls or you want to know the next step in a project."
     },
     "phraseDetails": {
       "framePattern": "Wie geht es jetzt weiter?",
@@ -27849,7 +27849,7 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "exampleEn": "What is wrong with you? Are you sad today?",
     "anatomy": {
       "ipa": "[ˈloːs mɪt]",
-      "caseGovernanceNote": "Feste Wendung / Redemittel für Alltag und B1-Prüfung. Struktur: 'Was ist los mit [Dativ]?'.",
+      "caseGovernanceNote": "Used when someone looks upset, quiet, or unusual, asking 'What's wrong with…?' Pair 'mit' with 'dir', 'ihm', 'ihr', or a name.",
       "synonyms": [
         "Redewendung",
         "feste Formulierung"
@@ -27865,7 +27865,7 @@ export const RAW_CARDS_DATA: VocabCard[] = [
       "wordFamily": [
         "Was ist los mit...?"
       ],
-      "b1ExamTip": "Feste Redewendung: 'Was ist los mit dir?' = What's wrong with you? / 'Viel los sein' = a lot is happening."
+      "b1ExamTip": "Note the difference: 'Was ist los mit dir?' asks what's wrong, whereas 'Hier ist viel los' means a place is lively and busy."
     },
     "phraseDetails": {
       "framePattern": "Was ist los mit [Dativ]?",
@@ -32225,7 +32225,7 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "exampleEn": "Oh nonsense, that isn't true at all!",
     "anatomy": {
       "ipa": "[kvatʃ]",
-      "caseGovernanceNote": "Feste Wendung / Redemittel für Alltag und B1-Prüfung. Struktur: 'Ach, Quatsch! / Das ist doch Quatsch!'.",
+      "caseGovernanceNote": "A punchy, casual exclamation meaning 'Nonsense!' or 'Rubbish!'. Often softened with 'Ach, Quatsch!' or expanded to 'Das ist doch Quatsch!' when playfully disagreeing.",
       "synonyms": [
         "Redewendung",
         "feste Formulierung"
@@ -32241,7 +32241,7 @@ export const RAW_CARDS_DATA: VocabCard[] = [
       "wordFamily": [
         "Quatsch!"
       ],
-      "b1ExamTip": "Sehr beliebter deutscher Ausruf bei Unfug oder falscher Behauptung: 'So ein Quatsch!' (What nonsense!). Verb: quatschen (chat casually)."
+      "b1ExamTip": "Great with friends to brush off a silly claim, though too informal for work meetings or polite discussions."
     },
     "phraseDetails": {
       "framePattern": "Ach, Quatsch! / Das ist doch Quatsch!",
@@ -32934,7 +32934,7 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "exampleEn": "We use a lot of media in everyday life, for example our mobile phone.",
     "anatomy": {
       "ipa": "[ˈmeːdi̯ən ɪm ˈaltak]",
-      "caseGovernanceNote": "Feste Wendung / Redemittel für Alltag und B1-Prüfung. Struktur: 'Medien im Alltag [nutzen / konsumieren]'.",
+      "caseGovernanceNote": "Groups together phones, TV, internet, and newspapers as part of daily routines. 'Im' shortens 'in dem', and 'Medien' is used when talking about media outlets in general.",
       "synonyms": [
         "Redewendung",
         "feste Formulierung"
@@ -32950,7 +32950,7 @@ export const RAW_CARDS_DATA: VocabCard[] = [
       "wordFamily": [
         "Medien im Alltag"
       ],
-      "b1ExamTip": "Kapiteltitel von Netzwerk A2 Lektion 3. Singular: das Medium (die Medien)."
+      "b1ExamTip": "Pair this phrase with everyday words like 'nutzen' (use) or 'brauchen' (need) when talking about screen time or news habits."
     },
     "phraseDetails": {
       "framePattern": "Medien im Alltag [nutzen / konsumieren]",
@@ -34337,7 +34337,7 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "exampleEn": "What a pity that you don't have time!",
     "anatomy": {
       "ipa": "[ˈʃaːdə]",
-      "caseGovernanceNote": "Feste Wendung / Redemittel für Alltag und B1-Prüfung. Struktur: 'Wie schade! / Es ist schade, dass...'.",
+      "caseGovernanceNote": "Means 'a pity' or 'too bad', not 'damage' (which is 'der Schaden'). Used alone as 'Wie schade!' or followed by 'dass…' to explain what went wrong.",
       "synonyms": [
         "Redewendung",
         "feste Formulierung"
@@ -34353,7 +34353,7 @@ export const RAW_CARDS_DATA: VocabCard[] = [
       "wordFamily": [
         "schade / Wie schade!"
       ],
-      "b1ExamTip": "Super häufige Alltagsreaktion: 'Wie schade!' (What a pity!). Oft mit 'dass'-Satz: 'Es ist schade, dass...'"
+      "b1ExamTip": "Reply 'Oh, wie schade!' whenever a friend cancels plans or shares minor bad news—it sounds warm and empathetic."
     },
     "phraseDetails": {
       "framePattern": "Wie schade! / Es ist schade, dass...",
@@ -35354,7 +35354,7 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "exampleEn": "During this movie we laughed and cried.",
     "anatomy": {
       "ipa": "[ɡəˈlaxt ʊnt ɡəˈvaɪ̯nt]",
-      "caseGovernanceNote": "Feste Wendung / Redemittel für Alltag und B1-Prüfung. Struktur: 'beim Film haben wir gelacht und geweint'.",
+      "caseGovernanceNote": "A natural two-word pair describing a rollercoaster of emotions, like laughing one minute and crying the next during a touching movie or story.",
       "synonyms": [
         "Redewendung",
         "feste Formulierung"
@@ -35370,7 +35370,7 @@ export const RAW_CARDS_DATA: VocabCard[] = [
       "wordFamily": [
         "lachen und weinen"
       ],
-      "b1ExamTip": "Klassische Redewendung für emotionale Filme und Bücher ('eine Tragikomödie')."
+      "b1ExamTip": "Use 'Wir haben gelacht und geweint' to describe a moving film, book, or heartfelt family celebration."
     },
     "phraseDetails": {
       "framePattern": "beim Film haben wir gelacht und geweint",
@@ -37707,7 +37707,7 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "exampleEn": "Can I also pay the bill by bank transfer?",
     "anatomy": {
       "ipa": "[pɛɐ̯ ˌyːbɐˈvaɪ̯zʊŋ]",
-      "caseGovernanceNote": "Feste Wendung / Redemittel für Alltag und B1-Prüfung. Struktur: 'bezahlen per Überweisung'.",
+      "caseGovernanceNote": "Uses 'per' (by/via) before 'Überweisung' (bank transfer) without an extra word like 'eine'. Standard way to pay rent, bills, or online invoices in Germany.",
       "synonyms": [
         "Redewendung",
         "feste Formulierung"
@@ -37723,7 +37723,7 @@ export const RAW_CARDS_DATA: VocabCard[] = [
       "wordFamily": [
         "per Überweisung bezahlen"
       ],
-      "b1ExamTip": "Standardzahlungsart in Deutschland: die Banküberweisung mit IBAN und BIC. Endung: die Überweisung."
+      "b1ExamTip": "When paying a bill or asking at a shop, you can ask 'Kann ich per Überweisung bezahlen?' alongside 'bar' (cash) or 'mit Karte' (by card)."
     },
     "phraseDetails": {
       "framePattern": "bezahlen per Überweisung",
@@ -40970,7 +40970,7 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "exampleEn": "I have never seen something so great!",
     "anatomy": {
       "ipa": "[zoː vas ˈtɔləs]",
-      "caseGovernanceNote": "Feste Wendung / Redemittel für Alltag und B1-Prüfung. Struktur: 'so was + nominalisiertes Adjektiv (Tolles, Schönes, Verrücktes)'.",
+      "caseGovernanceNote": "Spoken short form of 'so etwas Tolles', meaning 'something so great'. You can swap in other describing words with '-es', like 'so was Schönes' or 'so was Verrücktes'.",
       "synonyms": [
         "Redewendung",
         "feste Formulierung"
@@ -40986,7 +40986,7 @@ export const RAW_CARDS_DATA: VocabCard[] = [
       "wordFamily": [
         "so was Tolles"
       ],
-      "b1ExamTip": "Grammatikregel: Nach 'etwas', 'nichts', 'viel', 'wenig' oder 'so was' schreibt man das Adjektiv groß mit Endung -es: 'etwas Schönes', 'nichts Neues', 'so was Tolles'."
+      "b1ExamTip": "Always capitalize the describing word after 'so was', 'etwas', or 'nichts' in writing, like 'etwas Schönes' or 'nichts Neues'."
     },
     "phraseDetails": {
       "framePattern": "so was + nominalisiertes Adjektiv (Tolles, Schönes, Verrücktes)",
@@ -43223,7 +43223,7 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "exampleEn": "Today I am buying apples, bread, cheese, and so on.",
     "anatomy": {
       "ipa": "[ʊnt zoː ˈvaɪ̯tɐ]",
-      "caseGovernanceNote": "Feste Wendung / Redemittel für Alltag und B1-Prüfung. Struktur: 'Liste + und so weiter (usw.)'.",
+      "caseGovernanceNote": "Literally 'and so further', matching English 'and so on' or 'etc.'. Placed at the end of a list when examples could keep going.",
       "synonyms": [
         "Redewendung",
         "feste Formulierung"
@@ -43239,7 +43239,7 @@ export const RAW_CARDS_DATA: VocabCard[] = [
       "wordFamily": [
         "und so weiter"
       ],
-      "b1ExamTip": "Deutsche Standard-Abkürzung: 'usw.' (entspricht englisch 'etc.')."
+      "b1ExamTip": "In texts and notes, Germans almost always shorten this to 'usw.' instead of writing 'etc.'."
     },
     "phraseDetails": {
       "framePattern": "Liste + und so weiter (usw.)",
@@ -44863,7 +44863,7 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "exampleEn": "Can you please empty the mailbox every day?",
     "anatomy": {
       "ipa": "[deːn ˈbʁiːfˌkastn̩ ˈleːʁən]",
-      "caseGovernanceNote": "Feste Wendung / Redemittel für Alltag und B1-Prüfung. Struktur: 'den Briefkasten leeren (hat geleert)'.",
+      "caseGovernanceNote": "Combines 'der Briefkasten' (letterbox) with 'leeren' (to empty), meaning to clear out the mail. Most often heard when asking someone to watch your apartment.",
       "synonyms": [
         "Redewendung",
         "feste Formulierung"
@@ -44879,7 +44879,7 @@ export const RAW_CARDS_DATA: VocabCard[] = [
       "wordFamily": [
         "den Briefkasten leeren"
       ],
-      "b1ExamTip": "Klassische Urlaubsbitte an Nachbarn: 'Briefkasten leeren und Blumen gießen' (empty the mailbox and water the flowers)."
+      "b1ExamTip": "Ask a neighbor before a trip: 'Könnten Sie bitte meinen Briefkasten leeren und die Blumen gießen?'"
     },
     "phraseDetails": {
       "framePattern": "den Briefkasten leeren (hat geleert)",
@@ -46485,7 +46485,7 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "exampleEn": "Mmmh, that smells really delicious!",
     "anatomy": {
       "ipa": "[das ʁiːçt]",
-      "caseGovernanceNote": "Feste Wendung / Redemittel für Alltag und B1-Prüfung. Struktur: 'Das riecht + Adjektiv / nach + Dativ'.",
+      "caseGovernanceNote": "Add a describing word directly ('Das riecht gut'), or use 'nach' when naming a specific scent ('Das riecht nach Kaffee', literally 'smells after coffee').",
       "synonyms": [
         "Redewendung",
         "feste Formulierung"
@@ -46503,7 +46503,7 @@ export const RAW_CARDS_DATA: VocabCard[] = [
         "der Geruch",
         "das Riechen"
       ],
-      "b1ExamTip": "Typische Konstruktion: 'Das riecht gut' oder mit Präposition: 'Das riecht nach Knoblauch (Dativ)'."
+      "b1ExamTip": "Remember 'riechen nach' whenever naming what food or scent you notice: 'Hier riecht es nach frischem Brot!'"
     },
     "phraseDetails": {
       "framePattern": "Das riecht + Adjektiv / nach + Dativ",
@@ -46784,7 +46784,7 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "exampleEn": "Do you have anything tasty left in the fridge?",
     "anatomy": {
       "ipa": "[ˈɪʁɡəntvas]",
-      "caseGovernanceNote": "Feste Wendung / Redemittel für Alltag und B1-Prüfung. Struktur: 'irgendwas + Verb / Adjektiv'.",
+      "caseGovernanceNote": "Casual spoken shortcut for 'irgendetwas', meaning 'something or other' when you aren't being specific. Very common in everyday conversation instead of the longer form.",
       "synonyms": [
         "Redewendung",
         "feste Formulierung"
@@ -46802,7 +46802,7 @@ export const RAW_CARDS_DATA: VocabCard[] = [
         "irgendwer",
         "irgendwo"
       ],
-      "b1ExamTip": "Umgangssprachliche Kurzform von 'irgendetwas'. Signalisiert Unbestimmtheit."
+      "b1ExamTip": "Use 'irgendwas' in relaxed speech ('Hast du irgendwas gehört?'), and switch to 'etwas' or 'irgendetwas' in formal emails."
     },
     "phraseDetails": {
       "framePattern": "irgendwas + Verb / Adjektiv",
@@ -47125,7 +47125,7 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "exampleEn": "My friends and I help each other very often.",
     "anatomy": {
       "ipa": "[aɪ̯ˈnandɐ]",
-      "caseGovernanceNote": "Feste Wendung / Redemittel für Alltag und B1-Prüfung. Struktur: 'Verb + einander / Präposition + einander'.",
+      "caseGovernanceNote": "Means 'each other' or 'one another' for two-way actions. Often fuses into one word with connecting words: 'miteinander' (with each other), 'voneinander' (from each other).",
       "synonyms": [
         "Redewendung",
         "feste Formulierung"
@@ -47143,7 +47143,7 @@ export const RAW_CARDS_DATA: VocabCard[] = [
         "voneinander",
         "zueinander"
       ],
-      "b1ExamTip": "Wird häufig mit Präpositionen zu einem Wort verschmolzen: miteinander, voneinander, füreinander."
+      "b1ExamTip": "Watch for everyday combinations like 'miteinander sprechen' or 'füreinander da sein'—they pack 'each other' into one smooth word."
     },
     "phraseDetails": {
       "framePattern": "Verb + einander / Präposition + einander",
@@ -47288,7 +47288,7 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "exampleEn": "What bad luck! The train just left.",
     "anatomy": {
       "ipa": "[zoː aɪ̯n pɛç]",
-      "caseGovernanceNote": "Feste Wendung / Redemittel für Alltag und B1-Prüfung. Struktur: 'So ein Pech (+ dass ...)'.",
+      "caseGovernanceNote": "Literally 'such pitch/tar', a classic exclamation for 'What bad luck!' when small mishaps happen. You can add 'dass…' to explain what went wrong.",
       "synonyms": [
         "Redewendung",
         "feste Formulierung"
@@ -47306,7 +47306,7 @@ export const RAW_CARDS_DATA: VocabCard[] = [
         "der Pechvogel",
         "Pech haben"
       ],
-      "b1ExamTip": "Das Gegenteil ist: 'So ein Glück!'. Ausdrücke des Mitgefühls bei Missgeschicken."
+      "b1ExamTip": "Its cheerful opposite is 'So ein Glück!' (What luck!)—both are quick, natural reactions in daily conversation."
     },
     "phraseDetails": {
       "framePattern": "So ein Pech (+ dass ...)",
@@ -47345,7 +47345,7 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "exampleEn": "Next time we will do it much better!",
     "anatomy": {
       "ipa": "[baɪ̯m ˈnɛːçstn̩ maːl]",
-      "caseGovernanceNote": "Feste Wendung / Redemittel für Alltag und B1-Prüfung. Struktur: 'beim nächsten Mal + Verb'.",
+      "caseGovernanceNote": "Uses 'beim' (short for 'bei dem') plus 'nächsten Mal' to mean 'next time', often when promising to do better or planning another attempt.",
       "synonyms": [
         "Redewendung",
         "feste Formulierung"
@@ -47363,7 +47363,7 @@ export const RAW_CARDS_DATA: VocabCard[] = [
         "diesmal",
         "nächstens"
       ],
-      "b1ExamTip": "Entweder Akkusativ der Zeit: 'nächstes Mal' oder Dativ mit 'beim': 'beim nächsten Mal'."
+      "b1ExamTip": "You can say either 'beim nächsten Mal' or simply 'nächstes Mal'—both mean 'next time' and sound completely natural."
     },
     "phraseDetails": {
       "framePattern": "beim nächsten Mal + Verb",
@@ -47509,7 +47509,7 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "exampleEn": "No worries, I will easily pass the exam!",
     "anatomy": {
       "ipa": "[ˈʃafə ɛs ˈlɔkɐ]",
-      "caseGovernanceNote": "Feste Wendung / Redemittel für Alltag und B1-Prüfung. Struktur: '[Subjekt] schafft das locker'.",
+      "caseGovernanceNote": "Here 'locker' (loose/relaxed) means 'easily' or 'without breaking a sweat', and 'schaffen' means 'to manage'. In casual chats, people often drop 'ich' at the start.",
       "synonyms": [
         "Redewendung",
         "feste Formulierung"
@@ -47527,7 +47527,7 @@ export const RAW_CARDS_DATA: VocabCard[] = [
         "locker",
         "leichtfallen"
       ],
-      "b1ExamTip": "Sehr beliebte deutsche Alltagsredewendung. 'locker' bedeutet hier: stressfrei, ohne Mühe."
+      "b1ExamTip": "Reassure friends or teammates with 'Das schaffe ich locker!' when a deadline or distance is totally manageable."
     },
     "phraseDetails": {
       "framePattern": "[Subjekt] schafft das locker",
@@ -47566,7 +47566,7 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "exampleEn": "The bus is always very crowded in the morning.",
     "anatomy": {
       "ipa": "[fɔl zaɪ̯n]",
-      "caseGovernanceNote": "Feste Wendung / Redemittel für Alltag und B1-Prüfung. Struktur: 'etwas / jemand ist voll (+ von / mit)'.",
+      "caseGovernanceNote": "Describes a bus, café, or schedule being packed or completely full. Pair it with 'mit' or 'von' when saying what fills a space.",
       "synonyms": [
         "Redewendung",
         "feste Formulierung"
@@ -47584,7 +47584,7 @@ export const RAW_CARDS_DATA: VocabCard[] = [
         "überfüllt",
         "die Fülle"
       ],
-      "b1ExamTip": "Im Verkehrskontext extrem nützlich: 'Der Zug ist voll' (= the train is crowded)."
+      "b1ExamTip": "Say 'Der Zug ist total voll' when a train is crowded, or use 'Ich bin voll' casually after a big meal."
     },
     "phraseDetails": {
       "framePattern": "etwas / jemand ist voll (+ von / mit)",
@@ -47684,7 +47684,7 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "exampleEn": "Everything in my room is messy – what chaos!",
     "anatomy": {
       "ipa": "[zoː aɪ̯n ˈkaːɔs]",
-      "caseGovernanceNote": "Feste Wendung / Redemittel für Alltag und B1-Prüfung. Struktur: 'So ein Chaos (+ an / auf / in ...)'.",
+      "caseGovernanceNote": "Expresses surprise or frustration at a huge mess or disorganized situation, like 'So ein Chaos hier!'. Note that 'Chaos' takes 'das' ('das Chaos').",
       "synonyms": [
         "Redewendung",
         "feste Formulierung"
@@ -47701,7 +47701,7 @@ export const RAW_CARDS_DATA: VocabCard[] = [
         "das Chaos",
         "chaotisch"
       ],
-      "b1ExamTip": "Aussprache: Das 'Ch' wird als [k] gesprochen: [ˈkaːɔs]. Nomen ist Neutrum: das Chaos."
+      "b1ExamTip": "Pronounce the 'Ch-' like a 'K' ('Kah-os'), not like the soft sound in 'ich'."
     },
     "phraseDetails": {
       "framePattern": "So ein Chaos (+ an / auf / in ...)",
@@ -47843,7 +47843,7 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "exampleEn": "Buy the Deutschlandticket – it is totally worth it!",
     "anatomy": {
       "ipa": "[ɛs ˈloːnt zɪç]",
-      "caseGovernanceNote": "Feste Wendung / Redemittel für Alltag und B1-Prüfung. Struktur: 'Es lohnt sich (+ zu + Infinitiv)'.",
+      "caseGovernanceNote": "Means 'it's worth it' or 'it pays off', with 'sich' staying attached to the phrase. Follow it with ', ... zu ...' to name what's worthwhile.",
       "synonyms": [
         "Redewendung",
         "feste Formulierung"
@@ -47861,7 +47861,7 @@ export const RAW_CARDS_DATA: VocabCard[] = [
         "lohnend",
         "der Lohn"
       ],
-      "b1ExamTip": "Häufig mit Infinitiv mit 'zu': 'Es lohnt sich, früh aufzustehen.' Perfekt: 'Es hat sich gelohnt.'"
+      "b1ExamTip": "Recommend a trip or habit easily with 'Es lohnt sich, früh aufzustehen' or look back with 'Es hat sich gelohnt!'"
     },
     "phraseDetails": {
       "framePattern": "Es lohnt sich (+ zu + Infinitiv)",
@@ -48006,7 +48006,7 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "exampleEn": "German grammar is not so easy at all!",
     "anatomy": {
       "ipa": "[ɡaːɐ̯ nɪçt zoː ˈaɪ̯nfax]",
-      "caseGovernanceNote": "Feste Wendung / Redemittel für Alltag und B1-Prüfung. Struktur: 'Das ist gar nicht so einfach (+ zu + Infinitiv)'.",
+      "caseGovernanceNote": "Here 'gar nicht' strengthens 'not' to 'not at all', making the phrase a polite understatement for 'actually quite tricky'. Often followed by ', ... zu ...'.",
       "synonyms": [
         "Redewendung",
         "feste Formulierung"
@@ -48024,7 +48024,7 @@ export const RAW_CARDS_DATA: VocabCard[] = [
         "gar nicht",
         "schwierig"
       ],
-      "b1ExamTip": "'gar nicht' verstärkt die Verneinung: not at all. 'gar nicht so einfach' ist die typische deutsche Untertreibung für 'ziemlich schwer'."
+      "b1ExamTip": "Use 'Das ist gar nicht so einfach' when something turns out harder than expected—it sounds much more natural than 'sehr schwer'."
     },
     "phraseDetails": {
       "framePattern": "Das ist gar nicht so einfach (+ zu + Infinitiv)",
@@ -48460,7 +48460,7 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "exampleEn": "I definitely want to go to Berlin.",
     "anatomy": {
       "ipa": "[ˈʊnbəˌdɪŋt ʊnt bəˈʃtɪmt]",
-      "caseGovernanceNote": "Feste Wendung / Redemittel für Alltag und B1-Prüfung. Struktur: 'Wille (unbedingt) vs. Wahrscheinlichkeit (bestimmt)'.",
+      "caseGovernanceNote": "'Unbedingt' means 'definitely / no matter what' (strong desire or must-do), whereas 'bestimmt' means 'surely / probably' (a confident guess about what will happen).",
       "synonyms": [
         "Redewendung",
         "feste Formulierung"
@@ -48478,7 +48478,7 @@ export const RAW_CARDS_DATA: VocabCard[] = [
         "bestimmt",
         "sicherlich"
       ],
-      "b1ExamTip": "'unbedingt' = Notwendigkeit / unbedingter Wille; 'bestimmt' = Zuversicht / Gewissheit."
+      "b1ExamTip": "Say 'Ich muss das unbedingt sehen' for something you really want, and 'Das klappt bestimmt!' to reassure someone."
     },
     "phraseDetails": {
       "framePattern": "Wille (unbedingt) vs. Wahrscheinlichkeit (bestimmt)",
@@ -48577,7 +48577,7 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "exampleEn": "You already speak German very well, keep it up!",
     "anatomy": {
       "ipa": "[max ˈvaɪ̯tɐ zoː]",
-      "caseGovernanceNote": "Feste Wendung / Redemittel für Alltag und B1-Prüfung. Struktur: 'Mach / Macht / Machen Sie weiter so!'.",
+      "caseGovernanceNote": "From 'weitermachen' (to keep going), where 'weiter' splits after 'mach' to encourage someone. Switch 'mach' to 'machen Sie' when speaking politely to a stranger or boss.",
       "synonyms": [
         "Redewendung",
         "feste Formulierung"
@@ -48595,7 +48595,7 @@ export const RAW_CARDS_DATA: VocabCard[] = [
         "fortfahren",
         "dranbleiben"
       ],
-      "b1ExamTip": "Trennbares Verb 'weitermachen' im Imperativ. Perfekter Motivationsausruf bei Lernfortschritten."
+      "b1ExamTip": "Say 'Mach weiter so!' to cheer on a friend's progress with German, work, or any new hobby."
     },
     "phraseDetails": {
       "framePattern": "Mach / Macht / Machen Sie weiter so!",
@@ -48634,7 +48634,7 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "exampleEn": "I know that very well!",
     "anatomy": {
       "ipa": "[zeːɐ̯ voːl]",
-      "caseGovernanceNote": "Feste Wendung / Redemittel für Alltag und B1-Prüfung. Struktur: 'Subjekt + weiß / kann das sehr wohl'.",
+      "caseGovernanceNote": "Does not mean 'very well' like in English—it means 'indeed' or 'most certainly', used to push back firmly when someone doubts you ('Ich kann das sehr wohl!').",
       "synonyms": [
         "Redewendung",
         "feste Formulierung"
@@ -48652,7 +48652,7 @@ export const RAW_CARDS_DATA: VocabCard[] = [
         "doch",
         "tatsächlich"
       ],
-      "b1ExamTip": "Wird oft nach 'doch' verwendet, um einen Einwand mit Nachdruck zurückzuweisen."
+      "b1ExamTip": "Often paired with 'doch' ('Doch, das stimmt sehr wohl!') when politely but firmly correcting someone."
     },
     "phraseDetails": {
       "framePattern": "Subjekt + weiß / kann das sehr wohl",
@@ -48752,7 +48752,7 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "exampleEn": "Did someone see my bag in the café?",
     "anatomy": {
       "ipa": "[ˈjeːmant / ˈniːmant / ˈaləs]",
-      "caseGovernanceNote": "Feste Wendung / Redemittel für Alltag und B1-Prüfung. Struktur: 'Indefinite Mengenangaben für Personen und Dinge'.",
+      "caseGovernanceNote": "Three essential everyday stand-ins: 'jemand' (someone) and 'niemand' (nobody) are for people, while 'alles' (everything) covers things or situations.",
       "synonyms": [
         "Redewendung",
         "feste Formulierung"
@@ -48772,7 +48772,7 @@ export const RAW_CARDS_DATA: VocabCard[] = [
         "nichts",
         "alles"
       ],
-      "b1ExamTip": "Person: jemand ↔ niemand. Sache: etwas ↔ nichts / alles. Wichtige Pronomen für alltägliche Fragen."
+      "b1ExamTip": "Keep people and things separate: use 'jemand/niemand' for people, and 'etwas/nichts/alles' for objects or ideas."
     },
     "phraseDetails": {
       "framePattern": "Indefinite Mengenangaben für Personen und Dinge",
@@ -48975,7 +48975,7 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "exampleEn": "I have been to Berlin a few times already.",
     "anatomy": {
       "ipa": "[aɪ̯n paːɐ̯ maːl]",
-      "caseGovernanceNote": "Feste Wendung / Redemittel für Alltag und B1-Prüfung. Struktur: 'ein paar Mal + Perfekt / Präsens'.",
+      "caseGovernanceNote": "Lowercase 'ein paar' plus 'Mal' means 'a few times' or 'several times'. Used when talking about repeated habits or experiences ('Ich war schon ein paar Mal dort').",
       "synonyms": [
         "Redewendung",
         "feste Formulierung"
@@ -48993,7 +48993,7 @@ export const RAW_CARDS_DATA: VocabCard[] = [
         "manchmal",
         "mehrmals"
       ],
-      "b1ExamTip": "Kleingeschriebenes 'ein paar' = einige (a few). Großgeschriebenes 'ein Paar' = genau zwei / Paar Schuhe (a pair)."
+      "b1ExamTip": "Keep 'paar' lowercase for 'a few times' ('ein paar Mal'), and use 'einmal / zweimal' as single words for exact counts."
     },
     "phraseDetails": {
       "framePattern": "ein paar Mal + Perfekt / Präsens",
@@ -49032,7 +49032,7 @@ export const RAW_CARDS_DATA: VocabCard[] = [
     "exampleEn": "You must definitely not forget that!",
     "anatomy": {
       "ipa": "[aʊ̯f ˈkaɪ̯nən fal]",
-      "caseGovernanceNote": "Feste Wendung / Redemittel für Alltag und B1-Prüfung. Struktur: 'Das darfst du auf keinen Fall tun!'.",
+      "caseGovernanceNote": "Literally 'on no case', meaning 'under no circumstances' or 'no way'. Directly flips 'auf jeden Fall' into a strong refusal or warning.",
       "synonyms": [
         "Redewendung",
         "feste Formulierung"
@@ -49050,7 +49050,7 @@ export const RAW_CARDS_DATA: VocabCard[] = [
         "auf jeden Fall",
         "keinesfalls"
       ],
-      "b1ExamTip": "Gegenteil: 'auf jeden Fall'. Unverzichtbar für Ratschläge und Warnungen in Prüfungen."
+      "b1ExamTip": "Use 'Das darfst du auf keinen Fall vergessen!' to give an urgent warning, or 'Auf keinen Fall!' to firmly say no."
     },
     "phraseDetails": {
       "framePattern": "Das darfst du auf keinen Fall tun!",
